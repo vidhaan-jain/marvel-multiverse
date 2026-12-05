@@ -20,11 +20,11 @@ The District Attorney, a woman named Samantha Reyes, wanted Frank to stand trial
 
 Then a woman walked into Matt's apartment, in a red dress, carrying a bottle of wine. It was Elektra Natchios.
 
-Remember Matt's university years, and the beautiful, dangerous, rich girl who crashed a party with him and taught him to break into houses for fun. Remember how it ended, when she brought him to the man who had killed his father and asked him to kill him, and Matt refused, and she left. He had not seen her in ten years. She was not the Elektra this timeline met on another Earth, though the two shared more than a name.
+It was Elektra Natchios. He had not seen her in ten years. She was not the Elektra this timeline met on another Earth, though the two shared more than a name.
 
 She needed his help. Somebody was stealing money from her family's businesses, through a shady Japanese company with ties to Roxxon, and she wanted him to come with her to a party and break into the company's records. Matt could not say no to her. He never could. They fought the businessmen's guards together, at night, across the rooftops, and Matt started to remember everything he had loved about her, and everything that had frightened him.
 
-The Japanese businessmen were not what they seemed. They were part of the Hand. Remember the Hand, the ancient order that Stick had spent centuries fighting, and Nobu, the deadly fighter in the red mask whom Matt had set on fire. Nobu was alive again. The Hand had found a way to bring its own people back from the dead.
+The Japanese businessmen were not what they seemed. They were part of the Hand. Nobu, the fighter in the red mask whom Matt had set on fire, was alive again. The Hand had found a way to bring its own people back from the dead.
 
 Meanwhile, the trial of Frank Castle began. Foggy did most of the talking in court, because Matt kept turning up late, bruised and exhausted, having been out with Elektra all night. Frank sat in the dock and did not help. At one point, he stood up and told the jury that he was guilty, and that he would do it all again. The trial fell apart. Frank was convicted and sent to prison.
 
@@ -68,7 +68,7 @@ Misty's partner, Detective Rafael Scarfe, was a cheerful old cop she trusted. He
 
 Cottonmouth answered by bringing a building down on top of Luke, firing a rocket into the restaurant where he was eating. Luke walked out of the rubble without a scratch, carrying a woman to safety, in front of the whole neighbourhood. That was how Harlem found out.
 
-That kind of attention was dangerous for him. Remember the Georgia prison called Seagate, the experiment that went wrong and gave Carl Lucas skin that nothing could break, and the man who walked out through the prison wall. Remember Reva Connors, the prison counsellor who saved him and became his wife. Luke was an escaped convict under a false name. If Harlem knew his face, the police would soon want to know who he was.
+That kind of attention was dangerous for him. Luke was an escaped convict under a false name. If Harlem knew his face, the police would soon want to know who he was.
 
 A nurse named Claire Temple came to Harlem, to take care of her mother, and Luke met her when she patched him up. She had seen men like him before. She was not afraid of him, and she told him to stop running.
 
@@ -102,7 +102,7 @@ All he had left was a rumor, passed on by a physical therapist, about a man name
 
 In the spring of 2016, a few weeks after Stephen Strange's car went into the river, a barefoot young man with long hair and a beard walked through the streets of Manhattan, playing a little tune on his lips, and stopped in front of the tall glass tower of Rand Enterprises.
 
-Remember Danny Rand, the American boy the monks of K'un-Lun had found in the snow after the plane crash that killed his parents, and the hidden city in the mountains where he trained beside his friend Davos. Danny had grown up there. He had trained for fifteen years, until he walked into a cave and defeated the dragon Shou-Lao the Undying and took its power into his fist. He was the Iron Fist now, sworn to guard the gate of K'un-Lun against its oldest enemy, the Hand. And he had left. He had walked out of the gate and come home to New York, without permission, to find out who he was.
+Danny Rand had grown up in K'un-Lun. He had trained there for fifteen years, beside his friend Davos, until he walked into a cave and defeated the dragon Shou-Lao the Undying and took its power into his fist. He was the Iron Fist now, sworn to guard the gate of K'un-Lun against its oldest enemy, the Hand. And he had left. He had walked out of the gate and come home to New York, without permission, to find out who he was.
 
 Everyone in New York believed Danny Rand had died in the crash with his parents, fifteen years ago. When he walked into his father's company and asked to see Harold Meachum, his father's old business partner, the guards threw him out onto the pavement. Harold's children, Ward and Joy, who had been Danny's childhood friends, now ran the company. Ward had him thrown out again. Joy did not recognise him.
 
@@ -112,7 +112,7 @@ Ward and Joy did not know it, but their father, Harold, was alive. He had died o
 
 Ward had Danny drugged and locked away in a psychiatric hospital, Birch Psychiatric, to get rid of him. There, the doctors told Danny he had imagined everything, K'un-Lun and the monks and the dragon, and that he had been wandering the streets alone for years. Danny almost believed them. Joy, who was kinder than her brother, came to see him, and he told her a secret only the real Danny could know, a memory from their childhood, and she believed him. Harold had him released, and Danny walked back into Rand Enterprises and claimed his share of the company.
 
-Danny was a strange businessman. He wanted Rand Enterprises to do good. He made the company sell a cancer medicine at cost, so that poor people could afford it, and the board was furious. And he found out that Rand Enterprises was being used by the Hand. A Rand chemical plant in Chinatown, he discovered, was a front for a drug ring, and the drugs belonged to Madame Gao. Remember Madame Gao, the tiny old woman who had once been Wilson Fisk's partner. She was one of the five fingers of the Hand. She had been running drugs through Danny's father's company for years.
+Danny was a strange businessman. He wanted Rand Enterprises to do good. He made the company sell a cancer medicine at cost, so that poor people could afford it, and the board was furious. And he found out that Rand Enterprises was being used by the Hand. A Rand chemical plant in Chinatown, he discovered, was a front for a drug ring, and the drugs belonged to Madame Gao. Madame Gao was one of the five fingers of the Hand. She had been running drugs through Danny's father's company for years.
 
 Danny went after her. He fought her men in Chinatown, and his fist glowed with golden light, and walls broke apart in front of him. Colleen Wing watched him fight, and finally believed him. She started helping him. Claire Temple, the nurse who seemed to patch up every hero in New York, came to Colleen's dojo to learn to defend herself, and stayed to help them both.
 

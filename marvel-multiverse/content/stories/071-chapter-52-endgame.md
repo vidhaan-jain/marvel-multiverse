@@ -12,7 +12,7 @@ Five years after the Snap, in 2023, the world had learned to live with half of i
 
 The cities were quiet. Whole streets stood empty, their shops boarded up. Parks had grown wild. In New York, ferries sailed through the harbour with no one on them, and whales had been seen swimming in the Hudson River, because there were fewer boats to scare them away. People went to support groups and talked about the ones they had lost: wives and husbands, children and parents, friends who had turned to dust in the middle of a sentence. Some had tried to move on. Most had not.
 
-At the Avengers Compound in upstate New York, Natasha Romanoff had not moved on. Remember the Garden, and the empty gauntlet, and Thor's axe falling on Thanos's neck. Since that day, Natasha had kept the Avengers going, or what was left of them. She sat at the head of a long table with screens on every side, and on the screens were her friends, each of them somewhere else. Rhodey reported on what was happening on Earth. Nebula and Rocket reported from space, where they flew around with Carol Danvers, keeping order on the worlds the Snap had broken. Carol stopped by now and then. Okoye reported from Wakanda. They did what they could, and it never felt like enough.
+At the Avengers Compound in upstate New York, Natasha Romanoff had not moved on. Since the day in the Garden, Natasha had kept the Avengers going, or what was left of them. She sat at the head of a long table with screens on every side, and on the screens were her friends, each of them somewhere else. Rhodey reported on what was happening on Earth. Nebula and Rocket reported from space, where they flew around with Carol Danvers, keeping order on the worlds the Snap had broken. Carol stopped by now and then. Okoye reported from Wakanda. They did what they could, and it never felt like enough.
 
 Steve Rogers ran a support group in the city for people who had lost someone. He told them they had to find a way to go on. He was not sure he believed it.
 
@@ -20,7 +20,7 @@ Then, one day, a rat ran across a control panel.
 
 In a storage unit in San Francisco, in a van that had been parked there for five years, the rat stepped on a button, and switched on a small quantum tunnel. And Scott Lang came tumbling out of it.
 
-Remember the van, and Hank, Janet and Hope turning to dust on its roof, and Scott down in the Quantum Realm with no one left to bring him home. For Scott, only five hours had passed. He had been gathering healing energy, and then he had waited, and then the machine had spat him out. He walked out into the city in a daze. Everything was strange and empty. He found a memorial wall covered in thousands of names of the vanished, and he searched it, and found his own name on it. Then he ran to his daughter's house.
+For Scott, only five hours had passed. He had been gathering healing energy, and then he had waited, and then the machine had spat him out. He walked out into the city in a daze. Everything was strange and empty. He found a memorial wall covered in thousands of names of the vanished, and he searched it, and found his own name on it. Then he ran to his daughter's house.
 
 Cassie opened the door. She was not a little girl anymore. She was a teenager, five years older. Scott held her and cried.
 
@@ -30,7 +30,7 @@ Time, Scott explained, worked differently in the Quantum Realm. Five years had p
 
 Steve and Natasha drove to see Tony Stark.
 
-Tony lived in a little wooden house beside a lake, far out in the country. He had married Pepper. They had a daughter, Morgan, a bright, cheeky four-year-old who loved cheeseburgers and wore a toy Iron Man helmet. Remember the dream Tony told Pepper about in Central Park, the morning before Thanos came, about a child named after Pepper's uncle. Morgan was the best thing that had ever happened to him. When Steve and Natasha told him their idea, Tony said no. Time travel was impossible, he said, and if it went wrong, everything they still had could be lost. He had a family now. He would not risk it.
+Tony lived in a little wooden house beside a lake, far out in the country. He had married Pepper. They had a daughter, Morgan, a bright, cheeky four-year-old who loved cheeseburgers and wore a toy Iron Man helmet. Morgan was the best thing that had ever happened to him. When Steve and Natasha told him their idea, Tony said no. Time travel was impossible, he said, and if it went wrong, everything they still had could be lost. He had a family now. He would not risk it.
 
 So Steve went to Bruce Banner.
 
@@ -40,7 +40,7 @@ That night, at the house by the lake, Tony could not sleep. He looked at an old 
 
 Tony drove to the Compound in his car and gave Steve back the shield Steve had left on the floor of the bunker in Siberia. They had a team again. Now they needed to bring everyone else home.
 
-Natasha flew to Tokyo to find Clint Barton. Remember Clint's farm, and the picnic table with the hot dogs still on the plates. Clint had lost his whole family in the Snap, and he had not stopped grieving. He had become a killer. He called himself Ronin, and for five years he had travelled the world killing gangsters and criminals, people who had survived the Snap when his children had not. Natasha found him standing in the rain among the bodies of a Japanese crime gang. She told him they had found a way to bring his family back. He cried, and came home with her.
+Natasha flew to Tokyo to find Clint Barton. Clint had lost his whole family in the Snap, and he had not stopped grieving. He had become a killer. He called himself Ronin, and for five years he had travelled the world killing gangsters and criminals, people who had survived the Snap when his children had not. Natasha found him standing in the rain among the bodies of a Japanese crime gang. She told him they had found a way to bring his family back. He cried, and came home with her.
 
 Bruce and Rocket flew to Norway, to the little fishing town of Tønsberg, which the people of Asgard had made their new home. They called it New Asgard. The Asgardians were fishing and selling souvenirs. And Thor was there too, sort of. He had locked himself in a house, and for five years he had drunk beer and played video games online with a teenager, and he had let his hair and beard grow long, and he had grown very fat. He could not bear to talk about Thanos. He had gone for the head, and it had not saved anyone. When Bruce said the name, the lightning crackled in Thor's eyes. Bruce told him they needed him. Valkyrie, who was running New Asgard now while Thor hid, looked at him and said nothing. Thor came, in a dressing gown, with a bottle in his hand.
 
@@ -54,9 +54,9 @@ They put on their new white suits, stood on a platform in a circle, and held han
 
 In New York, in 2012, the Battle of New York had just ended. The Chitauri were dead in the streets, and the younger Avengers were arresting Loki in Stark Tower. Steve, Tony, Bruce and Scott slipped into the city in disguise.
 
-Bruce went to the Sanctum Sanctorum to ask for the Time Stone. The Ancient One met him on the roof. Remember the Ancient One, who had trained Stephen Strange and died to save him from Kaecilius. In 2012 she was alive and calm and very clever. She refused at first. Without the Stones, she said, a new branch of reality would grow out of this moment, and it would be a world in danger. Bruce promised that when they were done, they would bring every Stone back to the exact moment it had been taken. She looked at him for a long time. Then she gave him the Time Stone. She also told him that Doctor Strange, in his own time, had chosen to give his Stone to Thanos. Strange must have had a reason.
+Bruce went to the Sanctum Sanctorum to ask for the Time Stone. The Ancient One met him on the roof. In 2012 she was alive and calm and very clever. She refused at first. Without the Stones, she said, a new branch of reality would grow out of this moment, and it would be a world in danger. Bruce promised that when they were done, they would bring every Stone back to the exact moment it had been taken. She looked at him for a long time. Then she gave him the Time Stone. She also told him that Doctor Strange, in his own time, had chosen to give his Stone to Thanos. Strange must have had a reason.
 
-At Stark Tower, the sceptre was being carried away by S.H.I.E.L.D. agents who were secretly Hydra, and Steve stepped into the lift with them. Remember the lift in Washington, years later, where those same men had tried to kill him. Here, before anyone could draw a weapon, Steve leaned in and whispered two words: "Hail Hydra." The agents relaxed and handed him the sceptre, thinking he was one of them.
+At Stark Tower, the sceptre was being carried away by S.H.I.E.L.D. agents who were secretly Hydra, and Steve stepped into the lift with them. Here, before anyone could draw a weapon, Steve leaned in and whispered two words: "Hail Hydra." The agents relaxed and handed him the sceptre, thinking he was one of them.
 
 Tony and Scott tried to take the Tesseract. The plan was for Scott to shrink and give the younger Tony a heart attack, and for the older Tony to grab the case. Then the younger Hulk, angry about having to take the stairs, smashed through a door and knocked the case flying. The Tesseract slid across the floor, right to the feet of the captured Loki. Loki picked it up, and with a blue flash, he vanished.
 
@@ -72,7 +72,7 @@ On his way out, Tony bumped into his own father. Howard Stark was a young man, n
 
 Steve, meanwhile, looked through the window of an office. Inside sat Peggy Carter, a director of S.H.I.E.L.D. now. Steve stood very still and watched her for a while.
 
-In Asgard, in 2013, Thor and Rocket arrived on a day Thor knew well. Remember the Convergence, and Jane Foster carrying the Aether in her body, and Thor bringing her home to Asgard to be healed. This was the morning his mother, Frigga, would die. Thor could not stop himself. He went to see her. Frigga took one look at him, at his belly and his beard and his sad eyes, and knew at once that he was from the future. She told him that everyone fails at who they are supposed to be. What mattered was that he be who he was. Thor told her what was going to happen to her, and she told him not to try to stop it. She held his face, and sent him back to his friends.
+In Asgard, in 2013, Thor and Rocket arrived on a day Thor knew well. Jane Foster was in the palace with the Aether in her body. This was the morning his mother, Frigga, would die. Thor could not stop himself. He went to see her. Frigga took one look at him, at his belly and his beard and his sad eyes, and knew at once that he was from the future. She told him that everyone fails at who they are supposed to be. What mattered was that he be who he was. Thor told her what was going to happen to her, and she told him not to try to stop it. She held his face, and sent him back to his friends.
 
 Rocket used a gadget to draw the Aether out of Jane while she slept. On their way out, Thor held out his hand, and for a moment nothing happened. Then Mjolnir came flying to him from Jane's room, from the past. He was still worthy.
 
@@ -130,7 +130,7 @@ Peter Parker carried the gauntlet, swinging over the heads of the monsters. When
 
 It was not enough. Thanos knocked Carol aside, and took the gauntlet, and put it on.
 
-Tony looked at Doctor Strange across the battlefield. Strange held up one finger. One way. Remember the fourteen million futures Strange had seen on Titan, and the one in which they won. This was it.
+Tony looked at Doctor Strange across the battlefield. Strange held up one finger. One way. This was the one future out of fourteen million.
 
 Tony threw himself at Thanos and grabbed the gauntlet. Thanos threw him off, and raised his hand, and snapped his fingers.
 

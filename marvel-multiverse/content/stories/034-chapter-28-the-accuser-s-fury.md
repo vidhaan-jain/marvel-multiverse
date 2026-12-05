@@ -24,7 +24,7 @@ But when Thanos demanded the Mind Stone, the Lore Keeper refused. In that moment
 
 ::: earth-121698
 
-In the great tapestry of the Multiverse, some moments are so important that they must happen no matter what. These moments are called Absolute Points: fixed events that happen in many timelines, even if the people involved are different. One such Absolute Point is the birth of the Fantastic Four. Remember Earth-828, where Reed Richards became Mister Fantastic, Sue Storm the Invisible Woman, Johnny Storm the Human Torch and Ben Grimm the Thing.
+In the great tapestry of the Multiverse, some moments are so important that they must happen no matter what. These moments are called Absolute Points: fixed events that happen in many timelines, even if the people involved are different. One such Absolute Point is the birth of the Fantastic Four. On Earth-828, Reed Richards became Mister Fantastic, Sue Storm the Invisible Woman, Johnny Storm the Human Torch and Ben Grimm the Thing.
 
 In 2005, on Earth-121698, the Fantastic Four came together again. This timeline chose new faces to carry the same destiny. The faces changed, but the great moment itself, the creation of a family who would protect the world with wonder and bravery, could not be broken. In this timeline, the young man whose face, on other Earths, belonged to the noble, rule-following soldier Captain America, was instead the fun-loving, rule-breaking Johnny Storm.
 

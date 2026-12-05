@@ -378,3 +378,31 @@ aliases: jump point, jump points
 universe: earth-616
 related: Dar-Benn, Quantum Band
 Doorways through space in a great network across the galaxy, which Dar-Benn tore open with a Quantum Band.
+
+## Book of Vishanti
+universe: outside
+related: America Chavez, Darkhold
+A book of white magic floating in the space between universes. The Scarlet Witch destroyed it.
+
+## The Forge
+aliases: Forge
+universe: what-if
+related: Strange Supreme, Sanctum Infinitum
+A machine Strange Supreme built to rebuild his destroyed universe, fed by the power of his prisoners. It rebuilt the world and took him with it.
+
+## Bloodstone
+universe: earth-616
+related: Elsa Bloodstone (Earth-616), Verussa Bloodstone, Ulysses Bloodstone
+A red gem that strengthens whoever carries it and burns any monster near it, handed down through the Bloodstone family of hunters.
+
+## Multiversal Power Core
+aliases: power core
+universe: earth-616
+related: Kang, Janet van Dyne
+The power source of Kang's ship, which Janet van Dyne made enormous so that he could never leave the Quantum Realm.
+
+## The Harvest
+aliases: Harvest
+universe: earth-616
+related: Nick Fury, Gravik, G'iah, Super-Skrull
+A collection of DNA from the heroes who fought in the Battle of Earth, hidden by Nick Fury in Finland, which could give a Skrull their powers.

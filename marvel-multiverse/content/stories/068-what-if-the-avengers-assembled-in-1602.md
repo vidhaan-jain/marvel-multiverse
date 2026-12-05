@@ -7,7 +7,7 @@ source: What If…?, Season 2
 
 ::: what-if
 
-Remember Captain Carter, the Peggy Carter who took the super-soldier serum instead of Steve Rogers, and who came out of a portal at the end of the Second World War into the twenty-first century. Remember the Hydra Stomper, and the day she learned that the man inside it was Steve, alive after all these years, brainwashed by the Red Room into a weapon. Remember the hidden base in Sokovia, where Steve woke up as himself and they almost kissed, and the Red Room Academy appearing in the sky above them. Remember Peggy telling him that she was tired of fighting and only wanted to be with him, and Steve looking up at the floating fortress, and flying straight into it, and tearing it apart in a blaze of fire while she screamed at him not to leave her.
+Steve had flown into the Red Room Academy and torn it apart, and Captain Carter was alone again.
 
 Afterwards, Natasha found Peggy stealing one of Stark's cars. Peggy still believed Steve was out there somewhere. He could be saved, she said, and she was going to find him. Natasha smiled, and said she was coming with her.
 
@@ -37,7 +37,7 @@ She was thrown into the Tower of London. In her cell, she called on the Watcher 
 
 In Stark's workshop, the inventor showed them his machine. It could find the forerunner and send them back to their own time. Rogers and his outlaws arrived, and together they planned the job. The king was holding court in the great hall the next day. They would steal the sceptre in front of everyone.
 
-At the court session, a rift opened in the middle of the hall, and the Scarlet Witch threw up her hands and held it back with all her strength. Then the Hulk came crashing through the doors, and the attack began. Stark ran for the throne with his device. Peggy went for the king. Rogers drew his sword on Sir Happy Hogan, and in the duel, Rogers sliced the feather off Hogan's hat. Hogan lost his temper, and as he did, his body swelled and turned purple. He was a Hulk too, of a kind. Remember the universe where Happy Hogan was injected with Hulk blood on Christmas Eve. Here too, something like it had happened.
+At the court session, a rift opened in the middle of the hall, and the Scarlet Witch threw up her hands and held it back with all her strength. Then the Hulk came crashing through the doors, and the attack began. Stark ran for the throne with his device. Peggy went for the king. Rogers drew his sword on Sir Happy Hogan, and in the duel, Rogers sliced the feather off Hogan's hat. Hogan lost his temper, and as he did, his body swelled and turned purple. He was a Hulk too, of a kind. Something like it had happened in another universe too, to another Happy Hogan, on a Christmas Eve.
 
 The great hall became a battlefield. The two Hulks crashed into each other. The outlaws fought the Yellowjackets. Peggy fought King Thor, who drew a sword made of vibranium. Wanda froze the king where he stood. Fury knocked down a guard, snatched up the sceptre and threw it to Stark, and Stark slammed it into his machine. The rift broke free of Wanda's grip and began to swallow the hall, and Stark switched the machine on.
 
@@ -53,7 +53,7 @@ Peggy: I'm sure somewhere out there, we do.
 
 She sent him home. The light swallowed him, and the rifts in the sky closed one by one. The hall grew quiet, and the people in it began to change and fade, as the world put itself back into the shape it was always meant to have. When it was over, Peggy stood alone in the great hall of a world that had been saved, and that would never remember her.
 
-Some time later, she sat alone at a table in a tavern, with a drink in front of her. She thought the Watcher had come to talk to her again. A man sat down across from her. He had grey streaks in his dark hair and a long cloak, and his eyes were very tired. It was Strange Supreme, the sorcerer who had once destroyed his own universe trying to save the woman he loved, and who had chosen to stay in the little bubble of what was left of it, guarding Zola and Killmonger forever. Remember him fighting beside Peggy and the Guardians of the Multiverse against Ultron. Somehow, he had left his bubble.
+Some time later, she sat alone at a table in a tavern, with a drink in front of her. She thought the Watcher had come to talk to her again. A man sat down across from her. He had grey streaks in his dark hair and a long cloak, and his eyes were very tired. It was Strange Supreme, the sorcerer who had once destroyed his own universe trying to save the woman he loved, and who had chosen to stay in the little bubble of what was left of it, guarding Zola and Killmonger forever. Somehow, he had left his bubble.
 
 He told her he had a story to tell her.
 

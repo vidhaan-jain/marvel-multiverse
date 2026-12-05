@@ -10,19 +10,19 @@ source: Avengers: Endgame (2019), opening; Agents of S.H.I.E.L.D., Seasons 5–6
 
 On the afternoon of the Snap, in 2018, on a farm in Missouri, Clint Barton was teaching his daughter Lila how to shoot a bow.
 
-Remember Clint, the archer, who had broken the Accords to fight beside Steve Rogers at the airport in Germany. He had made a deal with the government afterwards, and he had been living quietly under house arrest with his wife, Laura, and their three children, a long way from any war. That afternoon, Laura was laying out hot dogs on a picnic table in the sun, and the boys were playing in the grass, and Lila hit the middle of the target and grinned at her father.
+Clint Barton had made a deal with the government afterwards, and he had been living quietly under house arrest with his wife, Laura, and their three children, a long way from any war. That afternoon, Laura was laying out hot dogs on a picnic table in the sun, and the boys were playing in the grass, and Lila hit the middle of the target and grinned at her father.
 
 Clint turned to get another arrow. When he turned back, Lila was gone. He called her name. There was only a little grey dust drifting over the grass where she had stood. He ran to the picnic table, shouting for Laura, for his sons. The table was empty, and the hot dogs were still on the plates.
 
 Far out in space, in the Guardians' ship, the Benatar, Tony Stark and Nebula were drifting home from Titan.
 
-Remember Titan, where Tony had held Peter Parker as he turned to dust, and Nebula, the last person left beside him. They had patched the Benatar together and taken off, and then its fuel cells had cracked, and the engines had died, and they were stuck in the dark a very long way from Earth. They played a game with folded paper to pass the time, and Nebula, who had never played a game in her life, beat him at it and did not smile. She fixed his wounds without saying much. Tony was not eating. He grew thin. On the twenty-second day, the ship's oxygen was nearly gone.
+On Titan, Tony and Nebula had patched the Benatar together and taken off, and then its fuel cells had cracked, and the engines had died, and they were stuck in the dark a very long way from Earth. They played a game with folded paper to pass the time, and Nebula, who had never played a game in her life, beat him at it and did not smile. She fixed his wounds without saying much. Tony was not eating. He grew thin. On the twenty-second day, the ship's oxygen was nearly gone.
 
 Tony switched on his helmet and recorded a message for Pepper. He told her that he was all right, that he had been dreaming about her, and that if she found the recording, he hoped she would not feel bad about it. Then he lay down on the floor of the cockpit and closed his eyes.
 
 A light filled the windows. A woman was floating outside the ship, glowing gold, looking in at him.
 
-Remember Carol Danvers, the pilot who had become Captain Marvel in 1995, who had saved the Skrulls from the Kree and then flown off into space to free the captives still held by the Supreme Intelligence. Before she left, she had given Nick Fury a pager, for emergencies only. For more than twenty years, Fury had never pressed it. On the day of the Snap, with the world falling to dust around him, he finally did.
+Before Carol Danvers left Earth in 1995, she had given Nick Fury a pager, for emergencies only. For more than twenty years, Fury had never pressed it. On the day of the Snap, with the world falling to dust around him, he finally did.
 
 The message had found her far across the galaxy. She came home as fast as she could, and on the way she found the Benatar, dark and dead and drifting. She picked up the whole ship in her hands and carried it back to Earth.
 
@@ -66,13 +66,13 @@ The Stones were gone, and so was any hope of bringing anyone back. The Avengers 
 
 That same year, on Earth-616 S, the S.H.I.E.L.D. branch, Phil Coulson woke up on a space station, and the first thing he did was look out of a window.
 
-Remember the diner where the team had sat down for one quiet meal after beating AIDA, and the stranger who had frozen them all where they sat. Coulson, May, Daisy, Simmons, Mack and Yo-Yo had been carried off together. Fitz had not been with them. Now they were somewhere cold and grey, with metal corridors and recycled air, and through the window they could see the Earth below them.
+Coulson, May, Daisy, Simmons, Mack and Yo-Yo had been carried off together. Fitz had not been with them. Now they were somewhere cold and grey, with metal corridors and recycled air, and through the window they could see the Earth below them.
 
 It was broken. Great chunks of the planet had been torn away and were floating around it in a ring of rubble. The station was called the Lighthouse, and the year was 2091. They had been thrown seventy-three years into the future.
 
 The people living in the Lighthouse were the last humans alive. They believed that the Earth had been destroyed long ago, and they believed they knew who had done it: a woman called Quake, the Destroyer of Worlds. Daisy heard the name and felt sick.
 
-The Lighthouse was ruled by the Kree. Remember the Kree, who had made the Inhumans long ago in their experiments on early humans. Here, a cold Kree aristocrat named Kasius ran the station like a farm. The humans were his cattle, kept in line by collars and fear. Young Inhumans were put through Terrigenesis, and those with useful powers were sold at auction to rich Kree as servants and fighters. Kasius's right hand was a woman named Sinara, who killed with a pair of floating metal spheres.
+The Lighthouse was ruled by the Kree. Here, a cold Kree aristocrat named Kasius ran the station like a farm. The humans were his cattle, kept in line by collars and fear. Young Inhumans were put through Terrigenesis, and those with useful powers were sold at auction to rich Kree as servants and fighters. Kasius's right hand was a woman named Sinara, who killed with a pair of floating metal spheres.
 
 The team split up to survive. Simmons was taken as a servant in Kasius's house, and sold to a Kree noblewoman. Daisy was captured and forced to fight in Kasius's arena, where she met a gentle telepath named Ben who told her Kasius meant to destroy the station. Coulson and May found a reluctant guide in a scavenger named Deke Shaw, a young man with a lot of opinions and very few loyalties, who knew every secret way through the Lighthouse. Mack and Yo-Yo found the human resistance, led by a woman named Tess.
 
@@ -122,7 +122,7 @@ And Simmons went into space. The Fitz who had died in Chicago was the Fitz who h
 
 In Los Angeles, the Runaways were trying to rescue three of their own.
 
-Remember the possessed parents of Pride, taken over by the Gibborim, Jonah's people, who had captured Karolina Dean, Chase Stein and his mother, Janet. The Gibborim needed human bodies to live in, and they meant to keep their prisoners for that. Karolina, Chase and Janet were trapped inside a strange dream world, a program the Gibborim called the Healing Algorithm, while their bodies lay in the real world. The Runaways set a trap to get them back. In the dream world, Janet held the door open so her son and Karolina could escape, and she stayed behind, and died.
+The Gibborim, inside the bodies of the parents of Pride, had captured Karolina Dean, Chase Stein and his mother, Janet. They needed human bodies to live in, and they meant to keep their prisoners for that. Karolina, Chase and Janet were trapped inside a strange dream world, a program the Gibborim called the Healing Algorithm, while their bodies lay in the real world. The Runaways set a trap to get them back. In the dream world, Janet held the door open so her son and Karolina could escape, and she stayed behind, and died.
 
 During the rescue, Nico Minoru was pulled into a dark place she had never seen before, and met a beautiful woman who seemed to know her. She called herself Morgan le Fay. She was a sorceress from long ago, trapped in a dark dimension, and she was very interested in Nico's magic.
 
@@ -134,7 +134,7 @@ The Runaways woke up in the Dark Dimension. They met a strange old man there cal
 
 Six months had passed on Earth. Everyone in Los Angeles had a new phone, the Corvus, and everyone was obsessed with it. Robert Minoru admitted that Morgan was controlling him. The phones were hers. Nico found a recording Robert had made of the Darkhold, the book of dark magic, and when she read from it, she opened a portal into the Darkforce. Two strangers stepped out of the darkness.
 
-They were Tandy Bowen and Tyrone Johnson. Remember Cloak and Dagger, who had left New Orleans together to become heroes. They had been following a trail of missing young people across the country, and the trail had led them into the dark and out again, into the Runaways' house.
+They were Tandy Bowen and Tyrone Johnson. They had left New Orleans together, and had been following a trail of missing young people across the country, and the trail had led them into the dark and out again, into the Runaways' house.
 
 The Runaways tried to expose Morgan's phones to the world. Molly fell for a boy. The Minoru family, Nico, Tina and Robert, came together for once to steal Morgan's greatest treasure, the Darkhold. Cloak and Dagger broke into Morgan's headquarters and freed the Runaways who had been kidnapped there, and Geoffrey Wilder with them.
 

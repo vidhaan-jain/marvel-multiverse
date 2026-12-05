@@ -10,7 +10,7 @@ source: Inhumans (2017); Runaways, Season 1; Cloak & Dagger, Season 1; The New M
 
 In the autumn of 2017, on Earth-616 S, the S.H.I.E.L.D. branch, the people of Earth had grown used to Inhumans turning up among them: a teenager who glowed, a neighbour who could move metal, a stranger who walked through walls. What almost nobody on Earth knew was that there was a whole city of them, and that it was on the Moon.
 
-Remember the Kree, who came to Earth long ago and experimented on early humans, trying to build soldiers. Some of the people they changed stayed hidden among humanity, and their descendants became the Inhumans of Afterlife. Others left the Earth altogether. They built a city called Attilan on the far side of the Moon, where no telescope could see it, and lived there behind a dome for thousands of years. Every young person in Attilan went through Terrigenesis on coming of age, stepping into the mist of the Terrigen crystals and coming out with whatever gift lay hidden in their blood.
+Some of the people the Kree had changed stayed hidden among humanity, and their descendants became the Inhumans of Afterlife. Others left the Earth altogether. They built a city called Attilan on the far side of the Moon, where no telescope could see it, and lived there behind a dome for thousands of years. Every young person in Attilan went through Terrigenesis on coming of age, stepping into the mist of the Terrigen crystals and coming out with whatever gift lay hidden in their blood.
 
 The gifts decided everything. Those who came out with powers became the ruling class. Those whose gifts were useless, or strange, or too weak, were sent down into the mines to work for the rest. The city had a king, and a royal family, and a council of elders who kept the old ways.
 
@@ -172,7 +172,7 @@ Strange things began to happen in the hospital. Each of the teenagers started se
 
 Reyes and Illyana both worked out what was happening. Dani was causing it. Her power was to take a person's deepest fears and make them real.
 
-Dr. Reyes did not work for the X-Men. She worked for the Essex Corporation. Remember Essex Corp, the name on the case that once carried Logan's blood out of a ruined facility. Essex had built this hospital to find and train young mutants as weapons, and now Reyes reported back about Dani. Her orders came back at once: take samples of the girl's DNA, and then kill her.
+Dr. Reyes did not work for the X-Men. She worked for the Essex Corporation. Essex had built this hospital to find and train young mutants as weapons, and now Reyes reported back about Dani. Her orders came back at once: take samples of the girl's DNA, and then kill her.
 
 Reyes strapped Dani to a gurney. Dani panicked, and her power broke loose completely. Every fear in the building came alive at once. The Smiling Men came for Illyana and Sam, grinning in their suits. Roberto was attacked, and tried to break out through the dome as it began to shrink. Rahne, who had never trusted the doctor, turned into a half-wolf and attacked Reyes, and Reyes fled.
 

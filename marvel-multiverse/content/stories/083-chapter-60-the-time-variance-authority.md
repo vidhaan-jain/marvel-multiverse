@@ -10,7 +10,7 @@ source: Agents of S.H.I.E.L.D., Season 7; Deadpool & Wolverine (2024)
 
 The Zephyr hung in the sky over New York, invisible, in the year 1931.
 
-Remember the Chronicoms, the race of robots whose planet had been destroyed, and who wanted Earth for themselves, and the time drive Fitz had built into the Zephyr before he vanished. The Chronicoms had gone back in time to destroy S.H.I.E.L.D. before it was ever born. If they changed the past, every agent of S.H.I.E.L.D. would never have existed, and Earth would be theirs. Coulson's old team had followed them.
+The Chronicoms had gone back in time to destroy S.H.I.E.L.D. before it was ever born. If they changed the past, every agent of S.H.I.E.L.D. would never have existed, and Earth would be theirs. Coulson's old team had followed them.
 
 The man who stepped out of the chamber in the Zephyr's laboratory had Phil Coulson's face, and his voice, and his memories, and his terrible jokes. He was a Life Model Decoy, a robot built by Simmons with Chronicom technology and every memory S.H.I.E.L.D. had ever recorded of its old director. He knew he was not really Coulson. He knew that the real Coulson had died, quietly, on a beach in Tahiti, at the end of a borrowed life. He did not know what that made him. He did not have time to find out. He knew everything there was to know about American history, and they were going to need it.
 
@@ -18,7 +18,7 @@ There were not many of them left. Mack, the big, gentle mechanic, was the direct
 
 In New York, in 1931, prohibition was still the law. Alcohol was forbidden, and people drank it in secret bars called speakeasies. Three Chronicoms had stolen the faces of three police officers and were hunting someone. The team found out who. They were going to kill a young man named Wilfred Malick, Freddy, at a party for the governor, Franklin Roosevelt.
 
-Remember Gideon Malick, the industrialist who had brought the ancient Inhuman Hive home through the Monolith. Freddy was his father. Freddy was a nobody now, a young thief running errands for gangsters, but he would grow up to help build Hydra inside S.H.I.E.L.D. If the Chronicoms killed him, Hydra would never grow inside S.H.I.E.L.D., and the history the team knew would come apart. To save S.H.I.E.L.D., they would have to save Hydra.
+Freddy was Gideon Malick's father. Freddy was a nobody now, a young thief running errands for gangsters, but he would grow up to help build Hydra inside S.H.I.E.L.D. If the Chronicoms killed him, Hydra would never grow inside S.H.I.E.L.D., and the history the team knew would come apart. To save S.H.I.E.L.D., they would have to save Hydra.
 
 So they protected Freddy Malick. They fought the Chronicoms at the party, and saved him, and he never knew it.
 
@@ -28,7 +28,7 @@ Freddy had a contact, a woman named Viola, who was carrying a bottle of somethin
 
 The time drive pulled the Zephyr forward without warning. Enoch was left behind in 1931. He shrugged, and got a job as a barman in Koenig's speakeasy, and waited.
 
-The Zephyr came down in 1955, in the desert near a secret base called Area 51, where S.H.I.E.L.D. was young and still being built. The team kidnapped a S.H.I.E.L.D. agent named Gerald Sharpe, and Coulson took his place, and Simmons pretended to be Peggy Carter, until a sharp-eyed agent named Daniel Sousa saw through them both. Remember Sousa, the quiet man with one leg who had worked beside Peggy Carter in New York and Los Angeles. He was a founding agent of S.H.I.E.L.D. now.
+The Zephyr came down in 1955, in the desert near a secret base called Area 51, where S.H.I.E.L.D. was young and still being built. The team kidnapped a S.H.I.E.L.D. agent named Gerald Sharpe, and Coulson took his place, and Simmons pretended to be Peggy Carter, until a sharp-eyed agent named Daniel Sousa saw through them both. Sousa was a founding agent of S.H.I.E.L.D. now.
 
 The Chronicoms were inside Project Helius, an experimental power source in the base, and they meant to blow it up and destroy S.H.I.E.L.D. in a single blast. Daisy and Simmons built a device that sent out a wave that switched off every machine in the area. It stopped the Chronicoms. It also switched off Coulson.
 
@@ -48,7 +48,7 @@ Nathaniel Malick came to Afterlife, and charmed Kora, and turned her against the
 
 The Zephyr was caught in a vortex in time. Daisy found herself living the same few hours over and over, and every time it ended, she forgot it all. Coulson, on his hard drive, plugged into the ship, had been looping longer, and remembered. Every loop, something went wrong. Coulson worked out why. Enoch, who had rejoined them in 1983 after waiting fifty years, had been programmed by Fitz to protect the secret in Simmons's head at all costs, and every time they tried to remove the chip, the loop reset to protect it. To break the loop, Enoch gave up his own power core to fix the time drive. He died. He told them that this was their final mission.
 
-In 1983, Nathaniel recruited a young soldier named John Garrett. Remember Garrett, the Clairvoyant, who had once hunted Coulson for the secret of his return. Here he was young and cocky, and Nathaniel had worked out how to move Inhuman powers from one person to another. Daisy learned that Kora was her half-sister, the daughter Jiaying had had before Daisy. She did not tell Jiaying who she was. Nathaniel killed Gordon, the eyeless Inhuman who teleported, and took his power for Garrett. Then he killed Jiaying, and told Kora, before he did it, that Jiaying had another daughter: Daisy. Garrett kidnapped Simmons. Nathaniel stole the Zephyr, not knowing that Deke was hiding on board.
+In 1983, Nathaniel recruited a young soldier named John Garrett. He was young and cocky, and Nathaniel had worked out how to move Inhuman powers from one person to another. Daisy learned that Kora was her half-sister, the daughter Jiaying had had before Daisy. She did not tell Jiaying who she was. Nathaniel killed Gordon, the eyeless Inhuman who teleported, and took his power for Garrett. Then he killed Jiaying, and told Kora, before he did it, that Jiaying had another daughter: Daisy. Garrett kidnapped Simmons. Nathaniel stole the Zephyr, not knowing that Deke was hiding on board.
 
 Nathaniel wanted to find Fitz. He used a machine to dig through Simmons's memories. He could not find Fitz, so he took her memory of him away. Simmons woke up and did not know who Fitz was. Kora pretended she wanted to work with S.H.I.E.L.D., then shut down the Lighthouse's power, and let Sibyl inside. A Chronicom fleet came out of nowhere, using everything Sibyl had stolen, and destroyed S.H.I.E.L.D. bases all over the world.
 
@@ -68,7 +68,7 @@ A year later, the team met once more, by hologram, the way old friends do. Fitz 
 
 Six years after Happy Hogan told him no, on his birthday, Wade Wilson had a party.
 
-Remember Wade, who had saved Vanessa and Peter with Cable's time machine, and gone to Earth-616 to join the Avengers, and been sent home. He had hung up the red suit. He sold cars now, with Peter, in a shabby showroom, and he was terrible at it. Vanessa had left him. They had stayed friends, the kind of friends who were still in love and did not know what to do about it. She came to his party anyway. Blind Al came, and Dopinder, and Peter, and Colossus, and Yukio and Negasonic. They sang. Wade made a speech about how his life had been a disappointment.
+Wade had hung up the red suit. He sold cars now, with Peter, in a shabby showroom, and he was terrible at it. Vanessa had left him. They had stayed friends, the kind of friends who were still in love and did not know what to do about it. She came to his party anyway. Blind Al came, and Dopinder, and Peter, and Colossus, and Yukio and Negasonic. They sang. Wade made a speech about how his life had been a disappointment.
 
 In the middle of the party, a door of orange light opened in the wall, and soldiers in brown uniforms walked through it.
 
@@ -78,7 +78,7 @@ In the middle of the party, a door of orange light opened in the wall, and soldi
 
 The Time Variance Authority had changed.
 
-Remember the TVA, the office at the end of time, and Loki, who had sat down on a throne at the heart of the timelines and held them together in the shape of a tree, so that every branch could grow. The TVA no longer pruned branches. It watched over them, and Hunter B-15 led it. But not everyone at the TVA had agreed with the change, and not everyone did what they were told.
+The TVA no longer pruned branches. It watched over them, and Hunter B-15 led it. But not everyone at the TVA had agreed with the change, and not everyone did what they were told.
 
 Wade was brought to the office of Mr. Paradox, a friendly, sweaty, smiling man in a suit and tie who talked very fast and was clearly very pleased with himself. Paradox had a job for him. He showed Wade a wall of screens, and on the screens was the Sacred Timeline, Earth-616, the home of the Avengers. Paradox offered him a place there. A future, a purpose. Everything he had always wanted.
 
@@ -114,9 +114,9 @@ Wade dragged him back to the TVA anyway, and showed him to Paradox, and told Par
 
 So Paradox sent them both to the Void.
 
-They landed in the purple dust at the end of time. Remember the Void, where everything the TVA pruned had gone, and Alioth, the great storm cloud that devoured whatever it touched. The Void had changed too. It was ruled now by someone. In the middle of the wasteland, inside the giant fallen body of an Ant-Man from another universe, lay her fortress.
+They landed in the purple dust at the end of time. The Void had changed too. It was ruled now by someone. In the middle of the wasteland, inside the giant fallen body of an Ant-Man from another universe, lay her fortress.
 
-Wade and Logan met a man there, cheerful and handsome and warm, who burst into flames when he was happy. Remember Earth-121698, and the Fantastic Four of that world, and Johnny Storm, the Human Torch. Johnny had been pruned from his world and dropped here, and he was still smiling. Then soldiers caught all three of them, and took them to the fortress, and to its ruler.
+Wade and Logan met a man there, cheerful and handsome and warm, who burst into flames when he was happy. He was Johnny Storm, the Human Torch of Earth-121698, and he had been pruned from his world and dropped here, and he was still smiling. Then soldiers caught all three of them, and took them to the fortress, and to its ruler.
 
 Her name was Cassandra Nova. She was Charles Xavier's twin sister, bald and pale and with the same mind-power as her brother, and none of his kindness. She had been born in her brother's shadow, and thrown away, and she had never forgiven him. She had ended up in the Void and made herself its queen, and the TVA, under a deal with Paradox, let her rule it as long as she kept its exiles in line. She could reach into a person's body as easily as into their mind. She reached inside Johnny Storm, and he died. Then she fed Wade and Logan to Alioth.
 
@@ -124,13 +124,13 @@ They escaped. They fought each other, in a car, all the way across the Void, bec
 
 There were four of them, hiding from Cassandra in the Void.
 
-There was Elektra Natchios. Remember Earth-701306, the assassin who had been brought back to life by Stick and who had saved a girl named Abby. There was Blade, the Daywalker from Earth-26320, whom the vampires had never been able to kill. There was Gambit, a Cajun mutant who could charge any object with explosive energy, and who talked so fast that no one could understand a word. And there was a young woman with claws in her hands and her feet, as fierce as Logan himself. Her name was Laura. She came from a world where she had been made in a laboratory from Logan's own blood, and where her Logan had died protecting her. She knew this Logan was not hers. She looked at him anyway, and something passed between them.
+There was Elektra Natchios, of Earth-701306. There was Blade, the Daywalker from Earth-26320, whom the vampires had never been able to kill. There was Gambit, a Cajun mutant who could charge any object with explosive energy, and who talked so fast that no one could understand a word. And there was a young woman with claws in her hands and her feet, as fierce as Logan himself. Her name was Laura. She came from a world where she had been made in a laboratory from Logan's own blood, and where her Logan had died protecting her. She knew this Logan was not hers. She looked at him anyway, and something passed between them.
 
 All of them had been pruned and forgotten. All of them were waiting for a way out.
 
 Logan did not want to be a hero. He had tried that once, and failed. But Wade kept talking, and Laura kept looking at him, and in the end he put on his mask and joined them.
 
-They attacked Cassandra's fortress. Wade had found a Juggernaut's helmet, which blocked any mind from getting inside it. Remember the Juggernaut, the giant who had once torn Wade in half outside the orphanage. Wade wore it. They fought Cassandra's soldiers, and the resistance fought beside them, and for a moment they had her. Then one of her own followers turned on her. It was Pyro. Remember the boy who could control fire, who had walked out of the X-Men to follow Magneto. He had been pruned too, and he had been working for Paradox all along.
+They attacked Cassandra's fortress. Wade had found a Juggernaut's helmet, which blocked any mind from getting inside it. Wade wore it. They fought Cassandra's soldiers, and the resistance fought beside them, and for a moment they had her. Then one of her own followers turned on her. It was Pyro. He had been pruned too, and he had been working for Paradox all along.
 
 Cassandra lay hurt. Logan persuaded Wade to take off the helmet and let her heal, so that she could open a doorway home for them, using a sling ring she had taken from a sorcerer. She opened it, and Wade and Logan went through it, back to Earth-10005 B.1.
 

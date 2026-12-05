@@ -18,7 +18,7 @@ On Thanos's left hand was a golden gauntlet with six empty places for six stones
 
 Thanos wanted the Tesseract. Loki, standing among the bodies, said they did not have it. Then Thanos squeezed Thor's head with the Power Stone, and Thor screamed, and Loki gave in. He held out his hand, and the Tesseract appeared in it.
 
-At that moment, the Hulk came roaring out of the shadows and threw himself at Thanos. Remember the Hulk, who had come to Asgard's last battle and fought the wolf Fenris on the Bifrost. For a few seconds the Hulk was winning. Then Thanos started to fight properly. He moved like a soldier, blocked every punch, and then hammered the Hulk to the floor and beat him until he did not move.
+At that moment, the Hulk came roaring out of the shadows and threw himself at Thanos. For a few seconds the Hulk was winning. Then Thanos started to fight properly. He moved like a soldier, blocked every punch, and then hammered the Hulk to the floor and beat him until he did not move.
 
 Heimdall, lying wounded near the wall, called up the last of the dark magic he had and opened the Bifrost one final time. It wrapped around the Hulk and carried him away, out of the ship, towards Earth. Thanos turned, took Corvus Glaive's long black blade from his hand, and drove it through Heimdall's heart.
 
@@ -38,9 +38,9 @@ Banner: Thanos is coming.
 
 Strange went to fetch Tony Stark. Tony was in Central Park, jogging with Pepper Potts. They were engaged now. He had been dreaming the night before that they had a son, and that they named him after Pepper's uncle. Strange stepped out of a sparkling portal and asked him to come with him. Tony recognised Bruce at once, and the two old friends hugged in the hall of the Sanctum.
 
-Wong and Strange explained. There were six Infinity Stones, each one controlling a different part of existence: Space, Mind, Reality, Power, Soul and Time. Thanos had sent the Chitauri to New York. He had been behind it all along. Remember Loki's invasion, and the scepter that held the Mind Stone, and the Chitauri pouring out of the hole in the sky over Stark Tower. If Thanos gathered all six, he could wipe out half the life in the universe with a snap of his fingers.
+Wong and Strange explained. There were six Infinity Stones, each one controlling a different part of existence: Space, Mind, Reality, Power, Soul and Time. Thanos had sent the Chitauri to New York. He had been behind it all along. If Thanos gathered all six, he could wipe out half the life in the universe with a snap of his fingers.
 
-Two of the Stones were on Earth. One was the Time Stone, inside the Eye of Agamotto around Strange's neck. Strange had sworn to protect it with his life. The other was the Mind Stone, in the forehead of Vision, the android Tony had helped create from Ultron's body. Tony told them Vision had gone off the grid with Wanda Maximoff. Bruce asked about Steve Rogers, and Tony did not want to talk about Steve. Remember the war in Siberia, and the shield Steve had left on the floor of the bunker. But Tony still had a phone Steve had sent him afterwards, with a promise to come if he was ever needed. He looked at it, and did not call.
+Two of the Stones were on Earth. One was the Time Stone, inside the Eye of Agamotto around Strange's neck. Strange had sworn to protect it with his life. The other was the Mind Stone, in the forehead of Vision, the android Tony had helped create from Ultron's body. Tony told them Vision had gone off the grid with Wanda Maximoff. Bruce asked about Steve Rogers, and Tony did not want to talk about Steve. But Tony still had a phone Steve had sent him afterwards, with a promise to come if he was ever needed. He looked at it, and did not call.
 
 Then a giant ring-shaped ship came down over Greenwich Village. Ebony Maw and Cull Obsidian had come for the Time Stone. Tony, Strange, Wong and Bruce ran out into the street. Bruce tried to turn into the Hulk, and for the first time in his life, the Hulk refused to come. He was afraid. He would not come out after what Thanos had done to him.
 
@@ -56,7 +56,7 @@ Out in space, the Guardians of the Galaxy were flying along in their ship, singi
 
 They pulled him aboard. Mantis put him to sleep and woke him up with her powers, and Thor sat up, and asked who they were. The Guardians were Peter Quill, called Star-Lord; Gamora, the daughter of Thanos; Drax the Destroyer; Rocket, the talking raccoon; Mantis, the empath; and Groot, who had been a baby the last time anyone had seen him and was now a sulky teenager who spent all his time playing a video game.
 
-Thor told them what had happened. Thanos had the Power Stone and the Space Stone. He would go for the Reality Stone next, which was on Knowhere, a mining colony built inside the head of a dead Celestial. Remember the Aether, the red mist that Thor had fought at the Convergence in London, and the two Asgardian warriors who had carried it to Knowhere and left it with the Collector for safekeeping.
+Thor told them what had happened. Thanos had the Power Stone and the Space Stone. He would go for the Reality Stone next, which was on Knowhere, a mining colony built inside the head of a dead Celestial. The Aether was there, left with the Collector for safekeeping.
 
 Thor did not want to go to Knowhere. He needed a new weapon. His hammer was gone, and to fight Thanos he needed something stronger. He would go to Nidavellir, the forge of the dwarves, where Mjolnir had been made. Rocket and Groot went with him in the small pod. Quill, Gamora, Drax and Mantis flew to Knowhere to stop Thanos taking the Stone.
 
@@ -68,9 +68,9 @@ On Knowhere, the place was quiet. Thanos was already there, torturing the Collec
 
 Then the scene around her dissolved like smoke. Thanos was standing there, unhurt, holding the Reality Stone in his gauntlet. He had found the Aether before they arrived, and everything they had seen had been an illusion. He grabbed Gamora. Quill raised his gun and pointed it at her, as he had promised. He pulled the trigger, and bubbles came out of the barrel. Thanos had turned his gun's blast into bubbles with the Reality Stone, and he carried Gamora away.
 
-On the Sanctuary II, Thanos had another prisoner: Nebula, his other daughter. Remember Nebula, the girl taken from her own world as a baby and raised by Thanos, who had made her fight Gamora over and over and replaced a piece of her body with metal every time she lost. Nebula had tried to kill Thanos and had been caught. Now he hung her up in a frame and pulled her body apart, slowly, piece by piece, in front of Gamora. Gamora could not bear it. She told him where the Soul Stone was. It was on Vormir.
+On the Sanctuary II, Thanos had another prisoner: Nebula, his other daughter. Nebula had tried to kill Thanos and had been caught. Now he hung her up in a frame and pulled her body apart, slowly, piece by piece, in front of Gamora. Gamora could not bear it. She told him where the Soul Stone was. It was on Vormir.
 
-Thanos took Gamora to Vormir. It was a dark planet of rocks and cold blue light, and at the top of a mountain stood a strange figure in a cloak, floating above the ground, with no face. Remember Johann Schmidt, the Red Skull, who had grabbed the Tesseract on the Valkyrie and been pulled across the universe. This was where he had landed, and he had been here ever since, cursed to guard the Soul Stone and to tell every traveller who came what it cost.
+Thanos took Gamora to Vormir. It was a dark planet of rocks and cold blue light, and at the top of a mountain stood a strange figure in a cloak, floating above the ground, with no face. It was the Red Skull. This was where the Tesseract had thrown him, and he had been here ever since, cursed to guard the Soul Stone and to tell every traveller who came what it cost.
 
 Red Skull: A soul for a soul.
 
@@ -92,7 +92,7 @@ Strange: One.
 
 In Edinburgh, in Scotland, Wanda Maximoff and Vision had been living together secretly for two years, hiding from the world after the Accords made them both fugitives. Vision could change his body to look like a human, with a human face. That night they were walking by the river, talking about making it real, about staying together for good, when Proxima Midnight and Corvus Glaive attacked them. Corvus stabbed Vision with a spear that could hurt him, and the Mind Stone in his head began to flicker.
 
-Then Captain America walked out of the dark. Remember Steve, who had broken his friends out of the Raft. For two years, he had been on the run with Natasha Romanoff and Sam Wilson, fighting in secret around the world. Steve, Natasha and Sam beat back Proxima and Corvus, and the two of them fled.
+Then Captain America walked out of the dark. For two years, he had been on the run with Natasha Romanoff and Sam Wilson, fighting in secret around the world. Steve, Natasha and Sam beat back Proxima and Corvus, and the two of them fled.
 
 They took Wanda and Vision back to the Avengers Compound in upstate New York. Rhodey was there, walking with metal braces on his legs. On a hologram, Secretary of State Thaddeus Ross demanded that they all be arrested. Rhodey hung up on him. Bruce was there too, and he and Natasha looked at each other for the first time since Sokovia, awkwardly.
 

@@ -121,6 +121,13 @@ export const THEMES = {
     border: '#d9b45a',
     card: 'linear-gradient(160deg, #13223a 0%, #070c16 100%)',
   },
+  'earth-1127': {
+    name: 'Earth-1127',
+    nickname: 'A world on a collision course with Earth-10005 B.1',
+    frame: '#1a1206',
+    border: '#d98a2b',
+    card: 'linear-gradient(160deg, #2a1a08 0%, #0e0904 100%)',
+  },
   'spider-verse': {
     name: 'The Spider-Verse',
     nickname: 'The web of Spider-People worlds: Miles, Gwen and the worlds they visit',

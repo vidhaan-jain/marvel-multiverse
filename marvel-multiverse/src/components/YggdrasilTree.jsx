@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { colorFor } from '../lib/universes.js';
+import { useDoom, SURVIVE_TREE, collapseSeen, markCollapseSeen } from '../lib/doomsday.js';
 import { THEMES } from '../lib/themes.js';
 import { themeIdFor } from '../lib/treeLayout.js';
 
@@ -53,6 +54,19 @@ export default function YggdrasilTree({ layout, matchSet, selectedId, onSelect, 
   const drag = useRef({ moved: false });
   const anim = useRef(0);
   const [tip, setTip] = useState(null);
+  const doom = useDoom();
+  const [doomPlay, setDoomPlay] = useState(false);
+  useEffect(() => {
+    if (!doom || collapseSeen('tree')) return;
+    setDoomPlay(true);
+    const t = setTimeout(() => {
+      setDoomPlay(false);
+      markCollapseSeen('tree');
+    }, 5200);
+    return () => clearTimeout(t);
+  }, [doom]);
+  // which branches survive Doomsday (a What If twig never does)
+  const lineDoomed = (id) => doom && !SURVIVE_TREE.has(id);
   const [until, setUntil] = useState(layout.maxOrder);
   const [playing, setPlaying] = useState(false);
   const [legend, setLegend] = useState(true);
@@ -209,6 +223,42 @@ export default function YggdrasilTree({ layout, matchSet, selectedId, onSelect, 
     [layout, fitAll, flyToBox]
   );
   useEffect(() => flyTo(focus), [focus, flyTo]);
+
+  // ---------- keyboard: + and − zoom, arrows move, 0 shows the whole tree
+  useEffect(() => {
+    const onKey = (ev) => {
+      if (/input|select|textarea/i.test(document.activeElement?.tagName || '')) return;
+      const step = 120;
+      if (ev.key === '+' || ev.key === '=') zoomBy(1.3);
+      else if (ev.key === '-' || ev.key === '_') zoomBy(1 / 1.3);
+      else if (ev.key === '0') fitAll();
+      else if (ev.key.startsWith('Arrow')) {
+        cancelAnimationFrame(anim.current);
+        view.current.x += ev.key === 'ArrowLeft' ? step : ev.key === 'ArrowRight' ? -step : 0;
+        view.current.y += ev.key === 'ArrowUp' ? step : ev.key === 'ArrowDown' ? -step : 0;
+        apply();
+      } else return;
+      ev.preventDefault();
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  });
+  const onDouble = (ev) => {
+    const r = svgRef.current.getBoundingClientRect();
+    cancelAnimationFrame(anim.current);
+    zoomBy(ev.shiftKey ? 1 / 1.8 : 1.8, ev.clientX - r.left, ev.clientY - r.top);
+  };
+  // quick places to fly to
+  const QUICK = [
+    { label: 'Whole tree', f: { type: 'all' } },
+    { label: 'The Beginning', f: { type: 'base' } },
+    { label: 'Earth-616', f: { type: 'branch', id: 'Earth-616' } },
+    { label: 'Earth-10005', f: { type: 'branch', id: 'Earth-10005' } },
+    { label: 'Earth-828', f: { type: 'branch', id: 'Earth-828' } },
+    { label: 'What Ifs', f: { type: 'whatif' } },
+    { label: 'Realms', f: { type: 'realms' } },
+    { label: 'Incursions', f: { type: 'incursion' } },
+  ].filter((q) => q.f.type !== 'branch' || layout.lines.some((l) => l.id === q.f.id));
 
   useEffect(() => {
     const d = selectedId && dotById[selectedId];
@@ -371,7 +421,7 @@ export default function YggdrasilTree({ layout, matchSet, selectedId, onSelect, 
                 strokeDasharray={l.ended ? '0.82 0.03 0.02 0.03 0.01 0.09' : `${g} 1`}
                 strokeWidth={l.width}
                 stroke={lineColour(l)}
-                className={`ln ${l.kind} ${lineMatches && !lineMatches.has(l.id) && !lineMatches.has(l.id.replace('twig-', '')) ? 'dim' : ''}`}
+                className={`ln ${l.kind} ${lineDoomed(l.id) ? 'doomed' : doom ? 'survivor' : ''} ${lineMatches && !lineMatches.has(l.id) && !lineMatches.has(l.id.replace('twig-', '')) ? 'dim' : ''}`}
               />
             );
           })}
@@ -398,7 +448,7 @@ export default function YggdrasilTree({ layout, matchSet, selectedId, onSelect, 
 
         <g className="incursions">
           {layout.incursions.map((c, i) => (
-            <g key={i} className={`incursion ${vis(c.from) ? '' : 'hidden'}`}>
+            <g key={i} className={`incursion ${vis(c.from) ? '' : 'hidden'} ${doom ? 'doomed' : ''}`}>
               {c.paths.map((p, j) => (
                 <path key={j} d={p} className={`inc-branch b${j}`} />
               ))}
@@ -420,6 +470,21 @@ export default function YggdrasilTree({ layout, matchSet, selectedId, onSelect, 
           ))}
         </g>
 
+        {doom && (
+          <g className="doom-tips">
+            {layout.lines
+              .filter((l) => lineDoomed(l.id) && l.kind !== 'whatif' && growth(l))
+              .map((l) => (
+                <g key={l.id} transform={`translate(${l.tip.x},${l.tip.y})`} className="doom-burst">
+                  {Array.from({ length: 12 }, (_, k) => (
+                    <line key={k} x1={0} y1={0} x2={Math.cos((k * Math.PI) / 6) * (k % 2 ? 40 : 80)} y2={Math.sin((k * Math.PI) / 6) * (k % 2 ? 40 : 80)} />
+                  ))}
+                  <circle r={18} />
+                </g>
+              ))}
+          </g>
+        )}
+
         <g className="dots">
           {layout.dots.map((d) =>
             d.order > shownUntil ? null : (
@@ -430,7 +495,7 @@ export default function YggdrasilTree({ layout, matchSet, selectedId, onSelect, 
                 cy={d.y}
                 r={d.r}
                 fill={dotFill(d)}
-                className={`${matchSet ? (matchSet.has(d.id) || (d.story && !matchSet.size) ? 'hit' : 'dim') : ''} ${d.id === selectedId ? 'sel' : ''} ${d.linked ? 'linked' : ''} ${d.whatIf ? 'wi' : ''}`}
+                className={`${lineDoomed(d.line) && d.line !== 'roots' && d.line !== 'tva' ? 'doomed' : ''} ${matchSet ? (matchSet.has(d.id) || (d.story && !matchSet.size) ? 'hit' : 'dim') : ''} ${d.id === selectedId ? 'sel' : ''} ${d.linked ? 'linked' : ''} ${d.whatIf ? 'wi' : ''}`}
               />
             )
           )}
@@ -448,7 +513,7 @@ export default function YggdrasilTree({ layout, matchSet, selectedId, onSelect, 
                 x={l.tip.x + l.side * 12}
                 y={l.tip.y}
                 textAnchor={l.side < 0 ? 'end' : 'start'}
-                className={`branch-label ${l.kind} ${l.count >= 8 || l.kind === 'timeline' ? 'major' : ''} ${lineMatches && !lineMatches.has(l.id) ? 'dim' : ''}`}
+                className={`branch-label ${lineDoomed(l.id) ? 'doomed' : ''} ${l.kind} ${l.count >= 8 || l.kind === 'timeline' ? 'major' : ''} ${lineMatches && !lineMatches.has(l.id) ? 'dim' : ''}`}
               >
                 <tspan className="bl-name">{l.label}</tspan>
                 <tspan className="bl-sub" x={l.tip.x + l.side * 12} dy="1.25em">
@@ -461,20 +526,26 @@ export default function YggdrasilTree({ layout, matchSet, selectedId, onSelect, 
           {layout.lines
             .filter((l) => l.kind === 'whatif' && growth(l))
             .map((l) => (
-              <text key={l.id} x={l.tip.x + l.side * 12} y={l.tip.y} dy="0.35em" textAnchor={l.side < 0 ? 'end' : 'start'} className={`twig-label ${l.fromBook ? 'book' : ''}`}>
+              <text key={l.id} x={l.tip.x + l.side * 12} y={l.tip.y} dy="0.35em" textAnchor={l.side < 0 ? 'end' : 'start'} className={`twig-label ${doom ? 'doomed' : ''} ${l.fromBook ? 'book' : ''}`}>
                 {l.label.replace(/^What If\.\.\.\s*/i, '')}
               </text>
             ))}
         </g>
       </>
     );
-  }, [layout, stars, matchSet, lineMatches, selectedId, shownUntil, colourMode]);
+  }, [layout, stars, matchSet, lineMatches, selectedId, shownUntil, colourMode, doom]);
 
   const tipDot = tip && dotById[tip.id];
 
   return (
-    <div className="tree-wrap" ref={wrapRef}>
-      <svg ref={svgRef} className="tree" onPointerDown={onPointerDown} onPointerOver={onOver} onPointerLeave={() => setTip(null)} onClick={onClick}>
+    <div className={`tree-wrap ${doom ? 'doom' : ''} ${doomPlay ? 'doom-play' : ''}`} ref={wrapRef}>
+      {doom && (
+        <div className="doom-caption">
+          <b>Doomsday</b>
+          <span>The multiverse has collapsed. Only Earth-616, Earth-10005 B.1 and Earth-828 are left.</span>
+        </div>
+      )}
+      <svg ref={svgRef} className="tree" onDoubleClick={onDouble} onPointerDown={onPointerDown} onPointerOver={onOver} onPointerLeave={() => setTip(null)} onClick={onClick}>
         <defs>
           <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
             <feGaussianBlur stdDeviation="6" result="b" />
@@ -553,6 +624,15 @@ export default function YggdrasilTree({ layout, matchSet, selectedId, onSelect, 
           aria-label="Grow the tree up to this point in the story"
         />
         <span className="time-label">{shownUntil >= layout.maxOrder ? 'Whole story' : eraAt}</span>
+      </div>
+
+      <div className="tree-quick" role="toolbar" aria-label="Fly to">
+        {QUICK.map((q) => (
+          <button key={q.label} onClick={() => flyTo(q.f)}>
+            {q.label}
+          </button>
+        ))}
+        <span className="tree-keys">Drag to move · scroll or double-click to zoom · + − 0 and arrow keys</span>
       </div>
 
       <div className="tree-controls">

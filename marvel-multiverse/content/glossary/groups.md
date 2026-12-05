@@ -207,7 +207,7 @@ members: Black Bolt (king), Medusa, Maximus, Crystal, Karnak, Gorgon, Daisy John
 Descendants of early humans the Kree experimented on. Their hidden powers wake when they are exposed to the Terrigen mist.
 
 ## Ultron Sentries
-aliases: Sentries, Sentry
+aliases: Sentries
 universe: what-if
 related: Ultron
 members: Ultron (creator)
@@ -585,3 +585,75 @@ universe: earth-616
 related: Carol Danvers, Monica Rambeau, Kamala Khan
 members: Carol Danvers, Monica Rambeau, Kamala Khan
 The team Kamala named after her, Carol and Monica were tangled together by the broken jump points.
+
+## The Illuminati (Earth-838)
+aliases: Illuminati
+universe: earth-838
+related: Stephen Strange, Wanda Maximoff
+members: Karl Mordo (Earth-838), Captain Carter (Earth-838), Black Bolt (Earth-838), Maria Rambeau (Earth-838), Reed Richards (Earth-838), Charles Xavier (Earth-838)
+The secret council that protected Earth-838, which executed its own Stephen Strange for causing an incursion. The Scarlet Witch killed all of them but Mordo.
+
+## Salem Seven
+universe: earth-616
+related: Agatha Harkness, Witches' Road
+Seven ghostly witches who hunted Agatha and her coven along the Witches' Road, until they fell in the tarot trial.
+
+## Wrecking Crew
+universe: earth-616
+related: Jennifer Walters, Intelligencia
+Four small-time criminals with Asgardian tools, sent to steal She-Hulk's blood.
+
+## Intelligencia
+universe: earth-616
+related: Todd Phelps, Jennifer Walters
+An online forum of men who hated women with powers, run by HulkKing.
+
+## Council of Kangs
+universe: outside
+related: Kang, Immortus
+A gathering of thousands of Kang variants outside time, led by Immortus.
+
+## Skrull Council
+universe: earth-616
+related: Talos, Gravik
+The oldest and most powerful Skrulls on Earth, living as important humans, who voted to follow Gravik.
+
+## Serpent
+universe: earth-616
+related: Sidewinder
+Sidewinder's mercenary army.
+
+## Thunderbolts
+aliases: New Avengers, Thunderbolts*
+universe: earth-616
+related: Valentina Allegra de Fontaine
+members: Yelena Belova, John Walker, Ava Starr, Alexei Shostakov, Bucky Barnes, Robert Reynolds
+A team of misfits sent to die by Valentina, who saved New York from the Void and were presented to the world as the New Avengers.
+
+## O.X.E. Group
+aliases: O.X.E.
+universe: earth-616
+related: Valentina Allegra de Fontaine, Robert Reynolds
+Valentina's old company, which ran Project Sentry.
+
+## Anti-Vigilante Task Force
+aliases: AVTF
+universe: earth-616
+related: Wilson Fisk, Connor Powell, Cole North
+A police unit Mayor Fisk created to hunt anyone in a mask.
+
+## Reavers
+universe: earth-10005-b1
+related: Donald Pierce, Transigen
+Transigen's cyborg soldiers.
+
+## Transigen
+universe: earth-10005-b1
+related: Zander Rice, Laura (X-23), X-24
+A company that bred mutant children as weapons in Mexico City.
+
+## Markridge Biotech
+aliases: Markridge
+universe: earth-616
+related: Josephine Carrington, Katerina Wells, Jocasta
+A company whose founders helped build a synthetic mind, and were murdered one by one.

@@ -1218,3 +1218,182 @@ body { background: var(--bg); color: var(--text); font-family: var(--ui); -webki
 .gl-universes:hover { color: #fff !important; }
 .gl-tabs a.gl-universes { background: none !important; border: none !important; }
 .gl-source .on, .gl-source .on.src-whatif, .gl-source .on.src-rivals, .gl-source .on.src-xmen97 { background: #fff !important; color: #0e0f14 !important; }
+
+/* ===================================================================
+   DOOMSDAY: after the reader reaches the Doomsday chapter, the site
+   turns Doom-green and every timeline but three falls apart.
+   (lib/doomsday.js switches the "doomsday" class on <html>)
+   =================================================================== */
+html.doomsday {
+  --accent: #46e07a;
+  --gold: #c9f7c0;
+  --neo-a: #1f8f4a;
+  --neo-b: #7dff5a;
+  --neo-c: #2bd46b;
+  --doom: #46e07a;
+}
+html.doomsday body {
+  background: radial-gradient(1100px 620px at 50% -10%, rgba(70, 224, 122, 0.16), transparent 60%), radial-gradient(900px 500px at 100% 100%, rgba(20, 120, 60, 0.14), transparent 60%), #050a07 !important;
+  background-attachment: fixed !important;
+}
+html.doomsday body::after {
+  content: ''; position: fixed; inset: 0; pointer-events: none; z-index: 60;
+  box-shadow: inset 0 0 140px rgba(40, 200, 100, 0.18);
+  animation: doom-breathe 6s ease-in-out infinite;
+}
+@keyframes doom-breathe { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
+html.doomsday ::selection { background: rgba(70, 224, 122, 0.35); }
+html.doomsday .brand-mark { color: #46e07a !important; background: none !important; -webkit-text-fill-color: #46e07a; text-shadow: 0 0 14px rgba(70, 224, 122, 0.6); }
+html.doomsday .site-header, html.doomsday .page .topbar { border-bottom-color: rgba(70, 224, 122, 0.35) !important; }
+html.doomsday .site-nav a.on { background: rgba(70, 224, 122, 0.22) !important; color: #eafff0; box-shadow: 0 0 16px rgba(70, 224, 122, 0.3) !important; }
+html.doomsday .btn.primary, html.doomsday .time-bar button, html.doomsday .gl-tabs button.on { background: #1f7a43 !important; border-color: #7dff9a !important; }
+html.doomsday .page-head h1, html.doomsday .hero-title, html.doomsday .saga-title { background: linear-gradient(90deg, #fff 0%, #b9ffcf 45%, #46e07a 100%) !important; -webkit-background-clip: text !important; background-clip: text !important; color: transparent !important; }
+
+/* the reset button, on every page */
+.doom-reset {
+  position: fixed; left: 20px; bottom: 20px; z-index: 80;
+  padding: 11px 18px; border-radius: 999px; cursor: pointer;
+  border: 1px solid #7dff9a; background: rgba(6, 30, 16, 0.92); color: #eafff0;
+  font: 700 14px var(--ui, system-ui); letter-spacing: 0.02em;
+  box-shadow: 0 0 0 4px rgba(70, 224, 122, 0.12), 0 0 26px rgba(70, 224, 122, 0.45);
+  animation: doom-pulse 2.6s ease-in-out infinite;
+}
+.doom-reset:hover { background: #1f7a43; }
+@keyframes doom-pulse { 0%, 100% { box-shadow: 0 0 0 4px rgba(70, 224, 122, 0.12), 0 0 18px rgba(70, 224, 122, 0.35); } 50% { box-shadow: 0 0 0 8px rgba(70, 224, 122, 0.08), 0 0 34px rgba(70, 224, 122, 0.6); } }
+
+/* the moment it happens: a green flash across the whole screen */
+.doom-flash {
+  position: fixed; inset: 0; z-index: 90; pointer-events: none; display: grid; place-items: center;
+  background: radial-gradient(circle at 50% 50%, rgba(160, 255, 190, 0.85), rgba(30, 140, 70, 0.55) 40%, rgba(0, 0, 0, 0) 75%);
+  animation: doom-flash 4.2s ease-out forwards;
+}
+.doom-flash span { font: 900 clamp(26px, 5vw, 64px)/1 var(--ui, system-ui); letter-spacing: -0.02em; color: #04140a; text-transform: uppercase; animation: doom-quake 0.12s linear 14; }
+@keyframes doom-flash { 0% { opacity: 0; } 8% { opacity: 1; } 55% { opacity: 0.9; } 100% { opacity: 0; } }
+@keyframes doom-quake { 0% { transform: translate(0, 0); } 25% { transform: translate(-4px, 2px); } 50% { transform: translate(3px, -3px); } 75% { transform: translate(-2px, -1px); } 100% { transform: translate(0, 0); } }
+
+/* ---------- book timeline (rift view) ---------- */
+.rift-wrap.doom .rift-lane.dead, .rift-wrap.doom .rift-lane.doomed { filter: grayscale(0.85) brightness(0.55); opacity: 0.45; }
+.rift-wrap.doom .rift-lane.survivor { filter: drop-shadow(0 0 10px rgba(70, 224, 122, 0.55)); }
+.rift-wrap.doom .rift-branch { opacity: 0.4; filter: grayscale(0.7); }
+.rift-wrap.doom .rift-label.ghost { opacity: 0.38; filter: grayscale(1); }
+.rift-wrap.doom .rift-tick.ghost { opacity: 0.3; }
+.rift-head.gone { opacity: 0.25 !important; text-decoration: line-through; }
+.doom-band { fill: rgba(70, 224, 122, 0.07); }
+.doom-aura { fill: rgba(70, 224, 122, 0.1); filter: blur(10px); }
+.doom-bend { opacity: 0.55; }
+.doom-burst line { stroke: #b9ffcf; stroke-width: 3; stroke-linecap: round; }
+.doom-burst circle { fill: #eafff0; filter: drop-shadow(0 0 10px #46e07a); }
+.doom-shard { opacity: 0.65; }
+.doom-title { font: 900 34px var(--ui, system-ui); letter-spacing: 0.3em; fill: #0f8a3f; paint-order: stroke; stroke: #f4fff6; stroke-width: 7px; filter: drop-shadow(0 0 12px rgba(70, 224, 122, 0.7)); }
+.doom-sub { font: 700 15px var(--ui, system-ui); fill: #0b4a22; paint-order: stroke; stroke: #f4fff6; stroke-width: 5px; }
+
+/* playing the collapse once: the lanes shake, bend in, burst and break apart */
+.rift-wrap.doom-play .rift-lane.doomed, .rift-wrap.doom-play .rift-lane.dead { animation: doom-lane 4.6s ease-in both; }
+.rift-wrap.doom-play .doom-bend { animation: doom-bend 4.6s ease-in both; }
+.rift-wrap.doom-play .doom-burst, .tree-wrap.doom-play .doom-burst { transform-box: fill-box; transform-origin: center; animation: doom-burst 4.6s ease-out both; }
+.rift-wrap.doom-play .doom-shard { animation: doom-shard 4.6s cubic-bezier(0.2, 0.7, 0.3, 1) both; }
+.rift-wrap.doom-play .doom-title, .rift-wrap.doom-play .doom-sub { animation: doom-text 4.6s ease both; }
+@keyframes doom-lane {
+  0% { filter: none; opacity: 1; transform: translateX(0); }
+  10% { transform: translateX(-3px); } 14% { transform: translateX(4px); } 18% { transform: translateX(-4px); } 22% { transform: translateX(3px); }
+  26% { transform: translateX(-2px); } 30% { transform: translateX(2px); filter: none; opacity: 1; }
+  60% { filter: brightness(1.6) hue-rotate(60deg); opacity: 1; transform: translateX(0); }
+  100% { filter: grayscale(0.85) brightness(0.55); opacity: 0.45; }
+}
+@keyframes doom-bend { 0%, 25% { opacity: 0; } 50% { opacity: 1; } 100% { opacity: 0.55; } }
+@keyframes doom-burst { 0%, 45% { opacity: 0; transform: scale(0.2); } 58% { opacity: 1; transform: scale(1.6); } 100% { opacity: 1; transform: scale(1); } }
+@keyframes doom-shard { 0%, 55% { opacity: 0; transform: translate(0, 0) rotate(0deg); } 62% { opacity: 1; } 100% { opacity: 0.65; transform: translate(var(--dx), var(--dy)) rotate(var(--rot)); } }
+@keyframes doom-text { 0%, 60% { opacity: 0; } 100% { opacity: 1; } }
+
+/* ---------- Yggdrasil ---------- */
+.tree-wrap.doom .ln.doomed { opacity: 0.16; filter: grayscale(1); stroke-dasharray: 0.04 0.03 0.02 0.05 0.01 0.04 !important; }
+.tree-wrap.doom .ln.survivor { filter: drop-shadow(0 0 8px rgba(70, 224, 122, 0.8)); }
+.tree-wrap.doom .dots circle.doomed { opacity: 0.12; }
+.tree-wrap.doom .branch-label.doomed, .tree-wrap.doom .twig-label.doomed { opacity: 0.22; text-decoration: line-through; }
+.tree-wrap.doom .incursion.doomed { opacity: 0.25; }
+.tree-wrap.doom .start-core, .tree-wrap.doom .start-glow { filter: hue-rotate(-20deg) saturate(1.4); }
+.tree-wrap.doom-play .ln.doomed { animation: doom-branch 4.6s ease-in both; }
+.tree-wrap.doom-play .dots circle.doomed { animation: doom-dot 4.6s ease-in both; }
+@keyframes doom-branch {
+  0% { opacity: 1; filter: none; stroke-dasharray: 1 0; }
+  20% { opacity: 1; filter: brightness(1.8); stroke-dasharray: 1 0; }
+  45% { opacity: 0.9; filter: brightness(1.4) hue-rotate(80deg); stroke-dasharray: 0.3 0.02 0.2 0.03 0.1 0.05; }
+  100% { opacity: 0.16; filter: grayscale(1); stroke-dasharray: 0.04 0.03 0.02 0.05 0.01 0.04; }
+}
+@keyframes doom-dot { 0%, 40% { opacity: 1; } 100% { opacity: 0.12; } }
+.doom-caption {
+  position: absolute; top: 16px; left: 50%; transform: translateX(-50%); z-index: 5; pointer-events: none;
+  display: flex; flex-direction: column; align-items: center; gap: 4px; text-align: center;
+  padding: 10px 20px; border-radius: 14px; background: rgba(5, 20, 10, 0.75); border: 1px solid rgba(70, 224, 122, 0.45);
+}
+.doom-caption b { font: 900 22px var(--ui, system-ui); letter-spacing: 0.3em; text-transform: uppercase; color: #7dff9a; text-shadow: 0 0 12px rgba(70, 224, 122, 0.7); }
+.doom-caption span { font: 500 13px var(--ui, system-ui); color: #c9f7c0; }
+.tree-wrap.doom-play .doom-caption { animation: doom-text 4.6s ease both; }
+
+/* ---------- glossary: a life in one-liners, and a team's roster over time ---------- */
+.life-list { list-style: none; margin: 0; padding: 0 0 0 18px; border-left: 2px solid var(--hair-2, rgba(255,255,255,.14)); }
+.life-list li { position: relative; padding: 3px 0 3px 14px; }
+.life-list li::before { content: ''; position: absolute; left: -24px; top: 11px; width: 8px; height: 8px; border-radius: 50%; background: var(--frame, #888); box-shadow: 0 0 0 2px var(--border, #555); }
+.life-list li.head { margin-top: 14px; }
+.life-where { display: block; font-size: 11.5px; letter-spacing: .06em; text-transform: uppercase; color: var(--soft, #a3a5b4); margin-bottom: 2px; }
+.life-list a { color: var(--text, #e9e9ef); text-decoration: none; line-height: 1.45; }
+.life-list a:hover { color: #fff; text-decoration: underline; text-decoration-color: var(--accent); }
+.roster-axis { display: flex; justify-content: space-between; margin: 0 0 6px; font-size: 12px; padding-left: 34%; }
+.roster-rows { display: flex; flex-direction: column; gap: 5px; }
+.roster-row { display: grid; grid-template-columns: 34% 1fr; grid-template-rows: auto auto; align-items: center; column-gap: 10px; }
+.roster-name { font-size: 14px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.roster-name a { color: var(--text, #e9e9ef); }
+.roster-track { position: relative; height: 12px; border-radius: 6px; background: rgba(255,255,255,.05); }
+.roster-track em { font-size: 11px; position: absolute; top: -2px; left: 4px; }
+.roster-bar { position: absolute; top: 0; bottom: 0; min-width: 8px; border-radius: 6px; background: linear-gradient(90deg, var(--accent), #fff8); }
+.roster-bar:hover { filter: brightness(1.3); }
+.roster-when { grid-column: 2; font-size: 11px; }
+
+/* ---------- Loose ends ---------- */
+.threads-group h2 { font: 700 20px var(--ui, system-ui); margin: 28px 0 12px; color: var(--text, #e9e9ef); }
+.threads-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; margin-bottom: 30px; }
+.thread-card { display: flex; flex-direction: column; gap: 6px; padding: 16px 18px; border-radius: 14px; text-decoration: none; color: var(--text, #e9e9ef); background: var(--surface, #16171e); border: 1px solid var(--hair, rgba(255,255,255,.08)); border-left: 4px solid var(--border, #888); transition: transform .15s, border-color .15s; }
+.thread-card:hover { transform: translateY(-2px); border-color: var(--border, #aaa); }
+.thread-card b { font-size: 16.5px; }
+.thread-src { font-size: 11.5px; letter-spacing: .08em; text-transform: uppercase; color: var(--soft, #a3a5b4); }
+.thread-note { font-size: 14px; line-height: 1.5; color: #cfd0db; }
+.thread-where { margin-top: auto; font-size: 12.5px; color: var(--border, #aaa); font-weight: 600; }
+
+/* ---------- book timeline: easier to get around ---------- */
+.rift-wrap { position: relative; }
+.rift-tools { display: flex; align-items: center; gap: 10px; padding: 6px 16px; border-bottom: 1px solid #ddd6cc; background: #f3efe9; flex-wrap: wrap; position: relative; z-index: 6; }
+.rift-chapter { max-width: 340px; border: 1px solid #cfc6b8; background: #fff; color: #1c2445; border-radius: 8px; padding: 5px 8px; font: 600 13px var(--ui, system-ui); }
+.rift-lanes-btn { border: 1px solid #cfc6b8; background: #fbf9f6; color: #1c2445; border-radius: 999px; padding: 5px 12px; font: 600 13px var(--ui, system-ui); cursor: pointer; }
+.rift-lanes-btn.on { background: #1c2445; color: #fff; }
+.rift-tools .link { background: none; border: none; color: #1c2445; text-decoration: underline; cursor: pointer; font: 600 13px var(--ui, system-ui); }
+.rift-find { display: inline-flex; align-items: center; gap: 6px; font: 600 13px var(--ui, system-ui); color: #1c2445; margin-left: auto; }
+.rift-find button { border: 1px solid #cfc6b8; background: #fff; border-radius: 6px; width: 28px; height: 26px; cursor: pointer; color: #1c2445; }
+.rift-lanes { position: absolute; top: 100%; left: 16px; right: 16px; display: flex; flex-wrap: wrap; gap: 6px; padding: 12px; background: #fbf9f6; border: 1px solid #ddd6cc; border-radius: 12px; box-shadow: 0 18px 40px rgba(0,0,0,.18); }
+.rift-lanes button { display: inline-flex; align-items: center; gap: 6px; border: 1px solid #cfc6b8; background: #fff; color: #8a8a99; border-radius: 999px; padding: 4px 11px; font: 600 12.5px var(--ui, system-ui); cursor: pointer; }
+.rift-lanes button i { width: 10px; height: 10px; border-radius: 50%; background: #ccc; }
+.rift-lanes button.on { color: #1c2445; border-color: var(--c); }
+.rift-lanes button.on i { background: var(--c); }
+.rift-map { position: absolute; right: 6px; top: 112px; bottom: 16px; width: 14px; z-index: 5; border-radius: 7px; background: rgba(28, 36, 69, 0.08); }
+.rift-map button { position: absolute; left: -2px; width: 18px; height: 3px; padding: 0; border: none; background: #1c2445; opacity: .55; cursor: pointer; }
+.rift-map button span { display: none; position: absolute; right: 24px; top: -9px; white-space: nowrap; background: #1c2445; color: #fff; font: 600 11px var(--ui, system-ui); padding: 3px 8px; border-radius: 6px; }
+.rift-map button:hover { opacity: 1; height: 5px; }
+.rift-map button:hover span { display: block; }
+.rift-map-view { position: absolute; left: 0; right: 0; border-radius: 7px; background: rgba(28, 36, 69, 0.28); pointer-events: none; min-height: 6px; }
+html.doomsday .rift-map-view { background: rgba(31, 138, 63, 0.45); }
+
+/* ---------- Yggdrasil: easier to get around ---------- */
+.tree-quick { position: absolute; left: 16px; top: 14px; z-index: 4; display: flex; flex-wrap: wrap; gap: 6px; max-width: min(720px, calc(100% - 360px)); align-items: center; }
+.tree-quick button { border: 1px solid rgba(125, 255, 191, 0.35); background: rgba(8, 20, 24, 0.78); color: #dff8ec; border-radius: 999px; padding: 5px 12px; font: 600 12.5px var(--ui, system-ui); cursor: pointer; backdrop-filter: blur(6px); }
+.tree-quick button:hover { background: #1d5c45; border-color: #7dffbf; }
+.tree-keys { flex-basis: 100%; font: 500 11.5px var(--ui, system-ui); color: rgba(223, 248, 236, 0.6); }
+.tree-wrap.doom .tree-quick { top: 96px; }
+.main { position: relative; }
+.tree-results { position: absolute; z-index: 7; left: 16px; top: 84px; width: 320px; max-height: calc(100% - 200px); overflow: auto; display: flex; flex-direction: column; gap: 4px; padding: 10px; border-radius: 14px; background: rgba(10, 14, 22, 0.94); border: 1px solid rgba(255, 255, 255, 0.12); box-shadow: 0 18px 40px rgba(0,0,0,.5); }
+.tree-results p { margin: 0 0 4px; font-size: 12px; }
+.tree-results button { text-align: left; border: 1px solid transparent; background: rgba(255,255,255,.04); color: #e9e9ef; border-radius: 10px; padding: 7px 10px; cursor: pointer; display: flex; flex-direction: column; gap: 2px; }
+.tree-results button:hover, .tree-results button.on { border-color: var(--accent); background: rgba(255,255,255,.08); }
+.tree-results b { font-size: 13.5px; }
+.tree-results span { font-size: 11.5px; color: var(--soft, #a3a5b4); }
+.tree-results { top: 150px; }
+.rift-lanes button.link { border: none; background: none; color: #1c2445; text-decoration: underline; }
+.appears .count { margin-left: 6px; }

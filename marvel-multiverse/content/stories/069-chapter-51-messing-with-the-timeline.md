@@ -78,7 +78,7 @@ Far away, in another universe altogether, a man in a dark blue suit with a red s
 
 In 2023, on Earth-10005 A, the history that had gone wrong, the world was ending.
 
-Remember 1973, the year Mystique shot Bolivar Trask in Paris, and the Sentinels that were made from her DNA, so that they could change their bodies to match any mutant power they faced. Fifty years later, those machines ruled the Earth. They hunted mutants. They hunted humans who carried the mutant gene. They hunted humans who helped mutants. The cities were ruins. The prisons were camps. The sky was always dark.
+Fifty years after Paris, the Sentinels made from Mystique's DNA ruled the Earth. They hunted mutants. They hunted humans who carried the mutant gene. They hunted humans who helped mutants. The cities were ruins. The prisons were camps. The sky was always dark.
 
 Only a handful of mutants were still fighting. In a ruined building in Moscow, they hid together: Kitty Pryde, who could walk through walls; Bishop, a soldier who absorbed energy and fired it back; Blink, who opened portals; Warpath, who could sense anything coming; Sunspot, who burned; Colossus, with his steel skin; and Iceman, Bobby Drake. When the Sentinels came for them, Kitty did something extraordinary. She held Bishop's head between her hands, and sent his mind back in time a few days, into his own past body, so that he could warn them before the Sentinels ever arrived. Each time the Sentinels found them, Kitty sent Bishop back again, and they ran before the attack. It was how they had survived so long.
 

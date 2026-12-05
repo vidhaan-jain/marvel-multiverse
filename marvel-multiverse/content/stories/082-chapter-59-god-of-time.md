@@ -8,7 +8,7 @@ source: Loki, Seasons 1–2 (2021–2023)
 
 ::: earth-616
 
-Remember New York in 2012, the day of the Time Heist, when the younger Hulk smashed through a door in Stark Tower and the Tesseract slid across the floor to Loki's feet. Loki, still in chains, still wearing the muzzle the Avengers had put on him, picked it up, and with a blue flash, he vanished.
+In New York in 2012, on the day of the Time Heist, the Tesseract slid across the floor of Stark Tower to Loki's feet. Loki, still in chains, still wearing the muzzle the Avengers had put on him, picked it up, and with a blue flash, he vanished.
 
 He landed in the Gobi Desert, in Mongolia, with the muzzle still on his face. He pulled it off, dusted himself down and turned to the small group of Mongolian villagers who had come out to stare at him. He told them, grandly, that he was Loki of Asgard, burdened with glorious purpose, and that they should kneel.
 
@@ -20,7 +20,7 @@ A door of orange light opened in the air beside him, and soldiers in brown unifo
 
 He came out somewhere that was not anywhere.
 
-It was the headquarters of the Time Variance Authority, the TVA. Remember the TVA, built at the end of time by He Who Remains to guard the Sacred Timeline after the Multiversal War. It looked like an enormous office from the 1970s, all wood panelling and orange lights, filing cabinets as tall as houses, rows of typewriters and endless queues. Outside the windows was a city of towers with no sky. Nothing ever got older here, because time did not pass.
+It was the headquarters of the Time Variance Authority, the TVA. It looked like an enormous office from the 1970s, all wood panelling and orange lights, filing cabinets as tall as houses, rows of typewriters and endless queues. Outside the windows was a city of towers with no sky. Nothing ever got older here, because time did not pass.
 
 Loki was processed like a parcel. A bored clerk took his clothes and gave him a prison uniform. A machine scanned him and confirmed that he was, in fact, Loki. He was made to sign for every word he had spoken since he had arrived, all of them printed out on a stack of paper as high as his knees. When he complained, the clerk told him it was normal.
 
@@ -124,7 +124,7 @@ O.B. tried to repair the Loom, and found he could not without something only He 
 
 Then she enchanted Brad, and learned what Dox was really planning. Dox and her loyal hunters were going to set off reset charges across all the new branches, to wipe them out. Loki, Mobius and Sylvie stopped them in time and arrested Dox, though some of her hunters escaped. The TVA tracked Renslayer's TemPad to a branched timeline. Sylvie said the TVA was rotten all the way through, took He Who Remains's own TemPad, and went back to her McDonald's.
 
-Remember the fair in Chicago in 1893, and the young inventor Victor Timely presenting his prototype of the Temporal Loom. Remember the four groups who had wanted him that day: two strangers called L and M, Renslayer and Miss Minutes, the sorceress S, and a robber baron who wanted his money back. L was Loki, and M was Mobius, who needed Victor's aura to repair the Loom, because Victor Timely was a variant of He Who Remains. S was Sylvie, who wanted him dead. Remember how Victor escaped, and how S spared his life when he pleaded with her. Sylvie had let Loki take Victor to the TVA. And with He Who Remains's TemPad, she had sent Renslayer and Miss Minutes away, to the end of time.
+At the fair in Chicago in 1893, L was Loki, and M was Mobius, who needed Victor's aura to repair the Loom, because Victor Timely was a variant of He Who Remains. S was Sylvie, who wanted him dead. Sylvie had spared Victor when he pleaded with her, and let Loki take Victor to the TVA. And with He Who Remains's TemPad, she had sent Renslayer and Miss Minutes away, to the end of time.
 
 At the Citadel, Renslayer and Miss Minutes found He Who Remains's body, lying where Sylvie had left it, long dead. And Miss Minutes told Renslayer a secret. Renslayer had not always been a judge. Long ago, before the TVA, she had been the general of He Who Remains's army, and his friend. He Who Remains had wiped her memories, and the memories of everyone else at the TVA, and Miss Minutes had helped him do it.
 

@@ -20,7 +20,7 @@ He believed in the good in people. He believed coexistence was possible.
 
 But not everyone shared his hope.
 
-Remember the boy named Erik Lehnsherr? By 1962, Erik had spent nearly twenty years hunting down the men responsible for what happened to his family. His search had led him across the world, his face hardened by grief, his eyes cold with purpose. He had grown into a tall, imposing man with sharp features, silver-streaked dark hair, and a quiet intensity that made people step aside when he walked by.
+By 1962, Erik Lehnsherr had spent nearly twenty years hunting down the men responsible for what happened to his family. His search had led him across the world, his face hardened by grief, his eyes cold with purpose. He had grown into a tall, imposing man with sharp features, silver-streaked dark hair, and a quiet intensity that made people step aside when he walked by.
 
 His path finally brought him to Sebastian Shaw.
 

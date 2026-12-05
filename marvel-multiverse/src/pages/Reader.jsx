@@ -3,6 +3,8 @@ import SiteHeader from '../components/SiteHeader.jsx';
 import Rich from '../components/Rich.jsx';
 import TermCard from '../components/TermCard.jsx';
 import UniversePill from '../components/UniversePill.jsx';
+import { isDoom, setDoom, DOOM_SLUG } from '../lib/doomsday.js';
+import { stories as bookStories } from '../lib/book.js';
 import { bySlug, neighbours, neighboursIn, inUniverse, partByNumber, sagaOfPart, label, saveProgress, isSide, SIDE } from '../lib/book.js';
 import { THEMES, themeOf, themeVars, UNIVERSE_ORDER } from '../lib/themes.js';
 import { href } from '../lib/router.js';
@@ -205,6 +207,10 @@ export default function Reader({ slug, query }) {
   useEffect(() => {
     if (!story) return;
     saveProgress(slug);
+    // reaching Doomsday (or anything after it) collapses the multiverse
+    const at = bookStories.findIndex((x) => x.slug === slug);
+    const doomAt = bookStories.findIndex((x) => x.slug === DOOM_SLUG);
+    if (doomAt >= 0 && at >= doomAt && !isDoom()) setDoom(true);
     setCurrent(story.sections[0]?.universe || (story.type === 'intro' ? 'intro' : 'earth-616'));
     // jump to a paragraph from search results, otherwise start at the top
     const target = query.p && document.getElementById('b-' + query.p);

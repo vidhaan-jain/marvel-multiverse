@@ -26,7 +26,7 @@ When Daisy tracked the Rider down afterwards, it beat her with a single blow, bu
 
 Gabe had been paralyzed on the night Robbie died, in an ambush meant for their uncle, Eli Morrow. Eli worked at Momentum, the very lab those thieves had robbed, alongside Joseph and Lucy Bauer, a married pair of scientists. Joseph dreamed of creating matter out of nothing, something their colleagues swore was impossible, but Lucy believed in it. In the basement of an abandoned house, the couple found the Darkhold buried, and its pages seemed to hold the answer.
 
-Remember Chthon, the first evil, who poured his darkest knowledge into that book, the book that twists the mind of anyone who studies it? Under its influence, the Bauers built a machine that made carbon appear out of thin air, while Joseph guarded the book jealously. Eli called him mad and tried to take it away, so Joseph paid a gang to go after Eli’s car.
+The book twisted the mind of anyone who studied it. Under its influence, the Bauers built a machine that made carbon appear out of thin air, while Joseph guarded the book jealously. Eli called him mad and tried to take it away, so Joseph paid a gang to go after Eli’s car.
 
 Robbie had picked that same night to sneak the car out for an illegal drag race, rolling it away quietly so his uncle wouldn’t hear. Gabe caught him at it, and Robbie, full of himself, invited his brother along. Sent to stop Eli, the gang attacked the car with the two boys inside. It crashed, and Robbie was thrown onto the road, lifeless. In the darkness, a voice offered him a second chance.
 
@@ -124,7 +124,7 @@ Free of the Darkhold at last, the team expected the government to arrest them an
 
 We begin 2017 back on the main branch of Earth-616, with Stephen Strange and his refusal to accept his fate.
 
-Remember his hands, crushed on a wet road outside New York, and the rumor he chased when no operation could mend them. Strange tracked that rumor to Jonathan Pangborn on a Manhattan basketball court, and Pangborn sent him to Kamar-Taj, a secret refuge in Kathmandu where his own miracle had begun. With the last of his money, Strange flew to Nepal. The surgeon who had once been the best in every room arrived penniless, but as proud as ever.
+No operation could mend his hands. Strange tracked a rumour to Jonathan Pangborn on a Manhattan basketball court, and Pangborn sent him to Kamar-Taj, a secret refuge in Kathmandu where his own miracle had begun. With the last of his money, Strange flew to Nepal. The surgeon who had once been the best in every room arrived penniless, but as proud as ever.
 
 Behind its gate, the Ancient One, who had led Agamotto’s order as Sorcerer Supreme for centuries, heard him out. Strange had come to be healed, but when she spoke of the spirit and of realities no scan had ever revealed, he scoffed at her. Faced with that arrogance, she showed him instead. She pushed his spirit out of his body and flung it through the multiverse. Thrown back into his body, the man of science begged to be taught.
 

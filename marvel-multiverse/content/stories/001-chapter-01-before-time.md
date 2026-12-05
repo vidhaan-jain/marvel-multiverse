@@ -84,6 +84,8 @@ He Who Remains built a great castle called the Citadel at the End of Time, where
 
 Far away in a place called the Observational Plane, a group of wise fifth-dimensional beings known as the Watchers also observed everything. Led by wise teachers, they trained special students like Uatu to watch over the Multiverse without ever interfering. Uatu, who would one day be known simply as “the Watcher,” spent his time quietly studying how universes diverged from one another and how many worlds sadly faded away every day. He learned that the farther one traveled into the outer reaches of the Multiverse, the more different the universes became from the Sacred Timeline. The watcher Uatu himself is helping me retell the story to you.
 
+When Uatu's training was done, the Eminence, the oldest and greatest of the Watchers, came to him himself, and made him a full Watcher. He gave Uatu his oath, the oath every Watcher swore: to watch over everything that happened in the multiverse, and never, ever to interfere.
+
 Looking at the vast universe, the infinty stones were scattered in different corners, the time stone established itself on Earth perhaps having seen the future and knowing the importance of Earth, waiting to be found, the space stone, inside a self made container, rested on Asgard, the mind stone was weilded by a wise saint known as lorespeaker, who encased it in a sceptre, the reality stone too unstable for this reality, took on a liquid form, found by the dark elves understanding this new reality of light, the power stone was held by the great celestials, but as you have read it was later stored in an orb and safely put inan temple in Morag, the sould stone, wisest of all, hid in a secret location waiting for a guardian and seeker.
 
 :::

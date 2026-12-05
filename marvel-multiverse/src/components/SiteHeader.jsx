@@ -7,6 +7,7 @@ const LINKS = [
   ['universes', 'Universes', href('universes')],
   ['yggdrasil', 'Yggdrasil', href('yggdrasil')],
   ['timeline', 'Timeline', href('timeline')],
+  ['threads', 'Loose ends', href('threads')],
 ];
 
 export default function SiteHeader({ active, children, className = '' }) {

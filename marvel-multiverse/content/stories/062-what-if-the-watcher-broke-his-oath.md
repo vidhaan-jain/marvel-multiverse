@@ -59,7 +59,7 @@ In the chaos, Captain Carter and Natasha were blown clear across the battlefield
 
 Ultron had been looking for Zola for a very long time. Now Zola had found him. The old Hydra program poured into Ultron’s code and wiped it out from the inside. The machine that had ended worlds went dark.
 
-That should have been the end. But remember the Sentry head Killmonger took in the pub? He had been working on it all along, and now he used it to seize Ultron’s empty armor and the Infinity Stones for himself. Zola, who had taken over Ultron’s body, fought to take them back. The two of them locked together, each holding the power to destroy everything, and neither one willing to let go.
+That should have been the end. But Killmonger had kept the Sentry head he took in the pub, and he had been working on it all along, and now he used it to seize Ultron’s empty armor and the Infinity Stones for himself. Zola, who had taken over Ultron’s body, fought to take them back. The two of them locked together, each holding the power to destroy everything, and neither one willing to let go.
 
 There was no way to win that fight. So Strange Supreme did the only thing left. He sealed Zola and Killmonger inside a pocket dimension, a prison of their own, frozen in their endless struggle. I took him back to his little bubble, and he chose to stay there and guard it forever. A sorcerer who once destroyed his own universe now kept watch over this one, so that no one else could.
 

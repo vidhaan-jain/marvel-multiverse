@@ -8,7 +8,7 @@ source: Avengers: Age of Ultron (2015); Agents of S.H.I.E.L.D., Season 2
 
 ::: earth-616
 
-While New York was growing its own protectors, one broken person at a time, the organisation that used to handle the impossible was still rebuilding in the dark. Remember Phil Coulson, director of a S.H.I.E.L.D. that officially no longer existed, and the strange shapes he carved into walls at night, driven by something the Kree miracle in his veins would not let him put down.
+While New York was growing its own protectors, one broken person at a time, the organisation that used to handle the impossible was still rebuilding in the dark. Phil Coulson was its director now, of a S.H.I.E.L.D. that officially no longer existed, and at night he carved strange shapes into walls, driven by something the Kree serum in his veins would not let him put down.
 
 In the autumn of 2014, his S.H.I.E.L.D. was a handful of people hiding in a secret base called the Playground, with no money, no friends in government and an army hunting them. Melinda May trained the new recruits. Skye, the hacker Coulson had found in a van, was a field agent now, tough and sharp. There were new faces. Alphonso Mackenzie, Mack, a big, gentle mechanic who could fix anything. Lance Hunter, a joking English mercenary who complained about his ex-wife constantly. And Leo Fitz was struggling. When Ward dropped him and Jemma Simmons into the ocean, Fitz had given her the last of the air, and he had been without oxygen too long. His brain had been damaged. He could not find his words, or finish his sentences, and he talked to a Simmons who was not there. The real Simmons had left the team, and nobody told Fitz where she had gone.
 
@@ -66,7 +66,7 @@ But the fortress still held the two miracles he had grown inside it, and they we
 
 ![](images/art/chapter-39-age-of-ultron-a.svg "w=100 center")
 
-Remember what put these two in Hydra’s hands. A shell tore their family out of the world when they were children, and they spent two days trapped in the rubble, staring at a second shell that never went off, with the name STARK stamped on its side. They had waited years in that fortress for Tony Stark, and on the day the Avengers came, he walked its halls alone.
+They had come to Hydra for a reason. A shell had torn their family out of the world when they were children, and they spent two days trapped in the rubble, staring at a second shell that never went off, with the name STARK stamped on its side. They had waited years in that fortress for Tony Stark, and on the day the Avengers came, he walked its halls alone.
 
 He found the hidden laboratory beneath the fortress, and Loki’s scepter waiting on its stand, the prize of the whole war. Wanda was in the shadows, close enough to touch him. Instead, she reached into his mind and let his own fear do her work.
 
@@ -92,7 +92,7 @@ The first name on Ultron’s shopping list was Ulysses Klaue, a name he pulled o
 
 The Avengers caught up with them at Klaue’s shipyard on the African coast, and the fight was going their way right up until Wanda started touching minds.
 
-Thor saw Asgard in ruins, and a blind watchman accusing him of leading his people to their doom: a glimpse of Ragnarok. Steve saw the war finally over, a dance hall in 1945, Peggy Carter waiting for the dance he never came home for, and an empty room where the rest of his life should have been. Natasha saw the Red Room that built her: the ballet, the ceremonies, and the girls who never graduated. Remember all three visions. This timeline will make every one of them come true, each in its own way, and not one of them gently.
+Thor saw Asgard in ruins, and a blind watchman accusing him of leading his people to their doom: a glimpse of Ragnarok. Steve saw the war finally over, a dance hall in 1945, Peggy Carter waiting for the dance he never came home for, and an empty room where the rest of his life should have been. Natasha saw the Red Room that built her: the ballet, the ceremonies, and the girls who never graduated.
 
 Wanda saved her cruelest touch for Bruce Banner. She skipped the visions entirely and let the monster off every leash Bruce had ever built. The Hulk tore into Johannesburg with nobody at the wheel, and the world met its strongest Avenger on the worst day of his life.
 

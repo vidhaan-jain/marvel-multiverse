@@ -106,3 +106,19 @@ aliases: Emergence
 universe: earth-616
 related: Tiamut, Arishem
 The birth of a Celestial from inside a planet, which destroys the planet.
+
+## Incursion
+aliases: incursions, incursion
+A collision between two universes that destroys one of them, caused by misusing magic across the multiverse.
+
+## Dreamwalk
+aliases: dreamwalking, dreamwalked
+A forbidden spell from the Darkhold that lets a person take control of their own body in another universe.
+
+## Doorman Clause
+aliases: Doorman Clause
+A rule added to every Hollywood film contract after DeMarr Davis lost control of his powers: nobody with powers could ever be hired as an actor.
+
+## Super-Skrull
+aliases: Super-Skrulls
+A Skrull given the powers of Earth's heroes through the Harvest.

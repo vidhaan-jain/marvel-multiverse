@@ -12,7 +12,7 @@ On Earth-688, a spaceship owned by the Life Foundation was falling out of the sk
 
 The Life Foundation was the company of Carlton Drake, a young billionaire who talked like a saint and believed that the human race was running out of time. The Earth was dying, he said, and people would have to leave it and live in space. But human bodies were not built for space. So his ship had gone looking for something that could change them, and on a comet it had found it: four living creatures made of black, liquid goo, which needed a living host to survive. They were called symbiotes.
 
-Remember Knull, the god of the dark who made the symbiotes as his army, and the children who rose against him and locked him away on Klyntar. These four were some of the ones who had drifted away into the stars afterwards, free, looking for hosts of their own.
+These four were symbiotes who had drifted away from Klyntar into the stars, free, looking for hosts of their own.
 
 The ship crashed. Three of the symbiotes were caught and taken back to Drake's laboratory in San Francisco. The fourth slipped into the body of a rescue worker at the crash site and escaped into the jungle.
 
@@ -50,7 +50,7 @@ Later, Eddie got a job again as a reporter. He went to San Quentin prison to int
 
 In 2018, on Earth-616 S, the S.H.I.E.L.D. branch, six teenagers wanted for murder were hiding in Los Angeles.
 
-Remember the Runaways: Alex Wilder, Nico Minoru, Karolina Dean, Gert Yorkes, Chase Stein and Molly Hernandez, the children of Pride, who had seen their parents sacrifice a girl to an alien called Jonah and then been framed for the girl's murder. They had escaped with Old Lace, Gert's dinosaur, and nothing else. Every news channel in Los Angeles was showing their faces.
+The Runaways had escaped with Old Lace, Gert's dinosaur, and nothing else. Every news channel in Los Angeles was showing their faces.
 
 Their parents were hunting for them across the city. The police were hunting for them too, and so was Jonah's church. The first night, the Runaways slept in a camp for homeless people under a freeway, wrapped in blankets that smelled of other people. In the morning, a biker called Mike rode past and snatched Chase's Fistigons and the bag with all of Alex's money in it, and was gone before anyone could chase him. Chase stood in the road shouting after him. Without the Fistigons, he said, he was just a boy who was good at lacrosse. Gert told him that was not true, and he did not believe her.
 
@@ -204,7 +204,7 @@ Melissa hugged her daughter goodbye, and Tandy left New Orleans to see the world
 
 In New York, Frank Castle had gone away.
 
-Remember Frank, who had killed the men who murdered his family, and then found out that his best friend, Billy Russo, had helped plan it all, and had smashed Billy's face into a mirror on a carousel until there was nothing left of it. Frank had a new identity now, Pete Castiglione, given to him by the government in return for his silence, and he was driving across America with nowhere to be.
+Frank Castle had a new identity now, Pete Castiglione, given to him by the government in return for his silence, and he was driving across America with nowhere to be.
 
 In a roadside bar in Michigan, a drunk was bothering the bartender, a woman named Beth Quinn. Frank stopped him, quietly, without hitting anyone. Beth bought him a drink. They talked until closing time, about nothing much, and laughed, and she took him home. In the morning, Frank met her son, Rex, a sweet, curious little boy, and ate breakfast in her kitchen. It was the first time in years that he had felt something like normal.
 
@@ -276,7 +276,7 @@ Jessica Jones had stopped speaking to her sister.
 
 She was living in her apartment above the office of Alias Investigations, drinking, taking cases when she needed the money, and not answering the phone. Her mother's death sat in her like a stone. Malcolm had moved out and gone to work for Hogarth, and the office was quiet.
 
-Remember Playland, where Trish Walker had shot Jessica's mother on the Ferris wheel. Jessica had not spoken to her since. What Jessica did not know was what that day had left behind. Malus's procedure, the one Jessica had interrupted, had worked after all. Some weeks afterwards, Trish had woken up able to see in the dark and move faster than anyone, and to fall from rooftops without breaking. She had trained herself in secret, running across rooftops at night and teaching herself to fight. Now she went out after dark in a black hood and mask, beating up criminals, a vigilante no one knew about.
+Jessica had not spoken to Trish since Playland. What Jessica did not know was what that day had left behind. Malus's procedure, the one Jessica had interrupted, had worked after all. Some weeks afterwards, Trish had woken up able to see in the dark and move faster than anyone, and to fall from rooftops without breaking. She had trained herself in secret, running across rooftops at night and teaching herself to fight. Now she went out after dark in a black hood and mask, beating up criminals, a vigilante no one knew about.
 
 Jessica was trying to help people again, grudgingly. A man named Mitch had taken his little daughter, Cassie, to Mexico, away from her mother. Jessica went and got her back, and dealt with Mitch in front of a crowd, and a video of it went viral. Malcolm, who now worked for the lawyer Jeri Hogarth, was uneasy about her methods. She had just got a rich drunk driver off by making the victim look bad.
 
@@ -332,11 +332,11 @@ Kith ended things with Hogarth for good. Detective Costa offered Erik a job work
 
 In the spring of 2018, in San Francisco, Scott Lang was learning magic tricks.
 
-Remember Scott, the thief who had become Ant-Man, who had flown to Germany to fight beside Captain America and grown as tall as a building at the airport. For that, the government had given him a choice: prison, or two years of house arrest. He had chosen house arrest, so that he could see his daughter, Cassie. He wore a tag on his ankle, and an F.B.I. agent named Jimmy Woo checked on him all the time. Scott had three days left. He played games with Cassie, did karaoke, and practised close-up magic. And his business partner, Luis, was running their new security company, X-Con Security, more or less without him.
+For fighting at the airport in Germany, the government had given him a choice: prison, or two years of house arrest. He had chosen house arrest, so that he could see his daughter, Cassie. He wore a tag on his ankle, and an F.B.I. agent named Jimmy Woo checked on him all the time. Scott had three days left. He played games with Cassie, did karaoke, and practised close-up magic. And his business partner, Luis, was running their new security company, X-Con Security, more or less without him.
 
 Hank Pym and his daughter Hope van Dyne were not speaking to him. Scott had not seen either of them in two years. Scott had taken their suit to Germany without asking, and because of it, Hank and Hope were wanted fugitives. They had been on the run for two years, living in a laboratory they could shrink down to the size of a suitcase and carry around like luggage.
 
-Then, three days before the end of his sentence, Scott had a dream. He was inside Janet van Dyne, Hank's wife, Hope's mother, who had gone subatomic thirty years ago and never come back. Remember Janet, trapped in the Quantum Realm, among its strange peoples and its wars. In the dream, Scott was hiding in a game of hide and seek with a little girl, and the little girl was Hope.
+Then, three days before the end of his sentence, Scott had a dream. He was inside Janet van Dyne, Hank's wife, Hope's mother, who had gone subatomic thirty years ago and never come back. In the dream, Scott was hiding in a game of hide and seek with a little girl, and the little girl was Hope.
 
 Scott called Hank to tell him about it. Hope kidnapped him from his house, leaving a giant ant wearing his ankle tag in his place to fool the F.B.I. When Scott had gone into the Quantum Realm two years before, to save Hope, he had come back out. Nobody else ever had. Hank had been building a tunnel to reach the Quantum Realm, and the night before Scott's dream, he had switched it on for the first time. Hank believed that Janet had sent Scott that dream. She was alive, and she was reaching out.
 
@@ -360,13 +360,13 @@ Scott ran home and was in bed, in his ankle tag, by the time Jimmy Woo walked th
 
 Far away from all of them, in the stars, the Nova Corps were standing guard on the planet Xandar.
 
-Remember the Orb that Peter Quill had stolen on Morag, and the purple stone inside it that could destroy a planet in a single blast: the Power Stone, one of the six Infinity Stones. After the Guardians of the Galaxy stopped Ronan with it, they had handed the Orb to the Nova Corps for safekeeping, and the Corps had locked it in a vault deep beneath their capital. It had been safe there for four years.
+After the Guardians of the Galaxy stopped Ronan with it, they had handed the Orb, with the Power Stone inside it, to the Nova Corps for safekeeping, and the Corps had locked it in a vault deep beneath their capital. It had been safe there for four years.
 
 On Xandar, the people had rebuilt their city after Ronan's attack, and the Nova Corps had grown again under Nova Prime Irani Rael. The Corps watched the skies, and nothing came.
 
 Then Thanos came to Xandar himself.
 
-Remember the Mad Titan, who had sent Ronan and Loki and the Chitauri to fetch the Stones for him, and been failed by every one of them. After Ultron, he had put on his golden gauntlet and said that he would do it himself. Now he did. His great ship came down over Xandar with his children, the Black Order, at his side. The Nova Corps fought for their world with everything they had. They linked their ships in a net of yellow light over the city, as they had against Ronan, and Thanos's warships tore straight through it. Ebony Maw, the soft-voiced servant who could move anything with his mind, threw the Corps' ships out of the sky. Proxima Midnight and Corvus Glaive led the soldiers through the streets. Cull Obsidian smashed through the vault doors. It was not enough. Thanos's army killed half the people of Xandar, and the Titan walked into the vault and took the Orb, and cracked it open, and set the purple stone into his gauntlet.
+After Ultron, Thanos had put on his golden gauntlet and said that he would do it himself. Now he did. His great ship came down over Xandar with his children, the Black Order, at his side. The Nova Corps fought for their world with everything they had. They linked their ships in a net of yellow light over the city, as they had against Ronan, and Thanos's warships tore straight through it. Ebony Maw, the soft-voiced servant who could move anything with his mind, threw the Corps' ships out of the sky. Proxima Midnight and Corvus Glaive led the soldiers through the streets. Cull Obsidian smashed through the vault doors. It was not enough. Thanos's army killed half the people of Xandar, and the Titan walked into the vault and took the Orb, and cracked it open, and set the purple stone into his gauntlet.
 
 The power of a whole planet ran up his arm. He was stronger than any being in the galaxy now, and he had only begun.
 

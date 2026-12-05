@@ -77,25 +77,68 @@ const regexFor = (entry) =>
   new RegExp(`(?<![\\w-])(?:${[...entry.aliases].sort((a, b) => b.length - a.length).map(esc).join('|')})(?![\\w-])`, 'g');
 
 // ---------- appearances
+// a longer name wins: "Aunt May" is not also a mention of Melinda May ("May"), "Sara Grey" is not Sara of Kamar-Taj
+const wordIn = (short, long) => new RegExp(`(?<![\\w-])${esc(short)}(?![\\w-])`).test(long);
+const shadows = new Map();
+for (const e of entries) {
+  const list = [];
+  for (const o of entries) {
+    if (o === e) continue;
+    for (const b of o.aliases)
+      if (!e.aliases.includes(b) && e.aliases.some((a) => b.length > a.length && b.includes(a) && wordIn(a, b))) list.push({ o, b });
+  }
+  shadows.set(e, list);
+}
 for (const e of entries) {
   const re = regexFor(e);
+  const shadow = shadows.get(e);
   e.appearances = [];
+  const lifeHits = [];
   if (e.cat === 'concepts' && e.aliases.length <= 1 && !e.aliases[0]) continue;
   for (const s of [...book.stories, ...(book.rivals || []), ...(book.xmen97 || [])]) {
     let count = 0;
     let first = null;
+    const hits = [];
     s.sections.forEach((sec, si) => {
       if (!allowed(e, sec.universe)) return;
       sec.blocks.forEach((b, bi) => {
         if (!b.text || b.t === 'img') return;
-        const n = (b.text.match(re) || []).length;
+        let text = b.text;
+        for (const { o, b: phrase } of shadow) if (allowed(o, sec.universe) && text.includes(phrase)) text = text.split(phrase).join(' ');
+        const n = (text.match(re) || []).length;
         if (n && !first) first = `${si}-${bi}`;
+        if (n) hits.push({ si, bi, n });
         count += n;
       });
     });
-    if (count) e.appearances.push({ slug: s.slug, count, first });
+    if (count) {
+      e.appearances.push({ slug: s.slug, count, first });
+      if (s.type !== 'rivals' && s.type !== 'xmen97') lifeHits.push({ s, hits });
+    }
   }
   e.total = e.appearances.reduce((n, a) => n + a.count, 0);
+  // ---------- a life in one-liners: for characters, objects and places, a sentence or two from each story they are in,
+  // each one a link to that paragraph of the book
+  e.life = [];
+  if (['characters', 'objects', 'locations'].includes(e.cat)) {
+    const one = new RegExp(re.source);
+    for (const { s, hits } of lifeHits) {
+      // the first mention, plus the busiest moments later in the story (at most three lines per story)
+      const pick = [hits[0], ...[...hits.slice(1)].sort((a, b) => b.n - a.n).slice(0, 2)].sort((a, b) => a.si - b.si || a.bi - b.bi);
+      const seen = new Set();
+      for (const h of pick) {
+        const key = h.si + '-' + h.bi;
+        if (seen.has(key)) continue;
+        seen.add(key);
+        const text = (s.sections[h.si].blocks[h.bi].text || '').replace(/[*_]/g, '');
+        const sentences = text.match(/[^.!?]+[.!?]+["”’]?/g) || [text];
+        let line = (sentences.find((x) => one.test(x)) || sentences[0]).trim();
+        if (line.length > 170) line = line.slice(0, 165).replace(/\s+\S*$/, '') + '…';
+        if (line.length < 12) continue;
+        e.life.push({ slug: s.slug, p: key, text: line });
+      }
+    }
+  }
 }
 
 // ---------- portraits: a captioned picture from the book whose caption is the entry's name
@@ -224,6 +267,24 @@ for (const e of entries) {
   e.members = (e.membersRaw || []).map((t) => resolve(t, u));
   delete e.membersRaw;
   for (const m of e.members) if (m.id) byId[m.id].memberOf.push(e.id);
+}
+// ---------- a team's roster over time: for each member, the first and last story they share with the team
+const storyIndex = Object.fromEntries([...book.stories, ...(book.rivals || []), ...(book.xmen97 || [])].map((s, i) => [s.slug, i]));
+for (const e of entries) {
+  if (!e.members.length || !e.appearances.length) continue;
+  const mine = e.appearances.filter((a) => storyIndex[a.slug] != null).sort((a, b) => storyIndex[a.slug] - storyIndex[b.slug]);
+  const pos = Object.fromEntries(mine.map((a, i) => [a.slug, i]));
+  e.roster = e.members
+    .map((m) => {
+      const who = m.id && byId[m.id];
+      const shared = who ? who.appearances.filter((a) => pos[a.slug] != null).sort((a, b) => pos[a.slug] - pos[b.slug]) : [];
+      if (!shared.length) return { id: m.id || null, name: m.name, note: m.note || null, from: null, to: null };
+      const a = shared[0];
+      const z = shared[shared.length - 1];
+      return { id: m.id, name: m.name, note: m.note || null, from: pos[a.slug], to: pos[z.slug], first: { slug: a.slug, p: a.first }, last: { slug: z.slug, p: z.first }, n: shared.length };
+    })
+    .sort((a, b) => (a.from ?? 1e9) - (b.from ?? 1e9) || (a.to ?? 0) - (b.to ?? 0));
+  e.rosterSpan = mine.map((a) => a.slug);
 }
 const out = { categories: CATEGORIES, entries, families };
 fs.writeFileSync(path.join(root, 'src', 'data', 'glossary.json'), JSON.stringify(out));

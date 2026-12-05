@@ -22,13 +22,13 @@ Every so often, something in the show was not quite right. A toy helicopter, red
 
 Outside the wall, the world was trying to work out what had happened.
 
-Remember Monica Rambeau, the little girl Carol Danvers had known in 1995, the daughter of Carol's best friend, Maria. Monica had grown up to be a captain at S.W.O.R.D., an agency set up by her mother to watch over the threats that came from space. Five years ago, Monica had turned to dust in the Snap, in a hospital waiting room, while her mother was having surgery for cancer. When she came back in the Blip, three weeks before, she found that her mother had died while she was gone. S.W.O.R.D. had a new director now, a man named Tyler Hayward, and he sent Monica on a small, simple job: to help the F.B.I. find a missing person in a little town in New Jersey.
+Monica Rambeau, Maria's daughter, had grown up to be a captain at S.W.O.R.D., an agency set up by her mother to watch over the threats that came from space. Five years ago, Monica had turned to dust in the Snap, in a hospital waiting room, while her mother was having surgery for cancer. When she came back in the Blip, three weeks before, she found that her mother had died while she was gone. S.W.O.R.D. had a new director now, a man named Tyler Hayward, and he sent Monica on a small, simple job: to help the F.B.I. find a missing person in a little town in New Jersey.
 
 The F.B.I. agent on the case was Jimmy Woo, the same agent who had once watched Scott Lang during his house arrest. A man in witness protection had gone missing in Westview, and when Monica and Jimmy reached the town, they found the red wall. Monica sent a drone through, and it disappeared. Then she touched the wall, and it swallowed her too.
 
 S.W.O.R.D. set up a base outside the wall, a little town of tents and trucks, and brought in experts. One of them was Darcy Lewis, the scientist who had once been Jane Foster's assistant in New Mexico. Darcy found a signal coming from inside the wall, a broadcast, and when she put it on a television, she saw a black-and-white sitcom called WandaVision, starring Wanda Maximoff and Vision.
 
-It was Wanda. Wanda had done this. And Vision was dead. Remember Wakanda, and Thanos pulling the Mind Stone out of Vision's forehead. Vision had died there, and the Blip had not brought him back.
+It was Wanda. Wanda had done this. And Vision was dead. Vision had died in Wakanda, and the Blip had not brought him back.
 
 Inside, the show moved on through time. In the next episode, it was the 1960s. Wanda and Vision performed a magic show at a town talent contest, and Vision, who had swallowed a piece of chewing gum, was stuck together inside, and so he did everything wrong, and the town loved it. Wanda found out she was pregnant. Her belly grew from nothing to fully round in a single day.
 
@@ -66,7 +66,7 @@ That night, Wanda found her children missing, and went next door. Agnes was wait
 
 Agnes was a witch. Her real name was Agatha Harkness.
 
-Remember the Salem of 1693, and the coven that had tried to destroy her, and the witch who had drained them all of their power and walked away. That was Agatha. For three hundred years, she had travelled the world taking magic from anyone who had it. When the Hex appeared, she had felt power stronger than anything she had ever known, and she had come to Westview to find its source. She had been there from the beginning, pretending to be a nosy neighbour, watching Wanda. She was the one who had brought "Pietro" into the show, to see what Wanda would do. And she had killed the dog.
+Agatha had escaped Salem in 1693. For three hundred years, she had travelled the world taking magic from anyone who had it. When the Hex appeared, she had felt power stronger than anything she had ever known, and she had come to Westview to find its source. She had been there from the beginning, pretending to be a nosy neighbour, watching Wanda. She was the one who had brought "Pietro" into the show, to see what Wanda would do. And she had killed the dog.
 
 Agatha wanted to know how Wanda had done all of this. So she took Wanda into her own memories, and made her watch them.
 
@@ -95,6 +95,10 @@ Then Wanda understood that she had to let the town go. The people of Westview ha
 She put her children to bed. She told them she was proud of them. She sat with Vision in their living room, and they said goodbye. Vision asked her what he was. She told him that he was her sadness and her hope, but mostly her love. Then the Hex began to shrink, and the house came apart around them, and Vision faded away in her arms.
 
 Wanda walked out of what had been Westview. The people of the town stood in the street and stared at her, and she did not say anything. She told Monica she was sorry. Then she flew away.
+
+In the next town over, Eastview, a boy named William Kaplan had celebrated his bar mitzvah that spring, with music and dancing and his whole family around him. A strange, elderly woman had been there among the guests, a fortune-teller hired for the party, named Lilia Calderu. She had taken William's hand to read his palm, and gone very pale at what she saw, and quietly drawn a magic sign on him, a sigil, that made everyone who met him forget his true name. Nobody, not even William, knew why.
+
+On the night the Hex collapsed, William was driving home with his boyfriend, Eddie. As the red light swept away from Westview and the boys made of Wanda's magic faded into nothing, William's car crashed. For a moment, William Kaplan died. Then he opened his eyes. He was alive, and he was not quite alone in his own body. Something had come into him in the moment he died: the soul of a boy who had just been unmade, Billy Maximoff. William did not know it. He went home from the hospital with a strange feeling that he had forgotten something, and the strange feeling never went away.
 
 Hayward was arrested. In a little cinema in town, a woman came up to Monica and told her that a friend of her mother's wanted to see her, up in space. The woman's face changed as she spoke. She was a Skrull.
 

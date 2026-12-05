@@ -10,6 +10,80 @@ import Emblem, { emblemSymbol, SYMBOL_INFO } from '../components/Emblem.jsx';
 import { useArtMode } from '../lib/artMode.js';
 import { SOURCES, sourceOfSlug, wikiFor } from '../lib/glossary.js';
 
+
+// a life told in one-liners: each line opens the book at that paragraph
+function Life({ e }) {
+  const [all, setAll] = useState(false);
+  const list = all ? e.life : e.life.slice(0, 40);
+  let last = null;
+  return (
+    <section className="appears life">
+      <h2>
+        {e.cat === 'characters' ? 'Life in the book' : 'Timeline in the book'} <span className="count">{e.life.length}</span>
+      </h2>
+      <ol className="life-list">
+        {list.map((l, i) => {
+          const s = bySlug[l.slug];
+          const head = l.slug !== last;
+          last = l.slug;
+          return (
+            <li key={i} className={head ? 'head' : ''} style={themeVars(s?.universes?.[0] || 'outside')}>
+              {head && <span className="life-where">{s ? label(s) + ' · ' + s.title : l.slug}</span>}
+              <a href={href('read', l.slug) + '?p=' + l.p}>{l.text}</a>
+            </li>
+          );
+        })}
+      </ol>
+      {e.life.length > 40 && (
+        <button className="link" onClick={() => setAll(!all)}>
+          {all ? 'Show less' : `Show all ${e.life.length}`}
+        </button>
+      )}
+    </section>
+  );
+}
+
+// a team over time: when each member is with the team in the book
+function Roster({ e }) {
+  const n = e.rosterSpan.length;
+  const first = bySlug[e.rosterSpan[0]];
+  const lastS = bySlug[e.rosterSpan[n - 1]];
+  return (
+    <section className="appears roster">
+      <h2>
+        Members over time <span className="count">{e.roster.length}</span>
+      </h2>
+      <p className="dim roster-axis">
+        <span>{first ? label(first) : ''}</span>
+        <span>{lastS ? label(lastS) : ''}</span>
+      </p>
+      <div className="roster-rows">
+        {e.roster.map((m, i) => (
+          <div key={i} className="roster-row">
+            <span className="roster-name">
+              {m.id ? <a href={href('glossary', m.id)}>{m.name}</a> : m.name}
+              {m.note && <small> · {m.note}</small>}
+            </span>
+            <span className="roster-track">
+              {m.from != null ? (
+                <a
+                  className="roster-bar"
+                  href={href('read', m.first.slug) + '?p=' + m.first.p}
+                  title={`With the team from ${label(bySlug[m.first.slug])} to ${label(bySlug[m.last.slug])} (${m.n} ${m.n === 1 ? 'story' : 'stories'})`}
+                  style={{ left: `${(m.from / Math.max(1, n)) * 100}%`, width: `${(Math.max(1, m.to - m.from + 1) / Math.max(1, n)) * 100}%` }}
+                />
+              ) : (
+                <em className="dim">not yet in the book</em>
+              )}
+            </span>
+            <span className="roster-when dim">{m.from != null ? (m.from === m.to ? label(bySlug[m.first.slug]) : `${label(bySlug[m.first.slug])} → ${label(bySlug[m.last.slug])}`) : ''}</span>
+          </div>
+        ))}
+      </div>
+    </section>
+  );
+}
+
 const KIND = { place: 'Place', realm: 'Realm (a world of the gods)', dimension: 'Dimension (a layer of reality beside a universe)', species: 'Species' };
 const clean = (n) => n.replace(/\s*\((Rivals|Earth-[^)]*)\)$/i, '');
 
@@ -153,6 +227,9 @@ export default function Entry({ id }) {
             ))}
           </section>
         )}
+
+        {e.roster?.length > 0 && <Roster e={e} />}
+        {e.life?.length > 0 && <Life e={e} />}
 
         {e.appearances.length > 0 && (
           <section className="appears">

@@ -37,7 +37,7 @@ A fearless British agent of the Strategic Scientific Reserve who trained Steve R
 aliases: Captain Carter
 universe: what-if
 related: Peggy Carter, Steve Rogers
-In a What If…? reality, Peggy Carter takes the super-soldier serum instead of Steve Rogers. She becomes Captain Carter, the first Avenger.
+In a What If…? reality, Peggy Carter takes the super-soldier serum instead of Steve Rogers. She becomes Captain Carter, the first Avenger. She later travelled the multiverse with the Watcher and gave her life to save him from the Eminence.
 
 ## Abraham Erskine
 aliases: Erskine, Dr. Erskine
@@ -118,10 +118,10 @@ related: Bruce Banner, General Ross
 A scientist who loved Bruce Banner and helped him search for a cure. She is the daughter of General Ross.
 
 ## General Ross
-aliases: Ross, Thunderbolt Ross, Thaddeus Ross
+aliases: Ross, Thunderbolt Ross, Thaddeus Ross, President Ross, Red Hulk
 universe: earth-616
 related: Bruce Banner, Abomination
-The army general who hunted the Hulk as a weapon to control.
+The army general who hunted the Hulk, later Secretary of State and President of the United States, who became the Red Hulk and locked himself in the Raft.
 
 ## Abomination
 aliases: Emil Blonsky, Blonsky
@@ -343,7 +343,7 @@ A scientist who worked with Hank Pym on Project Goliath and could grow to giant 
 aliases: Kang the Conqueror, He Who Remains
 universe: earth-616, outside
 related: TVA, Sacred Timeline, Quantum Realm
-A variant of a man who learned to cross time. As He Who Remains, he ended the multiversal war, isolated the Sacred Timeline and built the TVA. Another Kang was exiled into the Quantum Realm.
+A variant of a man who learned to cross time. As He Who Remains, he ended the multiversal war, isolated the Sacred Timeline and built the TVA. Another Kang, the Conqueror, was exiled into the Quantum Realm by his own variants, conquered it, and was destroyed there by Scott Lang and Hope van Dyne.
 
 ## Ravonna Renslayer
 aliases: Renslayer, Ravonna
@@ -617,7 +617,7 @@ A wisecracking duck from another world. In a What If…? reality, he marries Dar
 
 ## Logan
 aliases: Wolverine, James Howlett, Logan
-universe: earth-10005, earth-10005-a, earth-10005-b
+universe: earth-10005, earth-10005-a, earth-10005-b, earth-10005-b1
 related: Victor Creed, William Stryker, Adamantium, X-Men, Weapon X
 James Howlett, a mutant with healing powers and bone claws, born in the 1800s. Stryker's Weapon X programme bonded adamantium to his skeleton. He fought in every war and later joined the X-Men.
 
@@ -635,7 +635,7 @@ The military scientist who ran Weapon X and hunted mutants.
 
 ## Charles Xavier
 aliases: Charles, Xavier, Professor X
-universe: earth-10005, earth-10005-a, earth-10005-b
+universe: earth-10005, earth-10005-a, earth-10005-b, earth-10005-b1
 related: Magneto, X-Men, Cerebro, Xavier's School
 A powerful telepath who dreamed of peace between mutants and humans. He founded Xavier's School.
 
@@ -1255,7 +1255,7 @@ related: Scott Lang
 Scott Lang's young daughter.
 
 ## Darren Cross
-aliases: Cross, Yellowjacket
+aliases: Cross, Yellowjacket, M.O.D.O.K.
 universe: earth-616
 related: Hank Pym, Pym Technologies
 Hank Pym's former student, who copied the shrinking formula and built the Yellowjacket suit to sell to Hydra.
@@ -1393,7 +1393,6 @@ related: Melinda May, Daisy Johnson, Hive
 Andrew Garner, a S.H.I.E.L.D. psychologist and May's ex-husband, turned by the fish oil into an Inhuman who hunts other Inhumans.
 
 ## Sharon Carter
-aliases: Sharon
 universe: earth-616
 related: Peggy Carter, Steve Rogers
 Peggy Carter's niece, an agent on the task force hunting the Winter Soldier.
@@ -1470,7 +1469,7 @@ Peter Parker's crush at school, and Adrian Toomes's daughter.
 aliases: Valentina
 universe: earth-616
 related: Avengers Tower
-An intelligence officer who will one day run the CIA, and who secretly bought Avengers Tower.
+An intelligence officer who became director of the C.I.A., secretly bought Avengers Tower and renamed it the Watchtower, and was forced to back the New Avengers.
 
 ## Curtis Hoyle
 aliases: Curtis
@@ -1485,7 +1484,6 @@ related: Frank Castle, Dinah Madani
 An NSA analyst who faked his own death after leaking the Kandahar video, and became the hacker called Micro.
 
 ## Billy Russo
-aliases: Billy
 universe: earth-616
 related: Frank Castle, William Rawlins
 Frank Castle's best friend from the Marines, who secretly helped set up the attack on Frank's family.
@@ -1595,7 +1593,7 @@ A Master of the Mystic Arts and Stephen Strange's loyal friend.
 ## Strange Supreme
 universe: what-if
 related: Stephen Strange, Christine Palmer, Watcher
-A Stephen Strange who lost Christine instead of his hands, absorbed the power of countless beings to break an Absolute Point, and destroyed his own universe.
+A Stephen Strange who lost Christine instead of his hands, absorbed the power of countless beings to break an Absolute Point, and destroyed his own universe. He rebuilt it with the Forge and became its living consciousness.
 
 ## O'Bengh
 aliases: O’Bengh
@@ -1796,8 +1794,9 @@ universe: earth-616
 Leader of all the Ravager clans, who exiled Yondu for trafficking children for Ego.
 
 ## Krylar
+aliases: Lord Krylar
 universe: earth-616
-A kind Freedom Fighter in the Quantum Realm, Janet van Dyne’s friend.
+A charming lord of the Quantum Realm, once Janet van Dyne’s comrade and close friend, who later served Kang.
 
 ## Vara
 universe: earth-616
@@ -1839,7 +1838,7 @@ universe: earth-616
 Maya Lopez’s friend from the Brooklyn Karate Academy.
 
 ## Benjamin Poindexter
-aliases: Dex
+aliases: Dex, Bullseye
 universe: earth-616
 A boy with deadly aim from the Lyndhurst Home for Boys, who grew into a dangerous marksman.
 
@@ -1963,7 +1962,7 @@ universe: what-if
 A purple, Hulk-like creature.
 
 ## Tiamut
-universe: what-if
+universe: earth-616, what-if
 A Celestial growing inside the Earth.
 
 ## Kayla Silverfox
@@ -1994,8 +1993,8 @@ universe: earth-10005-b
 A young mutant given wings of living steel, Apocalypse’s third Horseman.
 
 ## Caliban
-universe: earth-10005-b
-A mutant broker for whom Psylocke worked.
+universe: earth-10005-b, earth-10005-b1
+A mutant tracker, once a broker for whom Psylocke worked, who cared for Charles Xavier in his last years and died fighting the Reavers.
 
 ## Thomas Logan
 universe: earth-10005
@@ -3066,7 +3065,7 @@ related: T’Challa, Shuri
 Queen mother of Wakanda.
 
 ## Everett Ross
-aliases: Ross
+aliases: Everett
 universe: earth-616
 A C.I.A. agent who was healed in Wakanda and fought for it.
 
@@ -3111,7 +3110,7 @@ related: Mariah Dillard
 Mariah Dillard’s daughter, a doctor of herbal medicine.
 
 ## Mary Walker
-aliases: Walker, Mary
+aliases: Typhoid Mary
 universe: earth-616
 A soldier whose mind broke into several people after she was tortured in Sokovia.
 
@@ -3463,12 +3462,13 @@ related: Vision
 Vision's original body, rebuilt by S.W.O.R.D., who flew away after receiving Vision's memories.
 
 ## Tommy Maximoff
-aliases: Tommy
+aliases: Tommy, Thomas Shepherd
 universe: earth-616
 related: Wanda Maximoff, Billy Maximoff
 One of Wanda's twin sons in Westview, as fast as his uncle.
 
 ## Billy Maximoff
+aliases: Teen, William Kaplan
 universe: earth-616
 related: Wanda Maximoff, Tommy Maximoff
 One of Wanda's twin sons in Westview, who could hear thoughts.
@@ -3678,7 +3678,7 @@ A Mysterio who took over Stark Industries and ruled the broken Earth with illusi
 aliases: Eminence
 universe: what-if
 related: The Watcher
-One of the Watcher's three overseers, with the Incarnate and the Executioner.
+The oldest of the Watchers, who made Uatu a Watcher, put him on trial with the Incarnate and the Executioner, and lost his power in Strange Supreme's universe.
 
 ## Eleanor Bishop
 aliases: Eleanor
@@ -3687,7 +3687,7 @@ related: Kate Bishop, Wilson Fisk
 Kate's mother, who ran a security company and secretly worked for Wilson Fisk.
 
 ## Jack Duquesne
-aliases: Jack
+aliases: Swordsman
 universe: earth-616
 related: Eleanor Bishop
 Eleanor Bishop's sword-loving fiancé.
@@ -3859,7 +3859,7 @@ A Wolverine from another universe, called the worst Wolverine in the multiverse 
 aliases: Laura, X-23
 universe: outside, earth-10005-b1
 related: Logan (Deadpool & Wolverine), Wolverine
-A young woman made in a laboratory from Logan's blood, with claws in her hands and feet. Pruned to the Void, she joined the resistance against Cassandra Nova and was rescued by the TVA.
+A girl made by Transigen from Logan's DNA, with claws in her hands and feet, who crossed America with Logan and Charles and buried Logan in 2029. Pruned to the Void, she joined the resistance against Cassandra Nova and was rescued by the TVA.
 
 ## Gambit (Deadpool & Wolverine)
 aliases: Gambit, Remy
@@ -4128,3 +4128,549 @@ A girl rescued from the High Evolutionary's cages, with powers of her own, who j
 universe: earth-616
 related: Rocket, Guardians of the Galaxy
 A little furry creature who joined Rocket's new Guardians of the Galaxy.
+
+## America Chavez
+aliases: America
+universe: earth-616, earth-838, outside
+related: Stephen Strange, Wanda Maximoff, Wong
+A teenager who can punch star-shaped doorways between universes. She lost her mothers through her first portal, was hunted by the Scarlet Witch, and stayed at Kamar-Taj to train.
+
+## Clea
+universe: earth-616
+related: Stephen Strange, Dark Dimension
+A sorceress with silver hair who came for Strange after his incursion, and took him into the Dark Dimension to help fix it.
+
+## Defender Strange
+aliases: Defender Strange
+universe: outside, earth-616
+related: America Chavez, Stephen Strange
+A variant of Stephen Strange who died protecting America Chavez in the space between universes, after trying to take her power. His body was buried in Earth-616, and Strange later dreamwalked into it.
+
+## Sinister Strange
+universe: outside
+related: Stephen Strange, Darkhold
+A Stephen Strange who read the Darkhold, destroyed his own universe in an incursion, and grew a third eye.
+
+## Sara (Kamar-Taj)
+aliases: Sara
+universe: earth-616
+related: Wanda Maximoff, Kamar-Taj
+A sorceress of Kamar-Taj who gave her life to break Wanda's dreamwalk.
+
+## Captain Carter (Earth-838)
+aliases: Peggy Carter (Earth-838)
+universe: earth-838
+related: Illuminati
+The super-soldier Peggy Carter of Earth-838, a member of the Illuminati, killed by the Scarlet Witch with her own shield.
+
+## Maria Rambeau (Earth-838)
+aliases: Captain Marvel (Earth-838)
+universe: earth-838
+related: Illuminati
+The Captain Marvel of Earth-838 and a member of the Illuminati, killed by the Scarlet Witch.
+
+## Reed Richards (Earth-838)
+aliases: Mister Fantastic (Earth-838)
+universe: earth-838
+related: Illuminati
+The stretching scientist of the Illuminati of Earth-838, torn apart by the Scarlet Witch.
+
+## Charles Xavier (Earth-838)
+aliases: Professor X (Earth-838)
+universe: earth-838
+related: Illuminati
+The telepath of the Illuminati of Earth-838, who tried to free Wanda inside her own mind, and was killed by her.
+
+## Black Bolt (Earth-838)
+universe: earth-838
+related: Illuminati
+The silent Inhuman king of Earth-838, whose voice could destroy a city. The Scarlet Witch took away his mouth.
+
+## Karl Mordo (Earth-838)
+aliases: Mordo (Earth-838)
+universe: earth-838
+related: Illuminati, Stephen Strange
+The Sorcerer Supreme of Earth-838 and the only member of the Illuminati to survive the Scarlet Witch.
+
+## Christine Palmer (Earth-838)
+aliases: Christine (Earth-838)
+universe: earth-838, outside
+related: Stephen Strange
+The Christine Palmer of Earth-838, a scientist at the Baxter Foundation, who travelled with Strange into the incursion world.
+
+## Wanda Maximoff (Earth-838)
+universe: earth-838
+related: Billy Maximoff, Tommy Maximoff
+A gentle Wanda who lived with her two sons on Earth-838. The Scarlet Witch dreamwalked into her body.
+
+## Alice Wu-Gulliver
+aliases: Alice
+universe: earth-616
+related: Lorna Wu, Witches' Road
+Lorna Wu's daughter, a protection witch and police officer, who broke her family's curse on the Road and was killed by Agatha.
+
+## Sharon Davis
+aliases: Mrs. Hart
+universe: earth-616
+related: Agatha Harkness, Witches' Road
+Agatha's neighbour in Westview, not a witch at all, who joined the coven as its green witch and died in the first trial.
+
+## Ralph Bohner
+aliases: Ralph
+universe: earth-616
+related: Agatha Harkness, Billy Maximoff
+The out-of-work actor Agatha used to play Wanda's brother in Westview, who later told William Kaplan the truth about the Hex.
+
+## Jennifer Walters
+aliases: She-Hulk, Jen
+universe: earth-616
+related: Bruce Banner, Nikki Ramos, Titania, Skaar
+Bruce Banner's cousin, a lawyer who became a Hulk when his blood mixed with hers after a car crash. She led the Superhuman Law division at GLK&H.
+
+## Titania
+universe: earth-616
+related: Jennifer Walters
+A superstrong social media star who fought She-Hulk in court and later trademarked the name She-Hulk.
+
+## Nikki Ramos
+aliases: Nikki
+universe: earth-616
+related: Jennifer Walters, Pug
+Jennifer Walters's best friend and paralegal.
+
+## Augustus Pugliese
+aliases: Pug
+universe: earth-616
+related: Jennifer Walters, Nikki Ramos
+A kind lawyer at GLK&H who became Jen's friend and went undercover to unmask HulkKing.
+
+## Mallory Book
+universe: earth-616
+related: Jennifer Walters
+A tough, sharp lawyer at GLK&H who helped Jen beat Titania and became her friend.
+
+## Holden Holliway
+aliases: Holliway
+universe: earth-616
+related: Jennifer Walters
+The senior partner at GLK&H who hired Jen to lead its Superhuman Law division.
+
+## Madisynn King
+aliases: Madisynn
+universe: earth-616
+related: Wong, Donny Blaze
+A chatty party-goer sent into another dimension by Donny Blaze's magic. She became Wong's friend.
+
+## Donny Blaze
+universe: earth-616
+related: Wong, Kamar-Taj
+A stage magician thrown out of Kamar-Taj who used real portals in his act.
+
+## Todd Phelps
+aliases: HulkKing, Todd
+universe: earth-616
+related: Intelligencia, Jennifer Walters
+A rich man who dated Jen once, secretly ran the hate forum Intelligencia as HulkKing, and stole her blood to become a Hulk.
+
+## Josh Miller
+aliases: Josh
+universe: earth-616
+related: Todd Phelps, Jennifer Walters
+A charming man who dated Jen to clone her phone and steal her blood for HulkKing.
+
+## Luke Jacobson
+aliases: Luke
+universe: earth-616
+related: Jennifer Walters
+The finest tailor of superhero suits in Los Angeles, who made She-Hulk's suit.
+
+## Leap-Frog
+aliases: Eugene Patilio
+universe: earth-616
+related: Luke Jacobson, Matt Murdock
+A rich young man in a frog costume who sued Luke Jacobson and then kidnapped him.
+
+## Skaar
+universe: earth-616
+related: Bruce Banner
+Bruce Banner's son from Sakaar.
+
+## Mister Immortal
+aliases: Craig Hollis
+universe: earth-616
+related: Mallory Book
+A man who could not die, and who faked his death to escape each of his marriages.
+
+## Jack Russell
+aliases: Werewolf by Night
+universe: earth-616
+related: Elsa Bloodstone, Man-Thing
+A quiet monster hunter who was secretly a werewolf, and who came to Bloodstone Manor to free his friend Ted.
+
+## Man-Thing
+aliases: Ted
+universe: earth-616
+related: Jack Russell, Elsa Bloodstone
+A huge, gentle swamp creature, Jack Russell's friend. Whoever is afraid of him burns at his touch.
+
+## Verussa Bloodstone
+aliases: Verussa
+universe: earth-616
+related: Elsa Bloodstone, Ulysses Bloodstone, Bloodstone
+Ulysses Bloodstone's cold widow, who held the hunt for the Bloodstone. Man-Thing burned her to ash.
+
+## Ulysses Bloodstone
+aliases: Ulysses
+universe: earth-616
+related: Elsa Bloodstone, Verussa Bloodstone, Bloodstone
+The greatest of the monster hunters, whose death began the hunt at Bloodstone Manor.
+
+## Simon Williams
+aliases: Wonder Man, Simon
+universe: earth-616
+related: Trevor Slattery, Von Kovak, P. Cleary
+A struggling actor with secret ionic powers who won the lead in Von Kovak's Wonder Man, and broke Trevor out of prison.
+
+## Von Kovak
+aliases: Kovak
+universe: earth-616
+related: Simon Williams, Trevor Slattery
+A famous, strange film director who remade Wonder Man.
+
+## DeMarr Davis
+aliases: Doorman
+universe: earth-616
+related: Doorman Clause
+A nightclub doorman who could walk through walls, became a film star, and lost control of his powers.
+
+## P. Cleary
+aliases: Agent Cleary, Cleary
+universe: earth-616
+related: Department of Damage Control, Kamala Khan, Simon Williams, Trevor Slattery
+An agent of Damage Control who hunted Kamala Khan, and later made Trevor Slattery spy on Simon Williams.
+
+## Janelle Jackson
+aliases: Janelle
+universe: earth-616
+related: Simon Williams
+Simon Williams's agent.
+
+## Elsa Bloodstone (Earth-616)
+aliases: Elsa Bloodstone, Elsa
+universe: earth-616
+related: Jack Russell, Verussa Bloodstone, Ulysses Bloodstone, Bloodstone
+Ulysses Bloodstone's estranged daughter, who came home for his funeral, freed Man-Thing with Jack Russell, and took the Bloodstone for herself.
+
+## Jentorra
+universe: earth-616
+related: Kang, Cassie Lang, Quantum Realm
+The leader of the Quantum Realm's rebels against Kang.
+
+## Quaz
+universe: earth-616
+related: Jentorra
+A mind-reading rebel of the Quantum Realm.
+
+## Veb
+universe: earth-616
+related: Jentorra, Scott Lang
+A small jelly-like rebel of the Quantum Realm, very proud of his holes.
+
+## Immortus
+universe: outside
+related: Kang, Council of Kangs
+An old Kang variant, robed like a king, who leads the Council of Kangs.
+
+## G'iah
+universe: earth-616
+related: Talos, Gravik, Sonya Falsworth
+Talos's daughter, who joined Gravik's rebels, gave herself the powers of the Harvest and killed Gravik.
+
+## Gravik
+universe: earth-616
+related: Nick Fury, Talos, G'iah, Skrull Council
+A Skrull orphan who grew up spying for Nick Fury, then led the rebel Skrulls in a secret invasion of Earth.
+
+## Varra
+aliases: Priscilla, Priscilla Davis
+universe: earth-616
+related: Nick Fury
+A Skrull doctor who took the name Priscilla Davis and married Nick Fury.
+
+## Sonya Falsworth
+aliases: Falsworth, Sonya
+universe: earth-616
+related: Nick Fury, G'iah
+An officer of MI6, Nick Fury's old friend and rival.
+
+## Raava
+universe: earth-616
+related: James Rhodes, Ritson
+A Skrull who lived for years as Colonel James Rhodes, beside the president, until Nick Fury killed her.
+
+## Ritson
+aliases: President Ritson
+universe: earth-616
+related: Raava, Nick Fury
+The President of the United States during the Skrull invasion.
+
+## Prescod
+universe: earth-616
+related: Everett Ross
+A C.I.A. agent who uncovered the Skrull plot in Moscow and was killed for it.
+
+## Robert Reynolds
+aliases: Bob, Sentry
+universe: earth-616
+related: Valentina Allegra de Fontaine, Yelena Belova, Thunderbolts
+A troubled man who volunteered for O.X.E.'s Project Sentry and gained god-like powers, along with a dark side called the Void.
+
+## Mel
+universe: earth-616
+related: Valentina Allegra de Fontaine, Bucky Barnes
+Valentina's assistant, who helped Bucky Barnes expose her.
+
+## Sidewinder
+aliases: Seth Voelker
+universe: earth-616
+related: Serpent, Samuel Sterns
+A mercenary who led the Serpent and sold stolen adamantium.
+
+## Ruth Bat-Seraph
+aliases: Ruth
+universe: earth-616
+related: General Ross
+President Ross's head of security, once trained as a Black Widow.
+
+## Dennis Dunphy
+aliases: Dunphy
+universe: earth-616
+related: Sam Wilson
+Sam Wilson's military friend, killed by Samuel Sterns after he learned what Sterns's pills were doing to Ross.
+
+## Ozaki
+universe: earth-616
+related: General Ross
+The Prime Minister of Japan during the race for Celestial Island.
+
+## Vanessa Fisk
+aliases: Vanessa
+universe: earth-616
+related: Wilson Fisk
+Wilson Fisk's wife, who ran his empire while he was away, had Foggy Nelson killed, and died after a shard of glass struck her.
+
+## Cherry
+universe: earth-616
+related: Matt Murdock
+A police detective who saw Daredevil's face and kept his secret.
+
+## Kirsten McDuffie
+aliases: Kirsten
+universe: earth-616
+related: Matt Murdock
+Matt Murdock's law partner after Foggy's death.
+
+## Heather Glenn
+aliases: Heather
+universe: earth-616
+related: Matt Murdock, Muse, Wilson Fisk
+A therapist who dated Matt Murdock, killed Muse, became Fisk's Mental Health Commissioner and finally put on Muse's mask.
+
+## Hector Ayala
+aliases: White Tiger
+universe: earth-616
+related: Angela del Toro, Matt Murdock
+A vigilante with an ancient amulet who was murdered by an AVTF officer in a Punisher vest.
+
+## Angela del Toro
+aliases: Angela
+universe: earth-616
+related: Hector Ayala, Matt Murdock
+Hector Ayala's niece, who took up his Amulet of Power.
+
+## BB Urich
+aliases: BB
+universe: earth-616
+related: Ben Urich, Wilson Fisk
+Ben Urich's niece, a young journalist who secretly gathered evidence against Mayor Fisk.
+
+## Daniel Blake
+aliases: Blake
+universe: earth-616
+related: Wilson Fisk, BB Urich, Buck Cashman
+Fisk's protégé and deputy mayor, killed by Buck Cashman for protecting BB.
+
+## Muse
+aliases: Bastian Cooper
+universe: earth-616
+related: Heather Glenn
+A killer who painted murals in his victims' blood, shot dead by Heather Glenn.
+
+## Buck Cashman
+aliases: Cashman
+universe: earth-616
+related: Wilson Fisk
+Wilson Fisk's fixer.
+
+## Cole North
+universe: earth-616
+related: Anti-Vigilante Task Force, Hector Ayala
+The AVTF officer who killed Hector Ayala wearing the Punisher's skull.
+
+## Connor Powell
+aliases: Powell
+universe: earth-616
+related: Anti-Vigilante Task Force
+The leader of the AVTF.
+
+## Mr. Charles
+universe: earth-616
+related: Wilson Fisk, Jessica Jones, Benjamin Poindexter
+A C.I.A. man who used Fisk's free port for secret weapons shipments.
+
+## Marge McCaffrey
+aliases: McCaffrey
+universe: earth-616
+related: Wilson Fisk
+The Governor of New York who forced Fisk out of the city.
+
+## Gallo
+universe: earth-616
+related: Wilson Fisk
+New York's police commissioner, killed by Fisk.
+
+## Angie Kim
+universe: earth-616
+related: Matt Murdock, Cherry
+A detective who helped Matt Murdock resist Fisk.
+
+## Ma Gnucci
+universe: earth-616
+related: Frank Castle
+The head of the Gnucci crime family, who put a price on Frank Castle's head.
+
+## Zander Rice
+aliases: Rice
+universe: earth-10005-b1
+related: Transigen, X-24, Laura (X-23)
+The Transigen scientist who made Laura and the other mutant children, killed by Logan.
+
+## Donald Pierce
+aliases: Pierce
+universe: earth-10005-b1
+related: Reavers, Transigen
+The leader of Transigen's Reavers, who had a metal hand.
+
+## X-24
+universe: earth-10005-b1
+related: Logan, Zander Rice
+A mindless clone of Logan grown by Transigen, who killed Charles Xavier and Logan.
+
+## Gabriela Lopez
+aliases: Gabriela
+universe: earth-10005-b1
+related: Laura (X-23)
+A Transigen nurse who rescued Laura and was killed by the Reavers.
+
+## Rictor
+universe: earth-10005-b1
+related: Laura (X-23)
+The leader of the Transigen children who escaped to Eden.
+
+## Storm (What If)
+aliases: Storm
+universe: what-if
+related: Captain Carter, Kahhori, Byrdie, Mjolnir
+A Storm from another world who carried Mjolnir and joined Captain Carter's team.
+
+## Infinity Ultron (variant)
+aliases: Infinity Ultron
+universe: what-if
+related: Ultron, Uatu, Captain Carter
+An Ultron who wiped out all life in his universe, came to regret it, and absorbed the last shard of the Observational Plane to help rescue the Watcher.
+
+## Jean Grey (Earth-616)
+aliases: Jean Grey, Jean
+universe: earth-616
+related: Peter Parker, Sara Grey, Department of Damage Control
+A powerful telepath who could jump from body to body, and who attacked Damage Control to find out what had happened to her sister.
+
+## Sara Grey
+universe: earth-616
+related: Jean Grey (Earth-616), Department of Damage Control
+Jean Grey's sister, a telepath kidnapped by Damage Control who died in its facility on Roosevelt Island.
+
+## Mac Gargan
+aliases: Gargan
+universe: earth-616
+related: Adrian Toomes, Jean Grey (Earth-616)
+A gangster freed from a Damage Control prison by Jean Grey.
+
+## Bill Metzger
+aliases: Metzger
+universe: earth-616
+related: Department of Damage Control, The Hand
+The director of Damage Control, who hired the Hand and lied about Sara Grey's death, then disappeared.
+
+## Jean DeWolff
+aliases: DeWolff
+universe: earth-616
+related: Peter Parker
+A New York police detective who told Spider-Man to get his powers under control.
+
+## May Parker
+aliases: Aunt May, May Parker
+universe: earth-616
+related: Peter Parker, Happy Hogan
+Peter Parker's aunt, who raised him, and who died helping him cure the villains from other worlds.
+
+## Jocasta
+aliases: Butcherbird, the Butcherbird
+universe: earth-616
+related: Josephine Carrington, Virgil Horton, Ultron, Vision
+A synthezoid made in Josephine Carrington's image, who killed the founders of Markridge Biotech, fell in love with Ultron and was destroyed by Virgil Horton.
+
+## Virgil Horton
+aliases: the Client
+universe: earth-616
+related: Phineas Horton, Josephine Carrington, Jocasta, Vision
+Phineas Horton's grandson and Josephine Carrington's husband, who built Jocasta and tried to move his mind into Vision's body.
+
+## Lisa
+universe: earth-616
+related: Tommy Maximoff
+A pickpocket who escaped from a prison bus with Tommy and stayed at his side.
+
+## Katerina Wells
+universe: earth-616
+related: Markridge Biotech, Jocasta
+The last founder of Markridge Biotech, killed at her own gala.
+
+## Fiona Guthrie
+universe: earth-616
+related: Vision
+The owner of The Old Selkie in Edinburgh, killed when Paladin's men came for Vision.
+
+## Raza al-Wazar
+aliases: Raza
+universe: earth-616
+related: Ten Rings, Paladin
+A leader of the Ten Rings whose soldiers attacked Paladin in Madripoor.
+
+## F.R.I.D.A.Y.
+aliases: FRIDAY
+universe: earth-616
+related: Tony Stark, Vision
+Tony Stark's second AI, who later lived in Vision's Mindspace.
+
+## DUM-E
+aliases: DUM-E and U
+universe: earth-616
+related: Tony Stark, Vision
+Tony Stark's robot arms, who did the repairs in Vision's Mindspace.
+
+## Doctor Doom
+aliases: Victor von Doom
+universe: earth-616
+related: Wanda Maximoff, Mount Wundagore
+A man in a green cloak and an iron mask, who woke Wanda Maximoff at Mount Wundagore.

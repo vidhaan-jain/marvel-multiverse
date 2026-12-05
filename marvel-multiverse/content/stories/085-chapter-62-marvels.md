@@ -12,7 +12,7 @@ In Jersey City, in the spring of 2025, sixteen-year-old Kamala Khan failed her d
 
 Kamala was a Pakistani-American girl who lived with her family in a cosy, crowded house in New Jersey. Her father, Yusuf, was gentle and silly and told terrible jokes. Her mother, Muneeba, was strict and loving and worried about everything. Her older brother, Aamir, was very religious and about to marry a woman named Tyesha. Kamala went to Coles Academic High School, where she was not popular, and sat with Bruno and her friend Nakia, a fierce girl in a hijab who was running for a seat on the board of their mosque, because she was tired of the men in charge not listening. Kamala loved superheroes more than anything in the world. She drew them. She made videos about them for the internet. Her bedroom was covered in posters. Her favourite of all, her hero, was Captain Marvel.
 
-Remember Carol Danvers, the pilot who became a star, who had come back to Earth to fight Thanos and help win the Battle of Earth. For Kamala, there was nobody greater.
+For Kamala, there was nobody greater.
 
 The first AvengerCon was being held in New Jersey, at the old Avengers campus, a great fan convention with stalls and talks and a costume competition. Kamala and her best friend Bruno Carrelli, a clever, kind boy who worked at the corner shop and could build anything, made her a Captain Marvel costume. Her parents said she could not go. It was too far, too late, and too silly.
 
@@ -48,7 +48,7 @@ Najma had escaped from Damage Control and come to Karachi. She had abandoned Kam
 
 She landed in the middle of a crowd, in a railway station, in the year 1947.
 
-Remember the Partition of India, and the station full of people fleeing for their lives, and Aisha, lying in the dust, with her daughter Sana lost in the crowd. Kamala did not know where she was at first. She saw people running and shouting and climbing onto trains. She saw a woman on the ground, bleeding, with the same bangle on her wrist as Kamala's. It was Aisha, her great-grandmother.
+Kamala did not know where she was at first. She saw people running and shouting and climbing onto trains. She saw a woman on the ground, bleeding, with the same bangle on her wrist as Kamala's. It was Aisha, her great-grandmother.
 
 Aisha thought at first that the girl in front of her was her own daughter, Sana, grown up, brought to her by the bangle. Kamala told her the truth. She was her great-granddaughter, from the future. Aisha understood. She gave Kamala a photograph of her family and told her what to do: get Sana on the train, and protect the bangle. Kamala begged her not to die. This was not how the story was supposed to go.
 
@@ -72,11 +72,11 @@ Then Bruno came to her with something he had found, looking at her genes. There 
 
 That night, in her bedroom, the bangle began to glow, and Kamala was thrown across the room. Someone else was standing there, in a red and blue suit, looking around in confusion at the posters on the walls. It was Carol Danvers.
 
-Remember the day in 1996 when Carol flew to Hala and destroyed the Supreme Intelligence. Ever since, Hala had been tearing itself apart in civil war. The Kree sun was dying. The air was running out. The rivers had dried up. The Kree had a name for the woman who had done this to them: the Annihilator.
+Ever since Carol destroyed the Supreme Intelligence in 1996, Hala had been tearing itself apart in civil war. The Kree sun was dying. The air was running out. The rivers had dried up. The Kree had a name for the woman who had done this to them: the Annihilator.
 
 A new leader had risen out of the ruins of the Kree empire, a fierce warrior named Dar-Benn. She carried the Universal Weapon, the great hammer that had once belonged to Ronan the Accuser. She had promised her people she would give them back their air and their water and their sun, whatever it cost. On a dead moon, among ruins, with her soldiers digging through the dust, she found an ancient treasure: one of a pair of Quantum Bands, golden bracelets of great power. The other was on Kamala Khan's wrist in New Jersey. She was clever and furious, and she had watched her people starve in the dark for half her life. With her one band, Dar-Benn tore open a jump point, a doorway through space, and the tear spread to other jump points all over the galaxy.
 
-One of the broken jump points was near S.A.B.E.R., Nick Fury's space station high above the Earth. Remember Fury, who had spent years in space with the Skrulls. Remember Monica Rambeau, the girl who had once called Carol "Auntie," and who had walked through Wanda's Hex and come out of it able to see energy and pass through it. She was an astronaut now, working for S.A.B.E.R. She flew to the jump point to investigate. At the same moment, far across the galaxy, Carol touched the jump point Dar-Benn had made.
+One of the broken jump points was near S.A.B.E.R., Nick Fury's space station high above the Earth. Monica Rambeau was an astronaut now, working for S.A.B.E.R. She flew to the jump point to investigate. At the same moment, far across the galaxy, Carol touched the jump point Dar-Benn had made.
 
 Monica, Carol and Kamala swapped places.
 
@@ -108,7 +108,7 @@ Kamala came out of the fight alone, floating in space beside the closing tear, c
 
 Carol moved into Monica's old house in Louisiana, with Kamala's whole family helping her unpack, and Goose, and the empty space where Monica should have been.
 
-Kamala went to see a young woman who was very good with a bow and arrow. Remember Kate Bishop, who had spent a Christmas week fighting beside Hawkeye. Kamala sat down at her kitchen table and told her she was putting a team together.
+Kamala went to see a young woman who was very good with a bow and arrow. It was Kate Bishop. Kamala sat down at her kitchen table and told her she was putting a team together.
 
 :::
 
@@ -116,7 +116,7 @@ Kamala went to see a young woman who was very good with a bow and arrow. Remembe
 
 Monica Rambeau opened her eyes in a strange bed, in a bright, quiet room, alive.
 
-She did not know where she was. Through the window, she could see green lawns and old trees, and a grand old mansion, and children walking across the grass. Remember the school in Westchester where Logan had woken up in 2023, in a world that had grown out of Mystique's choice not to kill, with Jean Grey and Scott Summers alive and the halls full of laughing children. Monica had come out of the tear into Earth-10005 B.1, the world of the X-Men.
+She did not know where she was. Through the window, she could see green lawns and old trees, and a grand old mansion, and children walking across the grass. Monica had come out of the tear into Earth-10005 B.1, the world of the X-Men.
 
 A woman came in, in a blue and gold suit, a superhero. It was Maria Rambeau, Monica's mother, who had died of cancer while Monica was turned to dust in the Blip. But this was not her mother. This Maria was a hero here, called Binary, and when she looked at Monica, she did not know who she was.
 

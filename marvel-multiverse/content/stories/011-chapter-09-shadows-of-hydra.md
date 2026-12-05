@@ -36,7 +36,7 @@ So while the generals kept sending him strong, athletic candidates, Erskine kept
 
 Then he met Steve Rogers.
 
-Remember the frail kid from Brooklyn who never backed down from a fight? Steve had tried to enlist five times, sometimes lying about where he was from. Every time he was rejected — stamped 4F, unfit for service. But he kept trying anyway.
+Steve was still the frail kid from Brooklyn who never backed down from a fight. He had tried to enlist five times, sometimes lying about where he was from. Every time he was rejected — stamped 4F, unfit for service. But he kept trying anyway.
 
 Erskine saw something different in him. He saw a man who kept standing up when everyone else would have quit. A man who wanted to serve not because he craved combat, but because he couldn’t stand by while others suffered.
 

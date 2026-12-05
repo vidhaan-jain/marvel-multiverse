@@ -99,81 +99,12 @@
     {
       "number": 12,
       "title": "Aftermath",
-      "upcoming": [
-        {
-          "type": "chapter",
-          "number": 64,
-          "title": "Incursions",
-          "sources": [
-            "Doctor Strange in the Multiverse of Madness (2022)",
-            "Agatha All Along (2024)"
-          ]
-        },
-        {
-          "type": "what-if",
-          "title": "What If… Strange Supreme Intervened?"
-        },
-        {
-          "type": "chapter",
-          "number": 65,
-          "title": "Monsters and Misfits",
-          "sources": [
-            "She-Hulk: Attorney at Law (2022)",
-            "Wonder Man, Season 1",
-            "Marvel Zombies, Season 1",
-            "Werewolf by Night (2022)"
-          ]
-        }
-      ]
+      "upcoming": []
     },
     {
       "number": 13,
       "title": "Multiverse",
-      "upcoming": [
-        {
-          "type": "chapter",
-          "number": 66,
-          "title": "The Quantum Realm",
-          "sources": [
-            "Ant-Man and the Wasp: Quantumania (2023)"
-          ]
-        },
-        {
-          "type": "chapter",
-          "number": 67,
-          "title": "Secret Invasion",
-          "sources": [
-            "Secret Invasion (2023)"
-          ]
-        },
-        {
-          "type": "chapter",
-          "number": 68,
-          "title": "The Avengers",
-          "sources": [
-            "Captain America: Brave New World (2025)",
-            "Thunderbolts* (2025)"
-          ]
-        },
-        {
-          "type": "chapter",
-          "number": 69,
-          "title": "New York",
-          "sources": [
-            "Daredevil: Born Again, Seasons 1–2",
-            "The Punisher: One Last Kill",
-            "Logan (2017)"
-          ]
-        },
-        {
-          "type": "what-if",
-          "title": "What If… The Watcher Disappeared?"
-        },
-        {
-          "type": "what-if",
-          "title": "What If… What If?"
-        }
-      ]
+      "upcoming": []
     },
     {
       "number": 14,
@@ -181,27 +112,10 @@
       "upcoming": [
         {
           "type": "chapter",
-          "number": 70,
+          "number": 73,
           "title": "Web of Worlds",
           "sources": [
-            "Spider-Man: Brand New Day",
             "Spider-Man: Beyond the Spider-Verse"
-          ]
-        },
-        {
-          "type": "chapter",
-          "number": 71,
-          "title": "The Ghost of Ultron",
-          "sources": [
-            "VisionQuest"
-          ]
-        },
-        {
-          "type": "chapter",
-          "number": 72,
-          "title": "Doomsday",
-          "sources": [
-            "Avengers: Doomsday"
           ]
         }
       ]

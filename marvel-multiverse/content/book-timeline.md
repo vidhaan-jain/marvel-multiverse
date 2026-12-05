@@ -2,7 +2,7 @@
 #
 # LANES — one line each:
 #   lane: id | name | style | grows from (lane id) | label on the branch arrow
-#   style: beginning, other, earth-616, earth-616-shield, what-if, earth-10005, earth-10005-a, earth-10005-b, earth-10005-b1, earth-10005-b2,
+#   style: beginning, other, earth-616, earth-1127, earth-616-shield, what-if, earth-10005, earth-10005-a, earth-10005-b, earth-10005-b1, earth-10005-b2,
 #          earth-828, earth-26320, earth-96283, earth-701306, earth-121698, earth-121347, earth-688, earth-trn1832, earth-838, spider-verse, earth-1610, earth-65
 #   "story:" after a What If lane links the whole branch to its story in the book.
 #
@@ -41,6 +41,7 @@ lane: wi-howard | What If… Howard the Duck Got Hitched? | what-if | earth-616 
 lane: earth-trn1832 | Earth-TRN1832 | earth-trn1832 | other | Earth-TRN1832
 lane: earth-688 | Earth-688 | earth-688 | other | Earth-688
 lane: earth-838 | Earth-838 | earth-838 | other | Earth-838
+lane: earth-1127 | Earth-1127 | earth-1127 | other | Earth-1127
 lane: spider-verse | The Spider-Verse | spider-verse | other | Spider-Verse
 lane: earth-1610 | Earth-1610 | earth-1610 | spider-verse | Earth-1610
 lane: earth-65 | Earth-65 | earth-65 | spider-verse | Earth-65
@@ -53,7 +54,9 @@ lane: wi-1602 | What If… The Avengers Assembled in 1602? | what-if | earth-616
 lane: wi-zombies | What If… Zombies? → Marvel Zombies | what-if | earth-616 | what if branch | story: what-if-zombies
 lane: wi-mech | What If… The Hulk Fought the Mech Avengers? | what-if | earth-616 | what if branch | story: what-if-the-hulk-fought-the-mech-avengers
 lane: wi-emergence | What If… The Emergence Destroyed the Earth? | what-if | earth-616 | what if branch | story: what-if-the-emergence-destroyed-the-earth
+lane: wi-supreme | What If… Strange Supreme Intervened? | what-if | earth-616 | what if branch | story: what-if-strange-supreme-intervened
 lane: wi-1872 | What If… 1872? | what-if | earth-616 | what if branch | story: what-if-1872
+lane: wi-watcher | What If… The Watcher Disappeared? → What If… What If? | what-if | earth-616 | what if branch | story: what-if-the-watcher-disappeared
 
 == The Beginning
 beginning | Dark Elves | Beginning
@@ -160,6 +163,7 @@ wi-alexei | Alexei Joins S.H.I.E.L.D. |
 earth-616 | Red Room | 1995
 earth-616 | Captain Marvel | 1995
 earth-616 | Carol destroys the Supreme Intelligence | 1996 | chapter-24-a-star-falls-to-earth
+earth-616 | Fury puts the Skrull refugees to work as spies | 1997 | chapter-24-a-star-falls-to-earth
 earth-26320 | Blade Peaks | 1999 | chapter-25-broken-childhood
 earth-616 | Marc Spector and Danny Rand | 1996
 earth-616 | Maximoff and Jones | 1999
@@ -274,15 +278,37 @@ link: earth-688 -> earth-616 | Strange's spell pulls Eddie Brock through
 earth-688 | The Vulture meets Morbius | 2024 | chapter-61-spider-men
 earth-688 | Venom's last dance | 2025 | chapter-61-spider-men
 earth-616 | Kamala Khan becomes Ms. Marvel | 2025 | chapter-62-marvels
+earth-616 | The Scarlet Witch attacks Kamar-Taj | 2024 | chapter-64-incursions
+link: earth-616 -> earth-838 | America Chavez's star portal
+earth-838 | The Scarlet Witch kills the Illuminati | 2024 | chapter-64-incursions
+earth-616 | Wanda brings down Mount Wundagore | 2024 | chapter-64-incursions
 earth-616 | Mantis gives Peter Quill a sister for Christmas | 2025 | chapter-63-the-guardians
 earth-616 | Carol, Monica and Kamala become the Marvels | 2026 | chapter-62-marvels
 earth-616 | The Guardians save Rocket and break up | 2026 | chapter-63-the-guardians
+earth-616 | Jennifer Walters becomes She-Hulk | 2025 | chapter-65-monsters-and-misfits
+earth-616 | Scott and Hope destroy Kang in the Quantum Realm | 2025 | chapter-66-the-quantum-realm
+earth-616 | Bullseye kills Foggy Nelson | 2025 | chapter-69-new-york
+earth-616 | Gravik's Skrulls bomb Moscow; Maria Hill is killed | 2025 | chapter-67-secret-invasion
+earth-616 | G'iah kills Gravik; Fury and Varra leave Earth | 2025 | chapter-67-secret-invasion
+earth-616 | Elsa Bloodstone takes the Bloodstone | 2025 | chapter-65-monsters-and-misfits
+earth-616 | Billy Maximoff walks the Witches' Road | 2026 | chapter-64-incursions
+earth-616 | Simon Williams flies Trevor out of Yucca Valley | 2026 | chapter-65-monsters-and-misfits
+earth-616 | Mayor Fisk declares martial law | 2026 | chapter-69-new-york
+earth-616 | President Ross becomes the Red Hulk | 2027 | chapter-68-the-avengers
+earth-616 | Matt reveals he is Daredevil; Fisk leaves New York | 2027 | chapter-69-new-york
+earth-616 | Thomas Shepherd nearly drowns and remembers being Tommy | 2027 | chapter-71-the-ghost-of-ultron
+earth-616 | Peter Parker stops Jean Grey on Roosevelt Island | 2028 | chapter-70-brand-new-day
+earth-616 | Doom collects Bruce Banner | 2028 | chapter-70-brand-new-day
+earth-616 | Ultron escapes Vision's mind and takes a body | 2028 | chapter-71-the-ghost-of-ultron
+earth-616 | Doctor Doom wakes Wanda at Mount Wundagore | 2028 | chapter-71-the-ghost-of-ultron
+earth-616 | The Void swallows New York; the New Avengers | 2027 | chapter-68-the-avengers
 link: earth-616 -> earth-10005-b1 | Monica is lost through the tear
 earth-10005-b1 | Monica wakes beside Binary and the Beast | 2026 | chapter-62-marvels
 wi-zombies | The Quantum Virus | 2018 | what-if-zombies
 wi-zombies | Camp Lehigh |
 wi-zombies | T'Challa destroys Zombie Thanos |
 wi-zombies | The Infinity Hulk |
+wi-zombies | The Queen of the Dead remakes the world | 2023 | chapter-65-monsters-and-misfits
 earth-616 | Scott escapes the Quantum Realm | 2023 | chapter-52-endgame
 earth-616 | The Time Heist | 2023 | chapter-52-endgame
 earth-616 | Natasha dies on Vormir | 2023 | chapter-52-endgame
@@ -291,6 +317,7 @@ earth-616 | The Battle of Earth; Tony Stark dies | 2023 | chapter-52-endgame
 earth-616 | Steve passes the shield to Sam | 2023 | chapter-52-endgame
 earth-616 | The Westview Hex | 2023 | chapter-53-west-view
 earth-616 | Wanda becomes the Scarlet Witch | 2023 | chapter-53-west-view
+earth-616 | Billy's soul enters William Kaplan | 2023 | chapter-53-west-view
 earth-616 | Sam Wilson becomes Captain America | 2024 | chapter-54-soldiers
 earth-616 | Shang-Chi and the Ten Rings | 2024 | chapter-54-soldiers
 earth-616 | Moon Knight stops Ammit | 2025 | chapter-54-soldiers
@@ -322,6 +349,7 @@ earth-616-shield | Fitz returns; the Chronicoms are destroyed | 2020 | chapter-6
 wi-strange | Christine Dies | 2016
 wi-strange | Strange Supreme |
 wi-strange | A Universe Destroyed |
+wi-supreme | The Forge rebuilds Strange's universe | | what-if-strange-supreme-intervened
 earth-10005-b | Deadpool | 2016 | chapter-30-man-in-a-cave
 earth-10005-b | The New Mutants | 2017 | chapter-46-a-second-earth
 earth-10005 | The Gifted: the Mutant Underground | 2017 | chapter-46-a-second-earth
@@ -331,7 +359,7 @@ earth-10005-b2 | Firefist's Future | 2054
 link: earth-10005-b2 -> earth-10005-b | Cable's time travel
 earth-10005-b1 | Wade saves Vanessa and Peter | 2018 | chapter-47-ragnarok
 earth-10005-b1 | A Better Future | 2023 | chapter-51-messing-with-the-timeline
-earth-10005-b1 | Logan | 2029
+earth-10005-b1 | Logan dies saving Laura and the Transigen children | 2029 | chapter-69-new-york
 earth-10005-b1 | Wade digs up Logan's grave | 2029 | chapter-60-the-time-variance-authority
 earth-10005-b1 | Deadpool & Wolverine stop the Time Ripper | 2024 | chapter-60-the-time-variance-authority
 
@@ -343,5 +371,22 @@ link: wi-tchalla -> wi-ultron | Star-Lord T'Challa
 link: wi-thor -> wi-ultron | Party Thor
 link: wi-grandmaster -> wi-ultron | Gamora
 link: wi-strange -> wi-ultron | Strange Supreme
+link: wi-1602 -> wi-supreme | Strange Supreme finds Captain Carter
+link: wi-kahhori -> wi-supreme | Strange Supreme takes Kahhori
 wi-ultron | The Guardians of the Multiverse | Outside of time | what-if-the-watcher-broke-his-oath
 wi-ultron | The Battle with Ultron | Outside of time | what-if-the-watcher-broke-his-oath
+wi-watcher | The Watchers put Uatu on trial | Outside of time | what-if-the-watcher-disappeared
+wi-watcher | Carter's team saves Earth-625 | Outside of time | what-if-the-watcher-disappeared
+wi-watcher | Ultron takes the last shard | Outside of time | what-if-the-watcher-disappeared
+link: wi-1872 -> wi-watcher | The Watcher saves Jun-Fan
+link: wi-supreme -> wi-watcher | Captain Carter
+link: wi-kahhori -> wi-watcher | Kahhori
+link: wi-howard -> wi-watcher | Byrdie
+link: wi-ultron -> wi-watcher | Infinity Ultron
+wi-watcher | Ultron dies freeing the Watcher | Outside of time | what-if-what-if
+wi-watcher | Captain Carter gives her life | Outside of time | what-if-what-if
+wi-watcher | Strange Supreme strips the Eminence of his power | Outside of time | what-if-what-if
+link: wi-watcher -> wi-supreme | Into Strange's universe
+earth-1127 | Earth-1127 and Earth-10005 B.1 fire on each other | 2028 | chapter-72-doomsday
+earth-10005-b1 | Earth-10005 B.1 and Earth-1127 head for an Incursion | 2028 | chapter-72-doomsday
+link: earth-1127 -> earth-10005-b1 | Incursion

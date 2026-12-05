@@ -1,6 +1,8 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import data from '../data/book-timeline.json';
+import bookData from '../data/book.json';
 import { layoutRift, styleOf } from '../lib/riftLayout.js';
+import { useDoom, DOOM_SLUG, SURVIVE_RIFT, collapseSeen, markCollapseSeen } from '../lib/doomsday.js';
 
 // The book's own timeline, drawn the way it looks on the timeline pages:
 // glowing "rift" lanes, italic labels with arrows, dashed arrows where universes split off.
@@ -24,6 +26,41 @@ function riftPath(x, y0, y1, w, seed) {
   return `M${left.join(' L')} L${right.join(' L')} Z`;
 }
 
+// show only some universes: keep the chosen lanes (and the lanes they split off from), drop the rest,
+// and close up the space so the timeline gets much shorter
+function filterData(d, keep) {
+  if (!keep) return d;
+  const byId = Object.fromEntries(d.lanes.map((l) => [l.id, l]));
+  const K = new Set();
+  for (const id of keep) {
+    let l = byId[id];
+    while (l) {
+      K.add(l.id);
+      l = byId[l.from];
+    }
+  }
+  const map = {};
+  const events = [];
+  d.events.forEach((e, i) => {
+    if (K.has(e.lane)) {
+      map[i] = events.length;
+      events.push(e);
+    }
+  });
+  const next = (i) => {
+    for (let j = i; j < d.events.length; j++) if (map[j] != null) return map[j];
+    return null;
+  };
+  const pages = [];
+  d.pages.forEach((p, k) => {
+    const end = d.pages[k + 1] ? d.pages[k + 1].first : d.events.length;
+    const n = next(p.first);
+    if (n != null && n < (next(end) ?? events.length + 1) && !pages.some((x) => x.first === n)) pages.push({ ...p, first: n });
+  });
+  const links = d.links.filter((k) => K.has(k.from) && K.has(k.to)).map((k) => ({ ...k, at: next(k.at) ?? events.length - 1 }));
+  return { ...d, lanes: d.lanes.filter((l) => K.has(l.id)), events, pages, links };
+}
+
 export default function RiftTimeline({ query = '', focusId = null }) {
   const scrollRef = useRef(null);
   const anchor = useRef(null);
@@ -34,7 +71,67 @@ export default function RiftTimeline({ query = '', focusId = null }) {
       return 54;
     }
   });
-  const L = useMemo(() => layoutRift(data, gap), [gap]);
+  // which universes to show (saved in this browser); null = all of them
+  const [keep, setKeepState] = useState(() => {
+    try {
+      const v = JSON.parse(localStorage.getItem('rift-lanes') || 'null');
+      return Array.isArray(v) && v.length ? v : null;
+    } catch {
+      return null;
+    }
+  });
+  const setKeep = (v) => {
+    setKeepState(v);
+    try {
+      localStorage.setItem('rift-lanes', JSON.stringify(v));
+    } catch {}
+  };
+  const shown = useMemo(() => filterData(data, focusId ? null : keep), [keep, focusId]);
+  const base = useMemo(() => layoutRift(shown, gap), [gap, shown]);
+  const doom = useDoom();
+  // ---------- Doomsday: every lane but three crashes into its neighbours and breaks apart
+  const L = useMemo(() => {
+    if (!doom) return { ...base, doom: null };
+    const hits = base.events.filter((e) => e.link?.slug === DOOM_SLUG);
+    if (!hits.length) return { ...base, doom: null };
+    const doomY = Math.min(...hits.map((e) => e.y - e.h / 2)) - 150;
+    const dying = base.lanes.filter((l) => l.kind !== 'trunk' && l.style !== 'what-if' && !SURVIVE_RIFT.has(l.id) && l.y1 > doomY && l.y0 < doomY);
+    const lanes = base.lanes.map((l) => (dying.includes(l) ? { ...l, y1: doomY + 40, ends: true, doomed: true } : SURVIVE_RIFT.has(l.id) ? { ...l, survivor: true } : l.kind === 'trunk' ? l : { ...l, dead: true }));
+    const ids = new Set(dying.map((l) => l.id));
+    const byX = [...dying].sort((a, b) => a.x - b.x);
+    // neighbours pair up and crash into each other
+    const crashes = [];
+    for (let i = 0; i < byX.length; i += 2) {
+      const a = byX[i];
+      const b = byX[i + 1] || byX[i - 1];
+      const mx = b ? (a.x + b.x) / 2 : a.x;
+      crashes.push({ a, b: byX[i + 1] || null, mx, y: doomY });
+    }
+    const shards = [];
+    let seed = 7;
+    const rnd = () => ((seed = (seed * 9301 + 49297) % 233280) / 233280);
+    for (const c of crashes)
+      for (let k = 0; k < 16; k++) {
+        const ang = rnd() * Math.PI * 2;
+        const dist = 30 + rnd() * 140;
+        shards.push({ x: c.mx, y: c.y, dx: Math.cos(ang) * dist, dy: Math.sin(ang) * dist * 0.8 - 20, r: 3 + rnd() * 8, rot: rnd() * 360, d: (rnd() * 0.8).toFixed(2), style: (rnd() > 0.5 ? c.a : c.b || c.a).style });
+      }
+    const survivors = base.lanes.filter((l) => SURVIVE_RIFT.has(l.id));
+    return { ...base, lanes, doom: { y: doomY, ids, crashes, shards, survivors } };
+  }, [base, doom]);
+  const [playing, setPlaying] = useState(false);
+  useEffect(() => {
+    if (!L.doom || collapseSeen('rift')) return;
+    setPlaying(true);
+    const el = scrollRef.current;
+    if (el) setTimeout(() => el.scrollTo({ top: L.doom.y - el.clientHeight / 2, behavior: 'smooth' }), 200);
+    const t = setTimeout(() => {
+      setPlaying(false);
+      markCollapseSeen('rift');
+    }, 5200);
+    return () => clearTimeout(t);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [!!L.doom]);
   const [active, setActive] = useState(focusId);
   const [scrollY, setScrollY] = useState(0);
   // a lane's name shows in the pinned row once its lane has started on screen
@@ -86,11 +183,66 @@ export default function RiftTimeline({ query = '', focusId = null }) {
 
   const q = query.trim().toLowerCase();
   const match = (e) => !q || e.title.toLowerCase().includes(q) || e.date.toLowerCase().includes(q);
+  // ---------- find: step through the matches
+  const hits = useMemo(() => (q ? L.events.filter(match) : []), [q, L]); // eslint-disable-line react-hooks/exhaustive-deps
+  const [hit, setHit] = useState(0);
+  const goHit = (i) => {
+    if (!hits.length) return;
+    const k = (i + hits.length) % hits.length;
+    setHit(k);
+    const e = hits[k];
+    setActive(e.id);
+    scrollRef.current?.scrollTo({ top: e.y - scrollRef.current.clientHeight / 2, behavior: 'smooth' });
+  };
+  useEffect(() => {
+    setHit(0);
+    if (hits.length) goHit(0);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [q]);
+  // ---------- jump to a chapter
+  const chapters = useMemo(
+    () =>
+      bookData.stories
+        .filter((st) => (data.byStory[st.slug] || []).length)
+        .map((st) => ({ slug: st.slug, name: (st.type === 'chapter' ? `Ch. ${st.number}: ` : '') + st.title, ids: data.byStory[st.slug] })),
+    []
+  );
+  const goChapter = (slug) => {
+    const c = chapters.find((x) => x.slug === slug);
+    const e = c && L.events.find((x) => c.ids.includes(x.id));
+    if (!e) return;
+    setActive(e.id);
+    scrollRef.current?.scrollTo({ top: e.y - scrollRef.current.clientHeight / 3, behavior: 'smooth' });
+  };
+  // ---------- the lanes you can switch on and off
+  const laneChoices = useMemo(() => {
+    const used = new Set(data.events.map((e) => e.lane));
+    return data.lanes.filter((l) => l.from && used.has(l.id) && l.style !== 'what-if');
+  }, []);
+  const whatIfIds = useMemo(() => data.lanes.filter((l) => l.style === 'what-if').map((l) => l.id), []);
+  const isOn = (id) => !keep || keep.includes(id);
+  const toggleLane = (ids) => {
+    const all = [...laneChoices.map((l) => l.id), ...whatIfIds];
+    const cur = keep || all;
+    const on = ids.every((id) => cur.includes(id));
+    const nxt = on ? cur.filter((x) => !ids.includes(x)) : [...cur, ...ids];
+    setKeep(!nxt.length || all.every((id) => nxt.includes(id)) ? null : nxt);
+  };
+  const [lanesOpen, setLanesOpen] = useState(false);
+  const [viewH, setViewH] = useState(800);
+  useEffect(() => {
+    const el = scrollRef.current;
+    if (!el) return;
+    const f = () => setViewH(el.clientHeight);
+    f();
+    window.addEventListener('resize', f);
+    return () => window.removeEventListener('resize', f);
+  }, []);
   const jumpTo = (y) => scrollRef.current?.scrollTo({ top: y - 20, behavior: 'smooth' });
   const styles = [...new Set(L.lanes.map((l) => l.style))];
 
   return (
-    <div className="rift-wrap">
+    <div className={`rift-wrap ${L.doom ? 'doom' : ''} ${playing ? 'doom-play' : ''}`}>
       <div className="rift-bar">
         <div className="rift-pages">
           {L.pages.map((p) => (
@@ -110,11 +262,65 @@ export default function RiftTimeline({ query = '', focusId = null }) {
           <span className="dim">Ctrl + scroll to zoom</span>
         </div>
       </div>
+      <div className="rift-tools">
+        <select className="rift-chapter" value="" onChange={(e) => goChapter(e.target.value)} aria-label="Go to a chapter">
+          <option value="">Go to a chapter…</option>
+          {chapters.map((c) => (
+            <option key={c.slug} value={c.slug}>
+              {c.name}
+            </option>
+          ))}
+        </select>
+        <button className={`rift-lanes-btn ${keep ? 'on' : ''}`} onClick={() => setLanesOpen((o) => !o)}>
+          Universes{keep ? ` · ${keep.filter((k) => laneChoices.some((l) => l.id === k)).length} shown` : ': all'} ▾
+        </button>
+        {keep && (
+          <button className="link" onClick={() => setKeep(null)}>
+            Show all
+          </button>
+        )}
+        {q && (
+          <span className="rift-find">
+            {hits.length ? `${hit + 1} of ${hits.length}` : 'No matches'}
+            <button onClick={() => goHit(hit - 1)} disabled={!hits.length} aria-label="Previous match">
+              ▲
+            </button>
+            <button onClick={() => goHit(hit + 1)} disabled={!hits.length} aria-label="Next match">
+              ▼
+            </button>
+          </span>
+        )}
+        {lanesOpen && (
+          <div className="rift-lanes">
+            {laneChoices.map((l) => (
+              <button key={l.id} className={isOn(l.id) ? 'on' : ''} style={{ '--c': styleOf(l.style).stops[1] }} onClick={() => toggleLane([l.id])}>
+                <i />
+                {l.name}
+              </button>
+            ))}
+            <button className={whatIfIds.every(isOn) ? 'on' : ''} style={{ '--c': styleOf('what-if').stops[1] }} onClick={() => toggleLane(whatIfIds)}>
+              <i />
+              What If…? stories
+            </button>
+            <button className="link" onClick={() => setKeep(['earth-616'])}>
+              Only Earth-616
+            </button>
+          </div>
+        )}
+      </div>
+      <div className="rift-map" aria-label="Map of the whole timeline">
+        {L.pages.map((p) => (
+          <button key={p.name} style={{ top: `${(p.y / L.height) * 100}%` }} onClick={() => jumpTo(p.y)} title={p.name}>
+            <span>{p.name}</span>
+          </button>
+        ))}
+        <div className="rift-map-view" style={{ top: `${(scrollY / L.height) * 100}%`, height: `${Math.max(2, (viewH / L.height) * 100)}%` }} />
+      </div>
 
       <div className="rift-scroll" ref={scrollRef} onScroll={(e) => setScrollY(e.currentTarget.scrollTop)}>
         <div className="rift-heads" style={{ width: L.width }}>
           {L.heads.map((h) => (
-            <span key={h.id} className={`rift-head ${showHeads(h) ? 'show' : ''}`} style={{ left: h.x, '--c': styleOf(h.style).stops[1] }}>
+            <span key={h.id} className={`rift-head ${showHeads(h) ? 'show' : ''} ${L.doom && !SURVIVE_RIFT.has(h.id) ? 'gone' : ''}`} style={{ left: h.x, '--c': styleOf(h.style).stops[1] }}>
               {h.name.replace(/^What If… /, 'What If: ')}
             </span>
           ))}
@@ -158,7 +364,7 @@ export default function RiftTimeline({ query = '', focusId = null }) {
               const st = styleOf(l.style);
               const w = l.style === 'what-if' ? 12 : l.kind === 'trunk' ? 26 : 20;
               return (
-                <g key={l.id} className="rift-lane">
+                <g key={l.id} className={`rift-lane ${l.doomed ? 'doomed' : ''} ${l.dead ? 'dead' : ''} ${l.survivor ? 'survivor' : ''}`}>
                   {st.halo && <rect x={l.x - 26} y={l.y0} width={52} height={l.y1 - l.y0} fill={st.halo} opacity={0.75} filter="url(#rhalo)" />}
                   <path d={riftPath(l.x, l.y0, l.y1, w, i * 1.7)} fill={`url(#rg-${l.style})`} mask={l.ends ? 'url(#rfade-' + l.id + ')' : undefined} />
                   {l.ends && (
@@ -195,6 +401,46 @@ export default function RiftTimeline({ query = '', focusId = null }) {
                 </g>
               );
             })}
+
+            {L.doom && (
+              <g className="doom-zone">
+                <rect x={0} y={L.doom.y - 120} width={L.width} height={240} className="doom-band" />
+                {L.doom.survivors.map((l) => (
+                  <rect key={l.id} x={l.x - 30} y={L.doom.y - 60} width={60} height={L.height - L.doom.y} className="doom-aura" />
+                ))}
+                {L.doom.crashes.map((c, i) => (
+                  <g key={i} className="doom-crash">
+                    {[c.a, c.b].filter(Boolean).map((l) => (
+                      <path key={l.id} d={`M${l.x},${c.y - 260} C${l.x},${c.y - 120} ${c.mx},${c.y - 90} ${c.mx},${c.y}`} stroke={`url(#rg-${l.style})`} strokeWidth={14} strokeLinecap="round" fill="none" className="doom-bend" />
+                    ))}
+                    <g transform={`translate(${c.mx},${c.y})`} className="doom-burst">
+                      {Array.from({ length: 14 }, (_, k) => (
+                        <line key={k} x1={0} y1={0} x2={Math.cos((k * Math.PI) / 7) * (k % 2 ? 30 : 58)} y2={Math.sin((k * Math.PI) / 7) * (k % 2 ? 30 : 58)} />
+                      ))}
+                      <circle r={13} />
+                    </g>
+                  </g>
+                ))}
+                {L.doom.shards.map((sh, i) => (
+                  <rect
+                    key={i}
+                    className="doom-shard"
+                    x={sh.x - sh.r / 2}
+                    y={sh.y - sh.r / 2}
+                    width={sh.r}
+                    height={sh.r * 0.6}
+                    fill={styleOf(sh.style).stops[2] || '#7dff5a'}
+                    style={{ '--dx': sh.dx + 'px', '--dy': sh.dy + 'px', '--rot': sh.rot + 'deg', animationDelay: sh.d + 's', transformOrigin: `${sh.x}px ${sh.y}px`, transform: `translate(${sh.dx}px, ${sh.dy}px) rotate(${sh.rot}deg)` }}
+                  />
+                ))}
+                <text x={L.width / 2} y={L.doom.y - 70} textAnchor="middle" className="doom-title">
+                  DOOMSDAY
+                </text>
+                <text x={L.width / 2} y={L.doom.y - 44} textAnchor="middle" className="doom-sub">
+                  The multiverse collapses. Only Earth-616, Earth-10005 B.1 and Earth-828 are left.
+                </text>
+              </g>
+            )}
 
             {L.laneNames.filter((h) => !h.whatIf).map((h) => (
               <text key={h.id} className="rift-lane-name" x={h.x} y={h.y0 - 12} transform={`rotate(-90 ${h.x} ${h.y0 - 12})`} dx={-4} dy={-16}>
@@ -233,7 +479,7 @@ export default function RiftTimeline({ query = '', focusId = null }) {
             })}
 
             {L.events.map((e) => (
-              <g key={e.id} className={`rift-tick ${match(e) ? '' : 'dim'}`}>
+              <g key={e.id} className={`rift-tick ${match(e) ? "" : "dim"} ${L.doom && !SURVIVE_RIFT.has(e.lane) && e.lane !== "beginning" ? "ghost" : ""}`}>
                 <line x1={e.x + e.side * 26} x2={e.x + e.side * 9} y1={e.y} y2={e.y} markerEnd="url(#ah-1c2445)" />
                 <circle cx={e.x} cy={e.y} r={active === e.id ? 7 : 3.4} className={active === e.id ? 'on' : ''} />
               </g>
@@ -247,7 +493,7 @@ export default function RiftTimeline({ query = '', focusId = null }) {
               <Tag
                 key={e.id}
                 {...props}
-                className={`rift-label ${e.side > 0 ? 'right' : 'left'} ${e.link ? 'linked' : ''} ${match(e) ? '' : 'dim'} ${active === e.id ? 'on' : ''}`}
+                className={`rift-label ${L.doom && !SURVIVE_RIFT.has(e.lane) && e.lane !== 'beginning' ? 'ghost' : ''} ${e.side > 0 ? 'right' : 'left'} ${e.link ? 'linked' : ''} ${match(e) ? '' : 'dim'} ${active === e.id ? 'on' : ''}`}
                 style={{ top: e.y - e.h / 2, left: e.side > 0 ? e.x + 30 : e.x - 30 - 210 }}
                 title={e.link ? 'Read this in the book' : undefined}
                 onMouseEnter={() => setActive(e.id)}

@@ -10,7 +10,7 @@ source: Black Widow (2021), post-credits scene; Hawkeye (2021); Echo (2024)
 
 After the Blip, in a quiet cemetery in Ohio, Yelena Belova stood in front of a grave with a dog at her side.
 
-Remember Yelena, the little girl who had grown up in Ohio pretending to be Natasha Romanoff's sister, and then been taken into the Red Room and turned into a Black Widow, and freed years later by Natasha herself. After the Red Room fell, Yelena had spent her time travelling the world with antidotes, freeing the other Widows from the chemicals that controlled their minds. Then, in the middle of that work, she had turned to dust in the Snap. Five years later, she had come back, and found out that the sister she had only just got back was gone. Natasha had died on Vormir so that people like Yelena could return. Nobody had told her.
+After the Red Room fell, Yelena had spent her time travelling the world with antidotes, freeing the other Widows from the chemicals that controlled their minds. Then, in the middle of that work, she had turned to dust in the Snap. Five years later, she had come back, and found out that the sister she had only just got back was gone. Natasha had died on Vormir so that people like Yelena could return. Nobody had told her.
 
 She laid flowers on Natasha's grave and stood there a long time. The dog, Fanny, sat patiently at her feet.
 
@@ -18,11 +18,11 @@ A woman walked up behind her, eating a snack and talking too much: Valentina All
 
 In December, a week before Christmas, Clint Barton was in New York with his three children, Cooper, Lila and Nathaniel.
 
-Remember Clint, who had lost his whole family in the Snap and spent five years as Ronin, killing gangsters across the world, until Natasha found him in the rain in Tokyo. His family had come back. He was trying very hard to be a normal father again. He had taken the children to New York for a few days of Christmas shopping, and to see a Broadway show, Rogers: The Musical, a cheerful song-and-dance version of the Battle of New York with an actor playing Clint and another playing Captain America. Clint sat in the dark with a hearing aid in one ear, half deaf from years of explosions, and watched an actor dressed as Natasha sing on stage, and could not bear it. He went out into the lobby.
+Clint's family had come back. He was trying very hard to be a normal father again. He had taken the children to New York for a few days of Christmas shopping, and to see a Broadway show, Rogers: The Musical, a cheerful song-and-dance version of the Battle of New York with an actor playing Clint and another playing Captain America. Clint sat in the dark with a hearing aid in one ear, half deaf from years of explosions, and watched an actor dressed as Natasha sing on stage, and could not bear it. He went out into the lobby.
 
 Kate Bishop was in New York too.
 
-Remember the Battle of New York, in 2012, when a little girl in a penthouse watched a Chitauri attack tear her home apart. A man in purple had leapt off a building and fired an arrow as he fell, and saved her without ever knowing it. Her father, Derek, had died that night. Kate had decided on the spot that she would be just like that man. She trained herself in archery, fencing and martial arts, and she grew up into a brave, reckless, funny young woman who was very, very good with a bow, and who had once accidentally broken a college bell tower with an arrow. Her mother, Eleanor, ran a big security company, Bishop Security. Eleanor had just got engaged to a charming, mysterious man with a sword collection, named Jack Duquesne. Kate did not trust him.
+During the Battle of New York, in 2012, Kate had been a little girl in a penthouse, watching a Chitauri attack tear her home apart. A man in purple had leapt off a building and fired an arrow as he fell, and saved her without ever knowing it. Her father, Derek, had died that night. Kate had decided on the spot that she would be just like that man. She trained herself in archery, fencing and martial arts, and she grew up into a brave, reckless, funny young woman who was very, very good with a bow, and who had once accidentally broken a college bell tower with an arrow. Her mother, Eleanor, ran a big security company, Bishop Security. Eleanor had just got engaged to a charming, mysterious man with a sword collection, named Jack Duquesne. Kate did not trust him.
 
 At a charity gala, Kate followed Jack down into the cellars. Underneath the party was a secret black-market auction, and the things being sold there had been dug out of the ruins of the Avengers Compound after the Battle of Earth. Jack was there, bidding. So was his rich, rude uncle, Armand Duquesne. One of the items was the Ronin suit, the black hooded costume Clint had worn during his years as a killer, and Ronin's sword.
 
@@ -42,7 +42,7 @@ Kate tried to tell her mother that Jack had killed Armand. Eleanor did not belie
 
 Then Clint let the Tracksuits capture him, so he could find out who was running them. Kate tracked him down and got captured too. They woke up tied to chairs in a warehouse full of stolen toys.
 
-The leader of the Tracksuits came to see them. Her name was Maya Lopez. She was deaf, and she spoke in sign language, while her lieutenant, Kazi, translated. She could copy any fighting move she saw just by watching it once. She was looking for Ronin. Remember Maya, the girl raised by Wilson Fisk as his niece. Ronin had killed her father, William.
+The leader of the Tracksuits came to see them. Her name was Maya Lopez. She was deaf, and she spoke in sign language, while her lieutenant, Kazi, translated. She could copy any fighting move she saw just by watching it once. She was looking for Ronin. She was Maya Lopez, raised by Wilson Fisk as his niece, and Ronin had killed her father, William.
 
 Clint broke free and fought the gang. In the fight, Maya knocked out his hearing aid, and broke it, so he could hear almost nothing. Kate got loose, and the two of them escaped in Kate's car with the Tracksuits chasing them. Clint drove, while Kate fired trick arrows out of the back window: an arrow that turned into a battering ram, an arrow with a magnet in its tip, an arrow that spread out into a sticky net, an arrow that turned into a smoking Pym particle and grew into a giant. It was the best car chase of Kate's life.
 
@@ -50,7 +50,7 @@ They got Clint's hearing aid repaired. Kazi, meanwhile, warned Maya not to cause
 
 Kate wanted to find out who owned the Tracksuits. Her mother's company had a database of every criminal in New York, so she persuaded Clint to break into Eleanor's penthouse to get into it. Kate got locked out of the system. And Clint, in the dark, was caught by Jack Duquesne, who held the Ronin sword to his throat.
 
-Eleanor recognised Clint as an Avenger, and made him promise to keep Kate out of danger. With help from his wife, Laura, on the phone, Clint stole his sword back. Remember Laura, who had once been a S.H.I.E.L.D. agent. She helped Clint work out that Jack ran a company called Sloan Limited, which was quietly washing money for the Tracksuit Mafia. And Kate worked something out too: Clint had been Ronin.
+Eleanor recognised Clint as an Avenger, and made him promise to keep Kate out of danger. With help from his wife, Laura, on the phone, Clint stole his sword back. Laura had once been a S.H.I.E.L.D. agent. She helped Clint work out that Jack ran a company called Sloan Limited, which was quietly washing money for the Tracksuit Mafia. And Kate worked something out too: Clint had been Ronin.
 
 They spent Christmas Eve's eve in the aunt's apartment, putting up decorations and eating macaroni. Kate asked Clint about his life. He told her about Natasha, about how much he missed her, and how he could not stop thinking about Vormir.
 
@@ -84,7 +84,7 @@ On Christmas morning, Clint walked through the front door of his farmhouse with 
 
 Five months later, in the spring of 2025, Maya Lopez came home to Oklahoma.
 
-She had been gone a long time. Remember the car crash in 2007 that took her mother, Taloa, and her right leg. Criminals had cut the brakes of the car. Maya's grandmother, Chula, had blamed Maya's father for the danger he brought into their lives, and after the crash, he had taken Maya to New York, away from the rest of her family. There he had become a commander in Fisk's Tracksuit Mafia, and Fisk had become Maya's adopted uncle. When Ronin killed her father, Fisk had promised to find the killer, and had put Maya to work for him. She had become one of his best fighters. Once, on a mission, she had fought Daredevil himself to a draw, and Fisk had been very proud of her. All that time, Fisk had been the one who had arranged her father's death.
+She had been gone a long time. In 2007, a car crash had taken her mother, Taloa, and her right leg. Criminals had cut the brakes of the car. Maya's grandmother, Chula, had blamed Maya's father for the danger he brought into their lives, and after the crash, he had taken Maya to New York, away from the rest of her family. There he had become a commander in Fisk's Tracksuit Mafia, and Fisk had become Maya's adopted uncle. When Ronin killed her father, Fisk had promised to find the killer, and had put Maya to work for him. She had become one of his best fighters. Once, on a mission, she had fought Daredevil himself to a draw, and Fisk had been very proud of her. All that time, Fisk had been the one who had arranged her father's death.
 
 Fisk was in hospital now. Maya had shot him in the eye, and he had survived.
 

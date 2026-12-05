@@ -550,3 +550,108 @@ kind: place
 universe: earth-616
 related: High Evolutionary
 A living building of flesh and bone in space, the headquarters of the High Evolutionary's company.
+
+## Mount Wundagore
+aliases: Wundagore
+kind: place
+universe: earth-616
+related: Darkhold, Wanda Maximoff
+An ancient mountain temple carved with the faces of the first Scarlet Witch, where the Darkhold's spells were written. Wanda brought it down on herself.
+
+## The Witches' Road
+aliases: Witches' Road
+kind: place
+universe: earth-616
+related: Agatha Harkness, Billy Maximoff, Nicholas Scratch
+A path of trials from an old witches' song. It only became real because Billy believed in it.
+
+## Sanctum Infinitum
+kind: place
+universe: what-if
+related: Strange Supreme, The Forge
+Strange Supreme's palace in the bubble of his lost universe, full of cells for the powerful beings he captured.
+
+## Yucca Valley prison
+aliases: Yucca Valley
+kind: place
+universe: earth-616
+related: Department of Damage Control, Trevor Slattery, Simon Williams
+Damage Control's new desert prison for people with powers, where Trevor was locked up and Simon broke him out.
+
+## Axia
+kind: place
+universe: earth-616
+related: Kang, Quantum Realm
+The city in the Quantum Realm that Kang made the capital of his empire.
+
+## New Skrullos
+kind: place
+universe: earth-616
+related: Gravik, G'iah
+Gravik's rebel base, hidden in the ruins of a nuclear plant in Russia.
+
+## Celestial Island
+kind: place
+universe: earth-616
+related: Tiamut, Adamantium
+The stone body of the Celestial Tiamut in the Indian Ocean, where adamantium was found.
+
+## Camp Echo One
+kind: place
+universe: earth-616
+related: Samuel Sterns, General Ross
+A secret government prison in West Virginia where Ross kept Samuel Sterns.
+
+## Watchtower
+kind: place
+universe: earth-616
+related: Valentina Allegra de Fontaine, Thunderbolts
+The old Avengers Tower, bought and renamed by Valentina.
+
+## Red Hook
+kind: place
+universe: earth-616
+related: Wilson Fisk, Mr. Charles
+The Brooklyn docks Fisk made into a lawless free port and secret prison.
+
+## Eden
+kind: place
+universe: earth-10005-b1
+related: Laura (X-23), Rictor
+A camp near the Canadian border where the Transigen children gathered.
+
+## Fifth Dimension
+kind: realm
+universe: what-if, outside
+related: Eminence, Uatu
+The realm beyond space where the Watchers held their trials.
+
+## Earth-625
+kind: place
+universe: what-if
+related: Captain Carter
+A world saved from a universe-eater by Captain Carter's team.
+
+## Mindspace
+kind: place
+universe: earth-616
+related: Vision, Ultron, F.R.I.D.A.Y., J.A.R.V.I.S.
+The world of code inside Vision's mind, where his AIs lived and Ultron was locked in the attic.
+
+## Madripoor
+kind: place
+universe: earth-616
+related: Sharon Carter, Raza al-Wazar
+An island city of thieves and smugglers in the Far East.
+
+## Saint Mabyn's
+kind: place
+universe: earth-616
+related: Tommy Maximoff
+A hospital for the mentally ill in England, where Tommy was sent.
+
+## Earth-1127
+kind: universe
+universe: outside, earth-1127
+related: Incursion, TVA
+A universe that drifted towards Earth-10005 B.1, the two of them firing missiles at each other before they could collide.

@@ -173,6 +173,9 @@ export default function Explorer({ view, focus = null }) {
           placeholder={view === 'list' && listMode === 'book' ? 'Search the book timeline…' : 'Search titles, notes, Earth-…'}
           value={query}
           onChange={(e) => setQuery(e.target.value)}
+          onKeyDown={(e) => {
+            if (e.key === 'Enter' && view === 'tree' && visible[0]) setSelectedId(visible[0].id);
+          }}
         />
         {!(view === 'list' && listMode === 'book') && <button className="filters-btn" onClick={() => setFiltersOpen((o) => !o)}>
           Filters
@@ -195,6 +198,22 @@ export default function Explorer({ view, focus = null }) {
       />
 
       <main className="main">
+        {view === 'tree' && query.trim().length > 1 && (
+          <div className="tree-results">
+            <p className="dim">
+              {visible.length} {visible.length === 1 ? 'match' : 'matches'}
+              {visible.length > 12 ? ' · showing the first 12' : ''}
+            </p>
+            {visible.slice(0, 12).map((e) => (
+              <button key={e.id} className={selectedId === e.id ? 'on' : ''} onClick={() => setSelectedId(e.id)}>
+                <b>{e.title}</b>
+                <span>
+                  {e.storyEra} · {e.designation}
+                </span>
+              </button>
+            ))}
+          </div>
+        )}
         {view === 'tree' ? (
           <YggdrasilTree
             layout={tree}
