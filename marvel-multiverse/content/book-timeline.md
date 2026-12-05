@@ -1,0 +1,239 @@
+# The book's timeline (the glowing "rift" timeline), transcribed from timeline_temp.pdf.
+#
+# LANES — one line each:
+#   lane: id | name | style | grows from (lane id) | label on the branch arrow
+#   style: beginning, other, earth-616, earth-616-shield, what-if, earth-10005, earth-10005-a, earth-10005-b, earth-10005-b1, earth-10005-b2,
+#          earth-828, earth-26320, earth-96283, earth-701306, earth-121698, earth-121347
+#   "story:" after a What If lane links the whole branch to its story in the book.
+#
+# EVENTS — top to bottom, in the order they appear on the pages:
+#   lane id | Title | date | (optional) story to open, e.g. chapter-10-the-final-flight?p=2-4
+#   Leave the last part empty and the site finds the chapter for you.
+#   "== Page name" starts a new page (shown as a jump point).
+#   "link: from-lane -> to-lane | label" draws a dashed connector (e.g. time travel).
+
+lane: beginning | The Beginning | beginning
+lane: earth-616 | Earth-616 | earth-616 | beginning | earth 616
+lane: other | Other earths | other | beginning | other earths
+lane: earth-10005 | Earth-10005 | earth-10005 | other | earth 10005
+lane: wi-hela | What If… Hela Found the Ten Rings? | what-if | earth-616 | what if branch | story: what-if-hela-found-the-ten-rings
+lane: wi-kahhori | What If… Kahhori Reshaped the World? | what-if | earth-616 | what if branch | story: what-if-kahhori-reshaped-the-world
+lane: earth-828 | Earth-828 | earth-828 | other | earth 828
+lane: wi-agatha | What If… Agatha Went to Hollywood? | what-if | earth-616 | what if branch | story: what-if-agatha-went-to-hollywood
+lane: earth-10005-b | Earth-10005 B | earth-10005-b | earth-10005 | 10005 B
+lane: earth-10005-a | Earth-10005 A | earth-10005-a | earth-10005 | 10005 A
+lane: earth-10005-b2 | Earth-10005 B.2 | earth-10005-b2 | earth-10005-b | 10005 B.2
+lane: earth-10005-b1 | Earth-10005 B.1 | earth-10005-b1 | earth-10005-b | 10005 B.1
+lane: wi-ego | What If… Peter Quill Attacked Earth's Mightiest Heroes? | what-if | earth-616 | what if branch | story: what-if-peter-quill-attacked-earth-s-mightiest-heroes
+lane: wi-alexei | What If… the Red Guardian Stopped the Winter Soldier? | what-if | earth-616 | what if branch | story: what-if-the-red-guardian-stopped-the-winter-soldier
+lane: earth-26320 | Earth-26320 | earth-26320 | other | Earth-26320
+lane: earth-96283 | Earth-96283 | earth-96283 | other | Earth-96283
+lane: earth-701306 | Earth-701306 | earth-701306 | other | Earth-701306
+lane: earth-616-shield | Earth-616 S (the S.H.I.E.L.D. branch) | earth-616-shield | earth-616 | S.H.I.E.L.D. branch
+lane: wi-nebula | What If… Nebula Joined the Nova Corps? | what-if | earth-616 | what if branch | story: what-if-nebula-joined-the-nova-corps
+lane: earth-121698 | Earth-121698 | earth-121698 | other | Earth-121698
+lane: earth-121347 | Earth-121347 | earth-121347 | other | Earth-121347
+lane: wi-carter | What If… Captain Carter Were the First Avenger? | what-if | earth-616 | what if branch | story: what-if-captain-carter-were-the-first-avenger
+lane: wi-tchalla | What If… T'Challa Became a Star-Lord? | what-if | earth-616 | what if branch | story: what-if-t-challa-became-a-star-lord
+lane: wi-killmonger | What If… Killmonger Saved Tony Stark? | what-if | earth-616 | what if branch | story: what-if-killmonger-saved-tony-stark
+lane: wi-thor | What If… Thor Were an Only Child? | what-if | earth-616 | what if branch | story: what-if-thor-were-an-only-child
+lane: wi-howard | What If… Howard the Duck Got Hitched? | what-if | earth-616 | what if branch | story: what-if-howard-the-duck-got-hitched
+lane: wi-mightiest | What If… the World Lost Its Mightiest Heroes? | what-if | earth-616 | what if branch | story: what-if-the-world-lost-its-mightiest-heroes
+lane: wi-grandmaster | What If… Iron Man Crashed into the Grandmaster? | what-if | earth-616 | what if branch | story: what-if-iron-man-crashed-into-the-grandmaster
+lane: wi-happy | What If… Happy Hogan Saved Christmas? | what-if | earth-616 | what if branch | story: what-if-happy-hogan-saved-christmas
+lane: wi-ultron | What If… Ultron Won? → What If… the Watcher Broke His Oath? | what-if | earth-616 | what if branch | story: what-if-ultron-won
+lane: wi-strange | What If… Doctor Strange Lost His Heart? | what-if | earth-616 | what if branch | story: what-if-doctor-strange-lost-his-heart-instead-of-his-hands
+
+== The Beginning
+beginning | Dark Elves | Beginning
+beginning | The Big Bang | Beginning
+beginning | Infinity Stones and Cosmic Beings | Beginning
+beginning | Ego Takes Shape | 60M BC
+beginning | Rise of the Asgard | 30M BC
+beginning | Eternals and Deviants | 20M BC
+earth-616 | Formation of TVA and Sacred Timeline | Outside of time
+
+== Ancient world
+earth-616 | Vibranium Meteor | 2.5M BC
+earth-616 | Rise of Wakanda | 8000 BC | chapter-02-the-first-heroes-of-earth?p=0-9
+earth-616 | Egyptians and Greeks | 4000 BC
+earth-616 | Eye of Agamotto and the Darkhold | 2500 BC
+earth-616 | The War in Ta-Lo | 2000 BC
+earth-616 | Era of Eternals | 1800 BC
+earth-10005 | The First Mutant | 1650 BC
+
+== Gods and kings
+earth-616 | Bor vs Malekith | 1600 BC
+earth-616 | Conquest of 9 Realms | 1400 BC
+earth-616 | Banishing of Hela to Hel | 1340 BC
+earth-616 | Choctaw Nation | 1300 BC
+earth-616 | Noni vs the Lion | 1260 BC
+wi-hela | Banishing of Hela to Earth |
+earth-616 | The Trojan War | 1200 BC
+earth-616 | Formation of the Hand |
+wi-hela | Discovery of Ta-Lo |
+earth-616 | The Ten Rings | 1015
+earth-616 | Ancient One | 1030
+wi-hela | Defeat of Odin |
+earth-616 | War Dog and the Iron Fist | 1400
+earth-616 | Kree vs Nova | 1400
+earth-616 | High Evolutionary | 1405
+earth-616 | Frost Giants' Invasion | 1408
+
+== Conquerors and witches
+earth-616 | Eradication of the Deviants | 1520
+earth-616 | Split of the Eternals | 1521
+earth-616 | Spanish Conquerors | 1571
+earth-616 | Foundation of Talokan and Birth of Namor | 1631
+earth-616 | Agatha's Witch Trial | 1693
+earth-616 | Lilia Trains with Her Master | 1700
+earth-616 | Destruction of Titan | 1705
+earth-616 | Conquest of the Mad Titan Begins | 1706
+earth-616 | Odin vs Surtur | 1719
+earth-616 | Thor, Loki, Lady Sif and the Warriors Three |
+wi-kahhori | Surtur Destroys Asgard |
+wi-kahhori | Creation of the Sky World |
+earth-616 | Formation of the Hand | 1729
+wi-kahhori | The Spanish Conquest |
+earth-616 | Agatha and Rio | 1750
+wi-kahhori | Kahhori Reshapes the World |
+earth-616 | Death of Nicholas Scratch | 1756
+earth-616 | Creation of the Witches' Road | 1780
+
+== The age of war
+wi-carter | Peggy Takes the Serum | 1943
+wi-carter | Captain Carter and the Howling Commandos |
+wi-carter | The Hydra Stomper |
+wi-carter | Through the Tesseract's Portal |
+earth-616 | Winter Soldier and Isaiah Bradley | 1950
+earth-10005 | Cuban Missile Crisis | 1962
+earth-616 | Zola and Hydra | 1972
+earth-616 | Arc Reactor | 1973
+earth-828 | The First Flight | 1960
+earth-10005 | Fracture in Timeline | 1973
+earth-828 | The Fantastic Four | 1960
+wi-agatha | Agatha and Kingo |
+earth-828 | Galactus | 1960
+wi-agatha | Defeat of Arishem |
+earth-10005-a | Weapon X | 1979 | chapter-16-weapon-x
+link: earth-10005-a -> earth-10005 | time travel
+
+== The '70s and '80s
+earth-10005-b | Apocalypse | 1960
+earth-616 | Ego Comes to Earth | 1978 | chapter-17-the-living-planet
+earth-10005-b | Phoenix | 1960
+earth-616 | Birth of Rocket Raccoon | 1980
+earth-616 | Wasp Goes into the Quantum Realm | 1983
+earth-616 | Peter's Abduction | 1988
+wi-tchalla | The Ravagers Take T'Challa | 1988
+wi-tchalla | Star-Lord, Robin Hood of the Galaxy |
+wi-tchalla | The Heist on Knowhere |
+wi-ego | Ego Takes Peter |
+wi-ego | Peter Attacks Earth |
+earth-616 | Project Pegasus | 1989
+wi-ego | Heroes Unite |
+wi-ego | Ego Attacks Earth |
+earth-616 | Death of Howard Stark | 1991 | chapter-21-blood-on-the-road
+wi-ego | Defeat of Ego |
+earth-10005-b | Dark Phoenix | 1992
+earth-616 | T'Chaka and N'Jobu | 1992
+
+== The '90s
+wi-alexei | Alexei Stops Bucky |
+earth-616 | Matt, Dex, Elektra and Stick | 1994
+wi-alexei | Alexei Joins S.H.I.E.L.D. |
+earth-616 | Red Room | 1995
+earth-616 | Captain Marvel | 1995
+earth-26320 | Blade Peaks | 1999
+earth-616 | Marc Spector and Danny Rand | 1996
+earth-616 | Maximoff and Jones | 1999
+earth-616 | Children of Thanos | 1999
+earth-10005-a | Rise of the X-Men | 2000
+earth-10005-a | Alkali Lake Incident | 2003
+
+== Other earths
+earth-96283 | Spider-Man | 2002
+earth-96283 | Spider vs Octopus | 2004
+earth-26320 | Dracula and Blade | 2004
+earth-701306 | Elektra | 2005
+
+== The 2000s
+earth-616 | Ronan the Accuser | 2003
+wi-nebula | Ronan Betrays Thanos |
+earth-121698 | Fantastic Four and Dr Doom | 2005
+wi-nebula | Xandar Puts on Shields |
+earth-121698 | Galactus | 2007
+wi-nebula | Nebula Defeats Ronan |
+
+== Into the 2010s
+earth-10005-a | Cure | 2006
+earth-96283 | Spider-Man and Venom | 2006
+earth-10005-a | Phoenix | 2006
+earth-616 | Shang-Chi | 2007
+earth-121347 | Mephisto and Johnny Blaze | 2007
+earth-616 | Budapest Mission | 2008
+
+== The age of heroes
+earth-616 | Iron Man | 2008 | chapter-30-man-in-a-cave
+wi-killmonger | Killmonger Saves Tony | 2008
+wi-killmonger | The Drone War |
+wi-killmonger | Killmonger Takes the Throne |
+earth-616 | The Incredible Hulk | 2010 | chapter-31-the-monster
+earth-616 | Thor Comes to Earth | 2011 | chapter-32-a-test-for-the-worthy
+wi-thor | Thor's Party on Earth | 2011
+wi-thor | Frigga Comes Home |
+wi-howard | Howard the Duck Weds Darcy |
+wi-howard | Byrdie Is Born |
+wi-mightiest | The Avengers Are Hunted | 2011
+wi-mightiest | Yellowjacket's Revenge |
+wi-mightiest | Loki Stays on Earth |
+earth-616 | The Battle of New York | 2012 | chapter-33-earth-s-mightiest-heroes
+wi-grandmaster | Tony Lands on Sakaar | 2012
+wi-grandmaster | The Sakaar Grand Prix |
+earth-616 | The Mandarin | 2013 | chapter-34-the-mandarin
+earth-616 | The Convergence | 2013 | chapter-35-the-convergence
+earth-10005-a | The Wolverine in Japan | 2013 | chapter-35-the-convergence
+earth-616 | Project Insight | 2014 | chapter-36-project-insight
+earth-616 | Guardians of the Galaxy | 2014 | chapter-37-guardians-of-the-galaxy
+earth-616 | The Vigilantes of New York | 2014 | chapter-38-vigilantes
+
+== 2015 and after
+earth-616 | Ultron and the fall of Sokovia | 2015 | chapter-39-age-of-ultron
+wi-ultron | Ultron Takes the Mind Stone | 2015
+wi-ultron | Ultron Wins the Infinity Stones |
+wi-ultron | Natasha, Clint and Zola |
+wi-happy | Happy Saves Christmas | 2015
+earth-616-shield | The Iliad and the war with Jiaying | 2015 | chapter-40-size-doesn-t-matter
+earth-616 | Ant-Man and Yellowjacket | 2015 | chapter-40-size-doesn-t-matter
+earth-616-shield | Terrigen in the fish oil | 2015 | chapter-40-size-doesn-t-matter
+earth-616-shield | Hive returns from Maveth | 2015 | chapter-41-the-defenders
+earth-616 | The Sokovia Accords and Civil War | 2016 | chapter-42-civil-war
+earth-616-shield | Lincoln stops Hive | 2016 | chapter-42-civil-war
+earth-616 | The Red Room falls | 2016 | chapter-43-after-the-war
+earth-616 | The Defenders at Midland Circle | 2016 | chapter-44-the-little-guys
+earth-616-shield | Ghost Rider and the Darkhold | 2016 | chapter-45-the-sorcerer-supreme
+earth-616-shield | AIDA and the Framework | 2017 | chapter-45-the-sorcerer-supreme
+earth-616 | Doctor Strange becomes Sorcerer Supreme | 2017 | chapter-45-the-sorcerer-supreme
+wi-strange | Christine Dies | 2016
+wi-strange | Strange Supreme |
+wi-strange | A Universe Destroyed |
+earth-10005-b | Deadpool | 2016 | chapter-30-man-in-a-cave
+earth-10005-b | The New Mutants | 2017
+earth-10005-a | The Sentinel War | 2023 | chapter-15-the-1973-fracture
+earth-10005-b | Deadpool 2: Cable Arrives | 2018
+earth-10005-b2 | Firefist's Future | 2054
+link: earth-10005-b2 -> earth-10005-b | Cable's time travel
+earth-10005-b1 | A Better Future | 2023
+earth-10005-b1 | Logan | 2029
+earth-10005-b1 | Deadpool & Wolverine | 2024
+
+== Outside space and time
+wi-ultron | The Watcher Breaks His Oath | Outside of time | what-if-the-watcher-broke-his-oath
+link: wi-carter -> wi-ultron | Captain Carter
+link: wi-killmonger -> wi-ultron | Killmonger
+link: wi-tchalla -> wi-ultron | Star-Lord T'Challa
+link: wi-thor -> wi-ultron | Party Thor
+link: wi-grandmaster -> wi-ultron | Gamora
+link: wi-strange -> wi-ultron | Strange Supreme
+wi-ultron | The Guardians of the Multiverse | Outside of time | what-if-the-watcher-broke-his-oath
+wi-ultron | The Battle with Ultron | Outside of time | what-if-the-watcher-broke-his-oath

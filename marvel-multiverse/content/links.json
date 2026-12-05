@@ -1,0 +1,1 @@
+{ "_help": "Fix event-to-chapter links by hand: \"<event id>\": \"<story file name without number>\" (add ?p=<section>-<paragraph> for an exact paragraph), or null to remove a wrong link. Event ids are shown in src/data/events.json." }

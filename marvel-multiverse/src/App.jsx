@@ -1,0 +1,45 @@
+import { useEffect } from 'react';
+import { useRoute } from './lib/router.js';
+import Home from './pages/Home.jsx';
+import Contents from './pages/Contents.jsx';
+import Reader from './pages/Reader.jsx';
+import Universes from './pages/Universes.jsx';
+import Explorer from './pages/Explorer.jsx';
+import Glossary from './pages/Glossary.jsx';
+import Entry from './pages/Entry.jsx';
+import Rivals from './pages/Rivals.jsx';
+import XMen97 from './pages/XMen97.jsx';
+import Follow from './pages/Follow.jsx';
+
+// Pages of the site:
+//   #/                     Home
+//   #/read                 Contents (+ search)
+//   #/read/<story>         Reading a chapter or What If…? story
+//   #/glossary[/<entry>]   Glossary of characters, places, objects, groups
+//   #/universes            Universe guide
+//   #/yggdrasil            The Yggdrasil timeline tree
+//   #/timeline             The timeline as a list
+//   #/follow/<entry>?src=main|whatif|rivals   Read the story following one character
+//   #/rivals              The Marvel Rivals story, told separately from the book
+//   #/xmen97              X-Men: The Animated Series and X-Men '97, another side story
+//   #/read/<story>?only=earth-10005   read only the parts of the book set in one universe
+export default function App() {
+  const { path, query } = useRoute();
+  const [page, arg] = path;
+
+  useEffect(() => {
+    if (page !== 'read' || !arg) window.scrollTo(0, 0);
+  }, [page, arg]);
+
+  if (page === 'read' && arg) return <Reader slug={arg} query={query} />;
+  if (page === 'read') return <Contents query={query} />;
+  if (page === 'rivals') return <Rivals />;
+  if (page === 'xmen97') return <XMen97 />;
+  if (page === 'follow' && arg) return <Follow id={arg} query={query} key={arg + (query.src || '')} />;
+  if (page === 'glossary' && arg) return <Entry id={arg} />;
+  if (page === 'glossary') return <Glossary query={query} />;
+  if (page === 'universes') return <Universes query={query} />;
+  if (page === 'yggdrasil') return <Explorer view="tree" />;
+  if (page === 'timeline') return <Explorer view="list" focus={query.e || null} key={query.e || 'tl'} />;
+  return <Home />;
+}

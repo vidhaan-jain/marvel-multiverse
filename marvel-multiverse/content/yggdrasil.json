@@ -1,0 +1,152 @@
+{
+  "_help": "Settings for the Yggdrasil tree. 'when' rules pick events from the spreadsheet: designation (exact), notes / text (words to look for, | means or), notNotes (words that must NOT be there), minYear, timelineYear (exact), order (timeline order number).",
+  "branches": [
+    {
+      "id": "earth-10005-a",
+      "parent": "Earth-10005",
+      "name": "Earth-10005 A",
+      "subtitle": "Original timeline",
+      "theme": "earth-10005-a",
+      "when": {
+        "designation": "Earth-10005",
+        "minYear": 1973,
+        "notNotes": "Revised|Start of the Revised|both"
+      },
+      "ends": "End of the Original Timeline"
+    },
+    {
+      "id": "earth-10005-b",
+      "parent": "Earth-10005",
+      "name": "Earth-10005 B",
+      "subtitle": "Revised timeline after 1973",
+      "theme": "earth-10005-b",
+      "when": {
+        "designation": "Earth-10005",
+        "notes": "Revised timeline|Start of the Revised|Revised Timeline",
+        "notNotes": "both|original timeline and"
+      }
+    },
+    {
+      "id": "steve-1949",
+      "parent": "Earth-616",
+      "name": "Steve & Peggy's branch",
+      "subtitle": "Created in 2023, lives from 1949",
+      "theme": "earth-616",
+      "when": {
+        "notes": "Steve travels back in time to be with Peggy|Steve and Peggy's dance"
+      }
+    },
+    {
+      "id": "earth-616-shield",
+      "parent": "Earth-616",
+      "name": "Earth-616 S",
+      "subtitle": "The S.H.I.E.L.D. branch, split in 2015",
+      "theme": "earth-616-shield",
+      "when": {
+        "text": "Agents of S.H.I.E.L.D|Inhumans, S1",
+        "minYear": 2015
+      }
+    }
+  ],
+  "realms": [
+    {
+      "id": "asgard",
+      "name": "Asgard",
+      "when": {
+        "text": "Asgard|Odin"
+      }
+    },
+    {
+      "id": "jotunheim",
+      "name": "Jotunheim",
+      "when": {
+        "text": "Frost Giant|Jotunheim"
+      }
+    },
+    {
+      "id": "svartalfheim",
+      "name": "Svartalfheim",
+      "when": {
+        "text": "Dark Elves|Malekith|Svartalfheim"
+      }
+    },
+    {
+      "id": "hel",
+      "name": "Hel",
+      "when": {
+        "text": "Hela is imprisoned|Hela escapes"
+      }
+    },
+    {
+      "id": "muspelheim",
+      "name": "Muspelheim",
+      "when": {
+        "text": "Surtur|Muspelheim"
+      }
+    },
+    {
+      "id": "nidavellir",
+      "name": "Nidavellir",
+      "when": {
+        "text": "Nidavellir|Eitri"
+      }
+    },
+    {
+      "id": "vanaheim",
+      "name": "Vanaheim",
+      "when": {
+        "text": "Vanaheim"
+      }
+    },
+    {
+      "id": "ta-lo",
+      "name": "Ta Lo",
+      "when": {
+        "text": "Ta Lo"
+      }
+    }
+  ],
+  "dimensions": [
+    {
+      "id": "tva",
+      "name": "TVA · outside time",
+      "color": "#f0a830",
+      "when": {
+        "timelineYear": "TVA HQ"
+      }
+    },
+    {
+      "id": "quantum-realm",
+      "name": "Quantum Realm",
+      "color": "#5ad1ff",
+      "when": {
+        "text": "Quantum"
+      }
+    },
+    {
+      "id": "dark-dimension",
+      "name": "Dark Dimension",
+      "color": "#b46bff",
+      "when": {
+        "text": "Dark Dimension|Dormammu"
+      }
+    },
+    {
+      "id": "noor-dimension",
+      "name": "Noor dimension",
+      "color": "#ffd166",
+      "when": {
+        "text": "Noor"
+      }
+    }
+  ],
+  "incursions": [
+    {
+      "name": "Incursions detected",
+      "subtitle": "The TVA watches universes collide",
+      "when": {
+        "text": "multiple incursions"
+      }
+    }
+  ]
+}

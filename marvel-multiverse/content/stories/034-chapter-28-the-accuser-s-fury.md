@@ -1,0 +1,39 @@
+---
+type: chapter
+number: 28
+title: The Accuser’s Fury
+part: 5
+time: 2005
+universe: Earth-616 and Earth-121698
+source: Fantastic Four (2005); Fantastic Four: Rise of the Silver Surfer (2007); Guardians of the Galaxy (2014)
+---
+
+::: earth-616
+
+Far out in the cosmos, on Earth-616, the long and terrible Kree-Nova War had finally come to an end with a peace treaty. But not everyone was happy about it. One proud Kree warrior named Ronan the Accuser was furious. He stood tall and imposing, his blue-gray skin marked with the proud tattoos of his people, his dark eyes burning with righteous anger. He wore the heavy black-and-silver armor of the Accusers, a long cape flowing behind him like a banner of war, and in his hand he carried his mighty Universal Weapon — a hammer-like staff that could shatter worlds. After the war, the Kree Empire had taken away much of the Accusers’ power, and Ronan lost his high standing. Still, he continued to call himself the Accuser, believing deeply in the old ways of strength and conquest. When the peace treaty was signed, Ronan found it disgusting and unacceptable. He could not bear the thought of leaving Xandar and its people in peace. So he made a bold and dangerous choice. He left the Kree Empire behind and gathered his own army — including the fierce Korath the Pursuer, brave Sakaaran warriors, and a devoted sect of the Exolon Monks. The Kree Empire branded him a rogue terrorist and tried to stop him, but Ronan would not be held back.
+
+To gain the power he needed to destroy Xandar once and for all, Ronan made a dark alliance with the mighty Thanos. In exchange for helping Thanos with his own plans, Ronan asked for Thanos’ help in wiping out Xandar. Together they attacked a peaceful planet, and half its people were lost. During the battle, Ronan himself took the lives of a brave mother named Ovette and her young daughter Kamaria. Their cries stayed with him, but they filled another heart with burning resolve — a warrior named Drax the Destroyer swore that one day he would have his revenge on both Ronan and Thanos.
+
+While Thanos met with the Lore Keeper — the ancient guardian who held the Mind Stone — he learned the truth about the infinity stones. The Lore Keeper had kept the glowing Mind Stone safely encased inside a long, ornate scepter. As the Keeper spoke of the six Infinity Stones and the unimaginable power they held when united, a dark ambition took root in Thanos’s mind. He decided then and there that he would gather every Stone and use them to erase half the life in the entire universe.
+
+![](images/art/chapter-28-the-accuser-s-fury-a.svg "w=100 center")
+
+But when Thanos demanded the Mind Stone, the Lore Keeper refused. In that moment, Thanos struck the guardian down and claimed the glowing gem as his very first Infinity Stone.
+
+:::
+
+::: earth-121698
+
+In the great tapestry of the Multiverse, some moments are so important that they must happen no matter what. These special moments are called Absolute Points — fixed events that are bound to occur in many timelines, even if the people involved are different. One such Absolute Point is the birth of the Fantastic Four.as seen on earth 828, the fantastic four had reed richards as Mr fantastic, sue storm as the invisible woman, Johnny storm as the human torch and ben grimm as the thing.
+
+similarly in 2005, on Earth-121698, the Fantastic Four came together. This timeline chose entirely new faces to carry the same important destiny. The faces changed, but the great moment itself — the creation of a team that would protect the world with wonder and bravery — remained an unbreakable Absolute Point in the timeline Reed Richards had a daring theory that a passing cosmic cloud could rewrite human DNA. To study it up close, he needed something he didn’t have — money and a space station built to take that kind of impact. So he turned to an old college friend who had both: Victor von Doom, billionaire and owner of an orbital research station rigged with special shields designed for exactly this kind of cosmic event. Victor agreed to bankroll it. Reed brought his oldest friend Ben Grimm, his ex-girlfriend Sue Storm (who had since become Victor’s right-hand woman at the company), and Sue’s younger brother Johnny. in this timeline, the counterpart person of the man who was supposed to become the noble soldier, followers of rules captain America, instead had a role as the fun loving,rule breaker johnny storm. The five of them went up and started the mission, That’s when the catastrophe hit. Reed had miscalculated the cloud’s path. It arrived hours ahead of schedule. The shields didn’t have time to come up, and every person on that station got caught right in the middle of it — Victor included. They made it back to Earth alive and convinced they had walked away from it. Then, placed in quarantine for observation, the powers started showing up.
+
+slipped out of the facility to find his fiancée Debbie, the woman he was supposed to spend his life with. She took one look at him and ran. Ben ended up alone on the Brooklyn Bridge. That’s where the rest of them found him. A scene unfolded on that bridge that morning, and by the time it was over, all four of them had been seen by the public using what they had become to save people. The press gave them the name that would stick: The Fantastic Four. Victor came back changed too, but for him it wasn’t just powers. The radiation had begun turning his body into living metal, and his mind right along with it. His company had been days away from going public when the accident happened. The disaster sent the stock into freefall. His board pushed him out, and just like that, everything he had built was gone. He blamed Reed for all of it. While the four of them got the headlines and the fame, Victor watched it all from the wreckage of his old life and grew worse with every passing day. Reed had brought the team back to his old place, the Baxter Building, to figure out what they had become. He made Ben a promise the day they got back: he would find a way to fix him. Reed got to work on it, but he also got back close to Sue — the woman he should never have let walk away in the first place. And somewhere in the middle of finding his way back to her, the cure for Ben stopped getting his full attention. Ben watched the man who had promised to give him his old life back start building a new one of his own, and the resentment started to grow. That’s when Doom moved. He had been waiting for a way in, and Ben was it. He fed Ben lies, twisted Reed’s silence into betrayal, and turned the strongest member of the team against the man who needed him most. By the time Ben realized he had been played, Doom was already on top of Reed. But Ben came back for his team. The four of them fought Doom together, beat him, froze him in place, and shipped him back to his home country of Latveria.
+
+![](images/art/chapter-28-the-accuser-s-fury-b.svg "w=100 center")
+
+Two years later, in 2007, this same Earth got its second crisis. A figure on a silver surfboard came riding down through the atmosphere, leaving holes in the ground wherever he passed. Johnny was the first one to lay eyes on him, and after the encounter, he gave him a name that stuck: The Silver Surfer.
+
+On this Earth, the Silver Surfer was a man instead of a woman. His name was Norrin Radd. He was the herald of Galactus, the cosmic being who would arrive next, ready to consume the planet whole. You know the drill by now. In this earth, the Galactus showed up as a massive cloud of cosmic energy hanging in the sky over Earth, and the Fantastic Four had no idea how to stop something that big. But Norrin Radd had spent centuries leading worlds to their end for his master, and somewhere in him a line had been crossed for the last time. He turned on Galactus, and he gave his life sending the cloud away from Earth. The planet survived. The Fantastic Four went home.
+
+:::

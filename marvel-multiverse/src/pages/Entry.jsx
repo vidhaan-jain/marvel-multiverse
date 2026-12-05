@@ -1,0 +1,194 @@
+import SiteHeader from '../components/SiteHeader.jsx';
+import UniversePill from '../components/UniversePill.jsx';
+import { useState } from 'react';
+import glossary, { byId } from '../lib/glossary.js';
+import FamilyTree from '../components/FamilyTree.jsx';
+import { bySlug, label } from '../lib/book.js';
+import { themeVars } from '../lib/themes.js';
+import { href } from '../lib/router.js';
+import Emblem, { emblemSymbol, SYMBOL_INFO } from '../components/Emblem.jsx';
+import { useArtMode } from '../lib/artMode.js';
+import { SOURCES, sourceOfSlug, wikiFor } from '../lib/glossary.js';
+
+const KIND = { place: 'Place', realm: 'Realm (a world of the gods)', dimension: 'Dimension (a layer of reality beside a universe)', species: 'Species' };
+const clean = (n) => n.replace(/\s*\((Rivals|Earth-[^)]*)\)$/i, '');
+
+// everyone listed in a group's or species' "members:" line, as small emblem cards
+function Members({ e, u }) {
+  const [filter, setFilter] = useState('');
+  const list = e.members.filter((m) => !filter || m.name.toLowerCase().includes(filter.toLowerCase()) || (m.note || '').toLowerCase().includes(filter.toLowerCase()));
+  const word = e.kind === 'species' ? 'Known' : 'Members';
+  return (
+    <section className="appears members">
+      <h2>
+        {word} {e.kind === 'species' ? e.name.toLowerCase() : ''} <span className="count">{e.members.length}</span>
+      </h2>
+      {e.members.length > 12 && <input className="member-filter" placeholder="Find a member…" value={filter} onChange={(ev) => setFilter(ev.target.value)} />}
+      <div className="member-grid">
+        {list.map((m, i) => {
+          const me = m.id && byId[m.id];
+          const body = (
+            <>
+              {me ? <Emblem entry={me} universe={me.universes.includes(u) ? u : undefined} size="sm" /> : <span className="member-blank">{m.name.split(/\s+/).map((w) => w[0]).join('').slice(0, 2)}</span>}
+              <span className="member-text">
+                <b>{clean(me ? me.name : m.name)}</b>
+                {m.note && <small>{m.note}</small>}
+                {!me && <small className="member-none">not in the glossary yet</small>}
+              </span>
+            </>
+          );
+          return me ? (
+            <a key={i} className="member" href={href('glossary', me.id)}>
+              {body}
+            </a>
+          ) : (
+            <span key={i} className="member off">
+              {body}
+            </span>
+          );
+        })}
+      </div>
+    </section>
+  );
+}
+
+export default function Entry({ id }) {
+  const e = byId[id];
+  const [mode] = useArtMode();
+  const [zoom, setZoom] = useState(null);
+  if (!e)
+    return (
+      <div className="page">
+        <SiteHeader active="glossary" />
+        <main className="narrow">
+          <h1>Not in the glossary</h1>
+          <a href={href('glossary')}>Back to the glossary</a>
+        </main>
+      </div>
+    );
+  const u = e.universes.find((x) => x !== 'outside') || e.universes[0] || 'outside';
+  const families = (e.families || []).map((i) => glossary.families[i]);
+  const firstStory = e.appearances[0] && bySlug[e.appearances[0].slug];
+  return (
+    <div className="page entry" style={{ background: `linear-gradient(${themeVars(u)['--frame']} 0 260px, #0b0b0f 520px)` }}>
+      <SiteHeader active="glossary" />
+      <main className="read-main">
+        <nav className="crumbs">
+          <a href={href('glossary') + '?cat=' + e.cat}>Glossary</a>
+          <span>{e.catName}</span>
+        </nav>
+        <article className="ucard entry-card" style={themeVars(u)}>
+          <div className="entry-top">
+            {mode === 'art' || !e.image ? <Emblem entry={e} universe={u} size="lg" /> : <img className="entry-img" src={e.image} alt="" />}
+            <div>
+              <p className="kicker" style={{ textAlign: 'left' }}>
+                {e.kind ? KIND[e.kind] : e.catName}
+              </p>
+              <h1 className="chapter-title" style={{ textAlign: 'left' }}>
+                {e.name}
+              </h1>
+              {e.aliases.length > 1 && <p className="aliases">Also known as: {e.aliases.slice(1).join(', ')}</p>}
+              <div className="meta-pills">
+                {e.universes.map((x) => (
+                  <UniversePill key={x} id={x} small />
+                ))}
+              </div>
+            </div>
+          </div>
+          {e.description.map((p, i) => (
+            <p key={i}>{p}</p>
+          ))}
+          {!e.art && (
+            <p className="card-meaning">
+              Card symbol: <b>{SYMBOL_INFO[emblemSymbol(e)][0]}</b> ({SYMBOL_INFO[emblemSymbol(e)][1].split(':')[0].replace(/\.$/, '')})
+            </p>
+          )}
+          {e.appearances.length > 0 && (
+            <div className="follow-cta">
+              {SOURCES.filter(([k]) => e.appearances.some((a) => sourceOfSlug(a.slug, bySlug) === k)).map(([k, v]) => (
+                <a key={k} className={`follow-btn src-${k}`} href={href('follow', e.id) + '?src=' + k}>
+                  <span>Read {e.name.replace(/\s*\(.*\)$/, '')}’s story</span>
+                  <small>{v} · {e.appearances.filter((a) => sourceOfSlug(a.slug, bySlug) === k).length} stories</small>
+                </a>
+              ))}
+            </div>
+          )}
+          <a className="wiki-link" href={wikiFor(e).url} target="_blank" rel="noreferrer">
+            Read about {e.name.replace(/\s*\((Rivals|Earth-[^)]*)\)$/i, '')} on the {wikiFor(e).name} ↗
+          </a>
+          {firstStory && (
+            <p className="first">
+              First mentioned in{' '}
+              <a href={href('read', firstStory.slug) + '?p=' + e.appearances[0].first}>
+                {label(firstStory)}: {firstStory.title}
+              </a>
+            </p>
+          )}
+        </article>
+
+        {e.members?.length > 0 && <Members e={e} u={u} />}
+
+        {e.memberOf?.length > 0 && (
+          <section className="appears">
+            <h2>Member of</h2>
+            <div className="related-chips">
+              {e.memberOf.map((g) => {
+                const m = byId[g].members.find((x) => x.id === e.id);
+                return (
+                  <a key={g} href={href('glossary', g)} className="chip plain">
+                    {clean(byId[g].name)}
+                    {m?.note ? <small> · {m.note}</small> : null}
+                  </a>
+                );
+              })}
+            </div>
+          </section>
+        )}
+
+        {families.length > 0 && (
+          <section className="appears">
+            <h2>Family</h2>
+            {families.map((f) => (
+              <FamilyTree key={f.name} family={f} current={e.id} />
+            ))}
+          </section>
+        )}
+
+        {e.appearances.length > 0 && (
+          <section className="appears">
+            <h2>Appears in {e.appearances.length} {e.appearances.length === 1 ? 'story' : 'stories'}</h2>
+            {e.appearances.map((a) => {
+              const s = bySlug[a.slug];
+              return (
+                <a key={a.slug} className="result" href={href('read', a.slug) + '?p=' + a.first} style={themeVars(s.universes[0] || 'outside')}>
+                  <span className="res-where">
+                    {label(s)} · {a.count} {a.count === 1 ? 'mention' : 'mentions'}
+                  </span>
+                  <span className="res-text">{s.title}</span>
+                </a>
+              );
+            })}
+          </section>
+        )}
+
+        {e.related.length > 0 && (
+          <section className="appears">
+            <h2>Related</h2>
+            <div className="related-chips">
+              {e.related.map((r) => (
+                <a key={r} href={href('glossary', r)} className="chip plain">
+                  {byId[r]?.name}
+                </a>
+              ))}
+            </div>
+          </section>
+        )}
+      </main>
+      {zoom && (
+        <div className="lightbox" onClick={() => setZoom(null)}>
+          <img src={zoom} alt="" />
+        </div>
+      )}
+    </div>
+  );
+}

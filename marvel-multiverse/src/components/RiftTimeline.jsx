@@ -1,0 +1,264 @@
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
+import data from '../data/book-timeline.json';
+import { layoutRift, styleOf } from '../lib/riftLayout.js';
+
+// The book's own timeline, drawn the way it looks on the timeline pages:
+// glowing "rift" lanes, italic labels with arrows, dashed arrows where universes split off.
+// Zooming changes the SPACE between events (not the text size), so busy stretches open up.
+
+const MIN_GAP = 14;
+const MAX_GAP = 320;
+
+// a deterministic wobble for the torn edges of a rift
+const wob = (y, seed) => Math.sin(y / 23 + seed) * 2.6 + Math.sin(y / 9.7 + seed * 2.1) * 1.8 + Math.sin(y / 61 + seed * 0.7) * 3.2;
+
+function riftPath(x, y0, y1, w, seed) {
+  const left = [];
+  const right = [];
+  for (let y = y0; y <= y1; y += 14) {
+    const taper = Math.min(1, (y - y0) / 50, (y1 - y) / 50);
+    const half = (w / 2) * (0.35 + 0.65 * Math.max(0, taper));
+    left.push(`${(x - half - Math.abs(wob(y, seed))).toFixed(1)},${y.toFixed(1)}`);
+    right.unshift(`${(x + half + Math.abs(wob(y + 7, seed + 3))).toFixed(1)},${y.toFixed(1)}`);
+  }
+  return `M${left.join(' L')} L${right.join(' L')} Z`;
+}
+
+export default function RiftTimeline({ query = '', focusId = null }) {
+  const scrollRef = useRef(null);
+  const anchor = useRef(null);
+  const [gap, setGap] = useState(() => {
+    try {
+      return Number(localStorage.getItem('rift-gap')) || 54;
+    } catch {
+      return 54;
+    }
+  });
+  const L = useMemo(() => layoutRift(data, gap), [gap]);
+  const [active, setActive] = useState(focusId);
+  const [scrollY, setScrollY] = useState(0);
+  // a lane's name shows in the pinned row once its lane has started on screen
+  const showHeads = (h) => scrollY + 40 > h.y0 - 200;
+
+  // ---------- semantic zoom: keep the event in the middle of the screen in place
+  const zoomTo = (next) => {
+    const el = scrollRef.current;
+    const g = Math.max(MIN_GAP, Math.min(MAX_GAP, next));
+    if (el) {
+      const mid = el.scrollTop + el.clientHeight / 2;
+      let best = L.events[0];
+      for (const e of L.events) if (Math.abs(e.y - mid) < Math.abs(best.y - mid)) best = e;
+      anchor.current = { id: best.id, offset: best.y - el.scrollTop };
+    }
+    setGap(g);
+    try {
+      localStorage.setItem('rift-gap', String(Math.round(g)));
+    } catch {}
+  };
+  useLayoutEffect(() => {
+    const a = anchor.current;
+    const el = scrollRef.current;
+    if (!a || !el) return;
+    const e = L.events.find((x) => x.id === a.id);
+    if (e) el.scrollTop = e.y - a.offset;
+    anchor.current = null;
+  }, [L]);
+
+  useEffect(() => {
+    const el = scrollRef.current;
+    const onWheel = (ev) => {
+      if (!(ev.ctrlKey || ev.metaKey)) return; // plain wheel scrolls; Ctrl + wheel (or pinch) zooms
+      ev.preventDefault();
+      zoomTo(gap * Math.exp(-ev.deltaY * 0.004));
+    };
+    el.addEventListener('wheel', onWheel, { passive: false });
+    return () => el.removeEventListener('wheel', onWheel);
+  });
+
+  // jump to an event (from a chapter's mini timeline)
+  useEffect(() => {
+    if (!focusId) return;
+    const e = L.events.find((x) => x.id === focusId);
+    if (e && scrollRef.current) scrollRef.current.scrollTo({ top: e.y - scrollRef.current.clientHeight / 2, behavior: 'smooth' });
+    setActive(focusId);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [focusId]);
+
+  const q = query.trim().toLowerCase();
+  const match = (e) => !q || e.title.toLowerCase().includes(q) || e.date.toLowerCase().includes(q);
+  const jumpTo = (y) => scrollRef.current?.scrollTo({ top: y - 20, behavior: 'smooth' });
+  const styles = [...new Set(L.lanes.map((l) => l.style))];
+
+  return (
+    <div className="rift-wrap">
+      <div className="rift-bar">
+        <div className="rift-pages">
+          {L.pages.map((p) => (
+            <button key={p.name} onClick={() => jumpTo(p.y)}>
+              {p.name}
+            </button>
+          ))}
+        </div>
+        <div className="rift-zoom" title="Zoom changes the space between events">
+          <button onClick={() => zoomTo(gap / 1.5)} aria-label="Closer together">
+            −
+          </button>
+          <input type="range" min={MIN_GAP} max={MAX_GAP} value={gap} onChange={(e) => zoomTo(Number(e.target.value))} aria-label="Space between events" />
+          <button onClick={() => zoomTo(gap * 1.5)} aria-label="Further apart">
+            +
+          </button>
+          <span className="dim">Ctrl + scroll to zoom</span>
+        </div>
+      </div>
+
+      <div className="rift-scroll" ref={scrollRef} onScroll={(e) => setScrollY(e.currentTarget.scrollTop)}>
+        <div className="rift-heads" style={{ width: L.width }}>
+          {L.heads.map((h) => (
+            <span key={h.id} className={`rift-head ${showHeads(h) ? 'show' : ''}`} style={{ left: h.x, '--c': styleOf(h.style).stops[1] }}>
+              {h.name.replace(/^What If… /, 'What If: ')}
+            </span>
+          ))}
+        </div>
+        <div className="rift-paper" style={{ width: L.width, height: L.height }}>
+          <svg width={L.width} height={L.height} className="rift-svg">
+            <defs>
+              {styles.map((s) => {
+                const st = styleOf(s);
+                return (
+                  <linearGradient key={s} id={`rg-${s}`} x1="0" y1="0" x2="0" y2="520" gradientUnits="userSpaceOnUse" spreadMethod="reflect">
+                    {st.stops.map((c, i) => (
+                      <stop key={i} offset={`${(i / (st.stops.length - 1)) * 100}%`} stopColor={c} />
+                    ))}
+                  </linearGradient>
+                );
+              })}
+              <filter id="rglow" x="-200%" y="-5%" width="500%" height="110%">
+                <feGaussianBlur stdDeviation="3" />
+              </filter>
+              <filter id="rhalo" x="-200%" y="-5%" width="500%" height="110%">
+                <feGaussianBlur stdDeviation="10" />
+              </filter>
+              {['#c0201f', '#333333', '#8a5cff', '#5fbf73', '#b45ae6', '#2bbbe0', '#1c2445'].map((c) => (
+                <marker key={c} id={`ah-${c.slice(1)}`} viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                  <path d="M0,0 L10,5 L0,10 z" fill={c} />
+                </marker>
+              ))}
+            </defs>
+
+            {L.pages.map((p) => (
+              <g key={p.name} className="rift-page">
+                <line x1={20} x2={L.width - 20} y1={p.y} y2={p.y} />
+                <text x={24} y={p.y - 8}>
+                  {p.name}
+                </text>
+              </g>
+            ))}
+
+            {L.lanes.map((l, i) => {
+              const st = styleOf(l.style);
+              const w = l.style === 'what-if' ? 12 : l.kind === 'trunk' ? 26 : 20;
+              return (
+                <g key={l.id} className="rift-lane">
+                  {st.halo && <rect x={l.x - 26} y={l.y0} width={52} height={l.y1 - l.y0} fill={st.halo} opacity={0.75} filter="url(#rhalo)" />}
+                  <path d={riftPath(l.x, l.y0, l.y1, w, i * 1.7)} fill={`url(#rg-${l.style})`} mask={l.ends ? 'url(#rfade-' + l.id + ')' : undefined} />
+                  {l.ends && (
+                    <mask id={`rfade-${l.id}`} maskUnits="userSpaceOnUse">
+                      <linearGradient id={`rfg-${l.id}`} gradientUnits="userSpaceOnUse" x1="0" x2="0" y1={l.y1 - 110} y2={l.y1}>
+                        <stop offset="0" stopColor="#fff" />
+                        <stop offset="1" stopColor="#000" />
+                      </linearGradient>
+                      <rect x={l.x - 40} y={l.y0 - 10} width={80} height={l.y1 - l.y0 + 20} fill={`url(#rfg-${l.id})`} />
+                    </mask>
+                  )}
+                  <line x1={l.x} x2={l.x} y1={l.y0 + 20} y2={l.ends ? l.y1 - 90 : l.y1 - 20} stroke={st.core} strokeWidth={4} opacity={0.6} filter="url(#rglow)" />
+                  <line x1={l.x} x2={l.x} y1={l.y0 + 20} y2={l.ends ? l.y1 - 90 : l.y1 - 20} stroke={st.core} strokeWidth={1.2} opacity={0.95} />
+                </g>
+              );
+            })}
+
+            {L.branches.map((b) => {
+              // a glowing curve in the lane's own colours, from where it splits off to where its lane starts
+              const st = styleOf(b.style);
+              const my = (b.from.y + b.to.y) / 2;
+              const d = `M${b.from.x},${b.from.y} C${b.from.x},${my} ${b.to.x},${my} ${b.to.x},${b.to.y}`;
+              const w = b.style === 'what-if' ? 10 : b.kind === 'fan' ? 14 : 16;
+              return (
+                <g key={b.id} className={`rift-branch ${b.kind}`}>
+                  {st.halo && <path d={d} stroke={st.halo} strokeWidth={w + 14} opacity={0.35} strokeLinecap="round" />}
+                  <path d={d} stroke={`url(#rg-${b.style})`} strokeWidth={w} strokeLinecap="round" />
+                  <path d={d} stroke={st.core} strokeWidth={1.2} opacity={0.9} />
+                  {b.label && (
+                    <text x={b.to.x + 12} y={b.to.y - 8}>
+                      {b.label}
+                    </text>
+                  )}
+                </g>
+              );
+            })}
+
+            {L.laneNames.filter((h) => !h.whatIf).map((h) => (
+              <text key={h.id} className="rift-lane-name" x={h.x} y={h.y0 - 12} transform={`rotate(-90 ${h.x} ${h.y0 - 12})`} dx={-4} dy={-16}>
+                {h.name}
+              </text>
+            ))}
+
+            {L.connectors.map((c, i) => {
+              if (c.reach) {
+                // from the end of an old What If down to the event that pulls its hero back in
+                // each dotted line gets its own track beside the target lane, so they don't sit on top of each other
+                const n = L.connectors.filter((k) => k.reach).indexOf(c);
+                const xv = c.to.x - 34 - n * 14;
+                const d =
+                  c.to.y - c.from.y < 420
+                    ? `M${c.from.x},${c.from.y} C${c.from.x},${c.from.y + 120} ${c.to.x - 60},${c.to.y - 60} ${c.to.x - 8},${c.to.y - 4}`
+                    : `M${c.from.x},${c.from.y} C${c.from.x},${c.from.y + 90} ${xv},${c.from.y + 60} ${xv},${c.from.y + 160} L${xv},${c.to.y - 120 - n * 10} C${xv},${c.to.y - 40} ${c.to.x - 30},${c.to.y - 8} ${c.to.x - 8},${c.to.y - 4}`;
+                return (
+                  <g key={i} className="rift-connector reach">
+                    <path d={d} markerEnd="url(#ah-1c2445)" />
+                    <text x={c.from.x + 8} y={c.from.y + 26} textAnchor="start">
+                      {c.label}
+                    </text>
+                  </g>
+                );
+              }
+              const d = `M${c.from.x},${c.from.y} C${c.from.x - 60},${c.from.y + 60} ${(c.from.x + c.to.x) / 2 + 40},${c.to.y + 90} ${c.to.x + 4},${c.to.y}`;
+              return (
+                <g key={i} className="rift-connector">
+                  <path d={d} markerEnd="url(#ah-1c2445)" />
+                  <text x={(c.from.x + c.to.x) / 2} y={(c.from.y + c.to.y) / 2 + 30}>
+                    {c.label}
+                  </text>
+                </g>
+              );
+            })}
+
+            {L.events.map((e) => (
+              <g key={e.id} className={`rift-tick ${match(e) ? '' : 'dim'}`}>
+                <line x1={e.x + e.side * 26} x2={e.x + e.side * 9} y1={e.y} y2={e.y} markerEnd="url(#ah-1c2445)" />
+                <circle cx={e.x} cy={e.y} r={active === e.id ? 7 : 3.4} className={active === e.id ? 'on' : ''} />
+              </g>
+            ))}
+          </svg>
+
+          {L.events.map((e) => {
+            const Tag = e.link ? 'a' : 'div';
+            const props = e.link ? { href: `#/read/${e.link.slug}${e.link.p ? '?p=' + e.link.p : ''}` } : {};
+            return (
+              <Tag
+                key={e.id}
+                {...props}
+                className={`rift-label ${e.side > 0 ? 'right' : 'left'} ${e.link ? 'linked' : ''} ${match(e) ? '' : 'dim'} ${active === e.id ? 'on' : ''}`}
+                style={{ top: e.y - e.h / 2, left: e.side > 0 ? e.x + 30 : e.x - 30 - 210 }}
+                title={e.link ? 'Read this in the book' : undefined}
+                onMouseEnter={() => setActive(e.id)}
+              >
+                <span className="rl-title">{e.title}</span>
+                {e.date && <span className="rl-date">{e.date}</span>}
+              </Tag>
+            );
+          })}
+        </div>
+      </div>
+    </div>
+  );
+}

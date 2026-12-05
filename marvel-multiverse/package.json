@@ -1,0 +1,26 @@
+{
+  "name": "mcu-a-retelling",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "book": "node scripts/build-book.mjs && node scripts/build-glossary.mjs && node scripts/link-events.mjs && node scripts/build-timeline.mjs && node scripts/checklist.mjs",
+    "convert": "node scripts/convert.mjs",
+    "predev": "npm run book",
+    "dev": "vite",
+    "prebuild": "npm run book",
+    "build": "vite build",
+    "preview": "vite preview",
+    "missing": "node scripts/build-book.mjs && node scripts/build-glossary.mjs && node scripts/find-missing.mjs",
+    "checklist": "node scripts/checklist.mjs --all"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^5.4.11",
+    "xlsx": "^0.18.5"
+  }
+}

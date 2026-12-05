@@ -1,0 +1,67 @@
+---
+type: chapter
+number: 27
+title: Great Power
+part: 5
+time: 2000s
+universe: Earth-96283, Earth-26320 and Earth-701306
+source: Spider-Man (2002); Spider-Man 2 (2004); Blade II (2002); Blade: Trinity (2004); Elektra (2005)
+---
+
+::: earth-96283
+
+In the year 2000, On Earth-96283, a high-school student in Queens, New York, named Peter Parker lived with his kind-hearted Aunt May and his wise, loving Uncle Ben. Aunt May was a gentle woman with warm eyes and a soft smile who always made sure Peter had a hot meal and a hug. Uncle Ben was the steady rock of the family — a quiet man with kind wrinkles around his eyes who taught Peter right from wrong with simple, heartfelt words.
+
+Peter himself was a skinny, bright-eyed boy with messy brown hair, warm hazel eyes behind slightly crooked glasses, and the quiet, kind smile of someone who always tried to do the right thing. He had a secret crush on a beautiful, fiery-hearted girl named Mary Jane Watson — everyone called her MJ. She had bright red hair, sparkling green eyes, and dreams of becoming an actress. Peter thought she was the most wonderful person in the world, but he was too shy to tell her how he felt. Peter’s best friend was Harry Osborn, a smart, friendly boy with neat dark hair and an easy laugh. Harry was the son of Norman Osborn, the brilliant head of Oscorp, one of the largest biotech companies in the city. Norman was a sharp-featured man with cold, calculating eyes. One day, Peter’s school went on a field trip to Oscorp. While the other students wandered around, Peter — the school newspaper’s photographer — was busy snapping pictures. That was when a tiny, genetically modified spider dropped from the ceiling and landed on his hand. It bit him.
+
+By the next morning, everything had changed. Peter could see clearer than ever before. He could lift weights he shouldn’t have been able to lift. He could stick to walls. At first he used his strange new powers for himself — he needed money to help Aunt May and Uncle Ben, so he found a way to make some. But that was before a terrible night when his beloved Uncle Ben was taken from him by a robber Peter could have stopped earlier and didn’t. In that moment of heartbreak, Uncle Ben’s last words burned into Peter’s soul forever: “With great power comes great responsibility.”
+
+So Peter put on a mask and started swinging through the streets of New York. The loud, grumpy newspaper editor J. Jonah Jameson — a bald man with a thick mustache who ran the Daily Bugle — quickly decided Spider-Man was a menace and printed angry headlines about him every day. But the people of the city soon learned to love their friendly neighborhood Spider-Man. His first real fight came from a place closer to home than he ever expected. Peter’s best friend Harry Osborn was the son of Norman Osborn. Norman had been working on an experimental serum meant to give people superhuman strength. When his funding was about to be cut, he tested it on himself. The serum gave him incredible power… but it also shattered his mind. Two men now lived inside one body. The press named the second one the Green Goblin.
+
+The Goblin hated heroes. He believed the world ran better when men like him sat at the top. And Spider-Man was a problem he intended to solve.
+
+Their battles raged from the Queensboro Bridge to an abandoned building on Roosevelt Island.
+
+In the end, the Goblin’s own arrogance destroyed him. He came at Peter with his glider one last time. Peter dodged. The glider did not. Norman Osborn was gone.
+
+![](images/art/chapter-27-great-power-a.svg "w=100 center")
+
+Before he died, Norman looked up at Peter with broken eyes and whispered one last request: “Don’t tell Harry.” Peter, still in shock, agreed. He carried Norman’s body back to the luxurious Osborn penthouse to give him a proper return home. That was where Harry walked in. He saw Spider-Man standing over his father’s body. From that moment on, there was only one story Harry could tell himself.
+
+At the funeral a few days later, Harry stood beside the grave, rain mixing with his tears, and made a quiet vow. He would find a way to make Spider-Man pay for what he had done.
+
+Two years later in 2004, Peter Parker was struggling. The double life had ground him down. He was failing his classes, behind on rent, losing the girl he loved, and his powers were starting to flicker out on him. While Peter was falling apart, a brilliant scientist named Dr. Otto Octavius was running an experiment that was supposed to change the world — a fusion reactor that would give the planet limitless energy. To control it, he had attached himself to a set of artificial intelligent arms.
+
+The experiment failed. The arms fused permanently to his spine. The AI took over what was left of his mind, and Otto came back changed, obsessed with finishing the experiment that had ruined him, no matter the cost. He came to the conclusion that he needed a bigger reactor this time, big enough to actually hold the reaction. So he started funding it the only way he had left — by robbing banks. The press, doing what the press always did in this city, gave him a name: Doctor Octopus.
+
+But the reactor needed one specific element to run — tritium. And there was only one place to get it: Oscorp, now run by Harry Osborn, who had been waiting years for someone to bring him Spider-Man’s head on a plate. Harry agreed to hand over the tritium on one condition: Octavius had to deliver Peter, alive or otherwise. And Octavius did. That’s when Harry finally found out the face behind the mask belonged to his best friend. He couldn’t go through with it, and there was no time anyway. Otto still had Mary Jane, and the only person who could go get her back was Spider-Man. Harry let Peter go. The reactor Octavius built with the tritium was big enough to take Manhattan with it. Peter caught up to him before it could. He managed to reach the man still buried somewhere inside Doctor Octopus. Otto chose his own end, taking his reactor down with him.
+
+Peter walked away from the fight as something close to whole. Mary Jane had seen his face by then, so she knew everything. As for Harry, the discovery had already broken something inside him. He had let Spider-Man go.
+
+:::
+
+::: earth-26320
+
+On Earth-26320, the vampires Blade had spent his life hunting were tired of being hunted. The FBI had been on Blade’s trail for a while too, convinced he was a dangerous vigilante taking down innocent people based on wild conspiracy theories about vampires. So the vampires gave the authorities exactly what they needed. They used a human dressed up to look like one of their own and made sure Blade took him out — with witnesses and cameras rolling. The footage went straight to the authorities. Just like that, the world’s most wanted vampire hunter became the world’s most wanted man. The FBI picked him up, and for the first time, Blade was off the board. He didn’t stay there for long.
+
+![](images/art/chapter-27-great-power-b.svg "w=100 center")
+
+A team of underground vampire fighters called the Nightstalkers, led by a sharpshooter named Abigail Whistler and a quick-witted operator named Hannibal King, broke him out. They brought him in on what the vampires had really been planning. They had gone all the way back to the beginning of their species and woken up the first one of them — Drake, or as the human world had come to call him over the centuries, Dracula. The vampires wanted his ancient blood. Drake was the only one of them who could walk in sunlight, and they were going to use his bloodline to remake the entire vampire race in his image — a world of daywalkers where humans had nowhere left to hide.
+
+What the vampires didn’t know was that the Nightstalkers had been quietly working on something of their own. They had a blind scientist on the team named Somerfield, who had been developing a bioweapon called Daystar — a virus engineered to wipe out vampires at the genetic level. The compound itself was ready, but to actually wipe out the entire species, the virus needed to be activated by the blood of the original vampire himself — Drake’s blood. Drake came for them while Blade and Abigail w ere out. He tore through the Nightstalkers’ hideout, took out most of the team, and walked off with Hannibal King and Somerfield’s young daughter, Zoe, as hostages. By the time Blade and Abigail got back, the place was a graveyard.
+
+But Somerfield had left them something — a video recording made before the attack. In it, she confirmed what they already knew: the virus was there, but it needed Drake’s blood to reach its full effect. She also gave them one last warning — there was a chance the virus might take Blade with it. Blade and Abigail had no choice now. They had to come for Drake, both to get their people back and to put the virus inside the one vampire it was designed for. They hit Drake’s base hard. Abigail put an arrow into him carrying the virus. And as Drake’s blood activated it, the entire bloodline crumbled into dust around them. The first vampire fell, and so did everyone who had inherited his blood. But not blade.
+
+:::
+
+::: earth-701306
+
+On Earth-701306, Years earlier, when Elektra Natchios was only a little girl, she had watched in helpless horror as her mother was taken from her in a brutal attack. That single moment of violence and loss had burned deep inside her young heart, leaving behind a storm of rage and pain that never truly faded. The fear and anger followed her like a shadow, growing stronger with every passing year until it felt like it would consume her completely. After a terrible battle between a blind devil, a fat king, an bull's eye and her father left her lifeless and her father dead, Elektra was revived by a blind martial arts master known only as Stick. He brought her to a hidden training compound high in the snowy mountains, where the air was crisp and cold and the world felt far away from the pain she carried. There, surrounded by towering pines and silent white peaks, Stick hoped to teach her peace. He taught her the ancient and mysterious art of Kimagure — a discipline that granted not only incredible combat skill, but also the rare power of precognition and even the ability to bring the dead back to life. For months he trained her relentlessly, pushing her body and mind to their limits in the freezing mountain air. But Elektra’s heart was still filled with the rage and fear from her childhood. She could not let go of the anger that burned inside her like a wildfire. No matter how hard she tried, the pain from her mother’s death refused to fade. I n the end, Stick had no choice but to expel her from the compound, telling her she was not yet ready to walk the true path of the warrior. Left alone in the world once more, Elektra used everything Stick had taught her to become one of the most feared contract killers alive. She moved like a shadow through the night, her twin sai weapons flashing silently as she carried out missions with cold precision. Her reputation grew quickly among those who lived in the criminal underworld.
+
+Years later, Elektra received an unusually large offer from an anonymous client. The only condition was that she must spend a few days in a rented house on a quiet island before the names of her targets would be revealed. While waiting on the island, she caught a young girl named Abby trying to steal her mother’s necklace. Elektra sent the girl away, but later met her father, Mark Miller. Abby invited Elektra to Christmas dinner on her father’s behalf. For the first time in years, Elektra felt something warm and human stirring inside her cold heart. She developed real feelings for Mark and grew fond of the brave young Abby. Then the truth was revealed — Mark and Abby were the very targets she had been hired to kill.
+
+Elektra made her choice. She refused the contract and decided to protect them instead. The Hand — a dangerous syndicate of ninja mercenaries — sent their best a ssassins after them. Led by the ruthless Kirigi, along with deadly warriors like Typhoid, Stone, Kinkou, and Tattoo, they hunted the trio across the island. Elektra fought with everything she had. She protected Mark and Abby with a fierce determination she had never shown before. In the final confrontation at her childhood home, she faced Kirigi — the same warrior who had taken her mother from her years earlier. The battle was brutal and intense. Elektra was defeated at first, but when Abby’s life hung in the balance, she found a new strength. She let go of her rage, calmed her mind, and fought with true clarity for the first time. She defeated Kirigi. When Typhoid poisoned and killed Abby, Elektra refused to accept the loss. She held the young girl in her arms, closed her eyes, and used the sacred art of Kimagure she had learned from Stick. With a calm heart and pure intention, she brought Abby back to life. In the quiet aftermath, Elektra shared one final gentle moment with Mark. She told Abby to live a normal life — to be happy and free. As she prepared to leave, Stick appeared in the shadows. He looked at her with quiet pride and said she had not turned out so badly after all. Elektra bowed to her old master. Stick bowed back and vanished into the night.
+
+Elektra walked away alone once more, but this time her heart was lighter. The cold assassin had taken her first true steps toward becoming something more — a protector, a woman who could choose mercy over rage.
+
+:::

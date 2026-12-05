@@ -1,0 +1,8 @@
+node_modules
+dist
+.DS_Store
+.vercel
+content/.backups
+
+# your private timeline material (spreadsheet, PDFs, video transcripts) stays on your computer, off GitHub
+reference/
