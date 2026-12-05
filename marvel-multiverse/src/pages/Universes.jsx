@@ -18,10 +18,7 @@ export default function Universes({ query }) {
       <main className="wide">
         <header className="page-head">
           <h1>The Universes</h1>
-          <p>
-            Every page of the book is colour-coded by the universe its story is set in. These are the worlds you'll travel between, and
-            the colours that mark each one.
-          </p>
+          <p>Every page is colour-coded by the world it’s set in.</p>
         </header>
         <div className="u-grid">
           {UNIVERSE_ORDER.map((id) => {

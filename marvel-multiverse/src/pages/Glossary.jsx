@@ -41,7 +41,6 @@ export default function Glossary({ query }) {
       <main className="wide">
         <header className="page-head">
           <h1>Glossary</h1>
-          <p>Everyone and everything in the story, with the chapters where they appear.</p>
           <input className="search big" type="search" placeholder="Search names: Thanos, Mjolnir, Talokan…" value={q} onChange={(e) => setQ(e.target.value)} />
         </header>
 

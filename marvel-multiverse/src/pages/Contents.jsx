@@ -121,8 +121,7 @@ export default function Contents({ query }) {
         <header className="page-head">
           <h1>Contents</h1>
           <p>
-            {stories.filter((s) => s.type === 'chapter').length} chapters · {stories.filter((s) => s.type === 'what-if').length} What
-            If…? stories · {totalWords.toLocaleString()} words
+            {stories.filter((s) => s.type === 'chapter').length} chapters · {stories.filter((s) => s.type === 'what-if').length} What If…? stories
           </p>
           <input
             className="search big"
@@ -155,13 +154,14 @@ export default function Contents({ query }) {
         ) : (
           <>
             <div className="filter-row">
-              <span className="dim">Show chapters set in:</span>
-              <button className={`chip plain ${!filter ? 'on' : ''}`} onClick={() => setFilter('')}>
-                Every universe
-              </button>
-              {UNIVERSE_ORDER.filter((u) => stories.some((s) => s.universes.includes(u))).map((u) => (
-                <UniversePill key={u} id={u} small as="button" className={`upill small ${filter === u ? 'picked' : filter ? 'faded' : ''}`} onClick={() => setFilter(filter === u ? '' : u)} />
-              ))}
+              <select className="u-select" value={filter} onChange={(e) => setFilter(e.target.value)} aria-label="Show chapters set in">
+                <option value="">Every universe</option>
+                {UNIVERSE_ORDER.filter((u) => stories.some((s) => s.universes.includes(u))).map((u) => (
+                  <option key={u} value={u}>
+                    {THEMES[u].name}
+                  </option>
+                ))}
+              </select>
             </div>
 
             {filter && firstIn(filter) && (

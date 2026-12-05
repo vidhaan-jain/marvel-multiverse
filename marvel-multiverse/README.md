@@ -341,3 +341,6 @@ Teams from different universes are separate glossary entries, each with its own 
 3. Share the link the host gives you.
 
 The `reference` folder, the checklist and the layout editor are not included in `dist`, so visitors never see them.
+
+## The look
+The site's calm, modern look (dark surfaces, thin borders, one font, the universe colours as accents) is the last block of `src/site.css`, starting at "FINISHED LOOK". To get the old, more colourful look back, delete that block. A copy of the old file is in `content/.backups/site-before-clean-look.css`.
