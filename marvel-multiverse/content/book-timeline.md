@@ -3,7 +3,7 @@
 # LANES — one line each:
 #   lane: id | name | style | grows from (lane id) | label on the branch arrow
 #   style: beginning, other, earth-616, earth-616-shield, what-if, earth-10005, earth-10005-a, earth-10005-b, earth-10005-b1, earth-10005-b2,
-#          earth-828, earth-26320, earth-96283, earth-701306, earth-121698, earth-121347, earth-688, earth-trn1832
+#          earth-828, earth-26320, earth-96283, earth-701306, earth-121698, earth-121347, earth-688, earth-trn1832, earth-838, spider-verse, earth-1610, earth-65
 #   "story:" after a What If lane links the whole branch to its story in the book.
 #
 # EVENTS — top to bottom, in the order they appear on the pages:
@@ -40,11 +40,20 @@ lane: wi-thor | What If… Thor Were an Only Child? | what-if | earth-616 | what
 lane: wi-howard | What If… Howard the Duck Got Hitched? | what-if | earth-616 | what if branch | story: what-if-howard-the-duck-got-hitched
 lane: earth-trn1832 | Earth-TRN1832 | earth-trn1832 | other | Earth-TRN1832
 lane: earth-688 | Earth-688 | earth-688 | other | Earth-688
+lane: earth-838 | Earth-838 | earth-838 | other | Earth-838
+lane: spider-verse | The Spider-Verse | spider-verse | other | Spider-Verse
+lane: earth-1610 | Earth-1610 | earth-1610 | spider-verse | Earth-1610
+lane: earth-65 | Earth-65 | earth-65 | spider-verse | Earth-65
 lane: wi-mightiest | What If… the World Lost Its Mightiest Heroes? | what-if | earth-616 | what if branch | story: what-if-the-world-lost-its-mightiest-heroes
 lane: wi-grandmaster | What If… Iron Man Crashed into the Grandmaster? | what-if | earth-616 | what if branch | story: what-if-iron-man-crashed-into-the-grandmaster
 lane: wi-happy | What If… Happy Hogan Saved Christmas? | what-if | earth-616 | what if branch | story: what-if-happy-hogan-saved-christmas
 lane: wi-ultron | What If… Ultron Won? → What If… the Watcher Broke His Oath? | what-if | earth-616 | what if branch | story: what-if-ultron-won
 lane: wi-strange | What If… Doctor Strange Lost His Heart? | what-if | earth-616 | what if branch | story: what-if-doctor-strange-lost-his-heart-instead-of-his-hands
+lane: wi-1602 | What If… The Avengers Assembled in 1602? | what-if | earth-616 | what if branch | story: what-if-the-avengers-assembled-in-1602
+lane: wi-zombies | What If… Zombies? → Marvel Zombies | what-if | earth-616 | what if branch | story: what-if-zombies
+lane: wi-mech | What If… The Hulk Fought the Mech Avengers? | what-if | earth-616 | what if branch | story: what-if-the-hulk-fought-the-mech-avengers
+lane: wi-emergence | What If… The Emergence Destroyed the Earth? | what-if | earth-616 | what if branch | story: what-if-the-emergence-destroyed-the-earth
+lane: wi-1872 | What If… 1872? | what-if | earth-616 | what if branch | story: what-if-1872
 
 == The Beginning
 beginning | Dark Elves | Beginning
@@ -110,6 +119,7 @@ wi-carter | Peggy Takes the Serum | 1943
 wi-carter | Captain Carter and the Howling Commandos |
 wi-carter | The Hydra Stomper |
 wi-carter | Through the Tesseract's Portal |
+wi-carter | Steve in the Hydra Stomper | 2014
 earth-616 | Winter Soldier and Isaiah Bradley | 1950
 earth-10005 | Cuban Missile Crisis | 1962
 earth-616 | Zola and Hydra | 1972
@@ -149,7 +159,8 @@ earth-616 | Matt, Dex, Elektra and Stick | 1994
 wi-alexei | Alexei Joins S.H.I.E.L.D. |
 earth-616 | Red Room | 1995
 earth-616 | Captain Marvel | 1995
-earth-26320 | Blade Peaks | 1999
+earth-616 | Carol destroys the Supreme Intelligence | 1996 | chapter-24-a-star-falls-to-earth
+earth-26320 | Blade Peaks | 1999 | chapter-25-broken-childhood
 earth-616 | Marc Spector and Danny Rand | 1996
 earth-616 | Maximoff and Jones | 1999
 earth-616 | Children of Thanos | 1999
@@ -159,7 +170,7 @@ earth-10005-a | Alkali Lake Incident | 2003
 == Other earths
 earth-96283 | Spider-Man | 2002
 earth-96283 | Spider vs Octopus | 2004
-earth-26320 | Dracula and Blade | 2004
+earth-26320 | Dracula and Blade | 2004 | chapter-27-great-power
 earth-701306 | Elektra | 2005
 earth-688 | Madame Web and the boy Kraven | 2003 | chapter-27-great-power
 
@@ -216,7 +227,10 @@ earth-616-shield | Hive returns from Maveth | 2015 | chapter-41-the-defenders
 earth-616 | The Sokovia Accords and Civil War | 2016 | chapter-42-civil-war
 earth-616-shield | Lincoln stops Hive | 2016 | chapter-42-civil-war
 earth-616 | The Red Room falls | 2016 | chapter-43-after-the-war
-earth-616 | The Defenders at Midland Circle | 2016 | chapter-44-the-little-guys
+earth-616 | Danny Rand comes home | 2016 | chapter-41-the-defenders
+earth-616 | The Defenders at Midland Circle | 2016 | chapter-41-the-defenders
+earth-616 | Spider-Man stops the Vulture | 2016 | chapter-44-the-little-guys
+earth-616 | The Punisher finds Agent Orange | 2016 | chapter-44-the-little-guys
 earth-616-shield | Ghost Rider and the Darkhold | 2016 | chapter-45-the-sorcerer-supreme
 earth-616-shield | AIDA and the Framework | 2017 | chapter-45-the-sorcerer-supreme
 earth-616 | Doctor Strange becomes Sorcerer Supreme | 2017 | chapter-45-the-sorcerer-supreme
@@ -243,20 +257,83 @@ earth-616 | Gamora is sacrificed on Vormir | 2018 | chapter-49-infinity-war
 earth-616 | The Battle of Titan | 2018 | chapter-49-infinity-war
 earth-616 | The Battle of Wakanda | 2018 | chapter-49-infinity-war
 earth-616 | The Snap | 2018 | chapter-49-infinity-war
+earth-616 | Captain Marvel brings Tony home | 2018 | chapter-50-the-agents
+earth-616 | Thor kills Thanos on the Garden | 2018 | chapter-50-the-agents
+wi-1602 | Captain Carter in 1602 | 1602 | what-if-the-avengers-assembled-in-1602
+wi-1602 | Rogers Hood goes home |
+spider-verse | The Kingpin's collider tears open the Spider-Verse | 2018 | chapter-51-messing-with-the-timeline
+earth-1610 | Miles Morales becomes Spider-Man | 2018 | chapter-51-messing-with-the-timeline
+earth-688 | Carnage is born | 2019 | chapter-61-spider-men
+earth-688 | Michael Morbius becomes a vampire | 2020 | chapter-61-spider-men
+earth-688 | Kraven hunts his father | 2021 | chapter-61-spider-men
+earth-65 | Gwen joins the Spider-Society | 2019 | chapter-61-spider-men
+earth-1610 | Miles, the Spot and the canon events | 2019 | chapter-61-spider-men
+earth-616 | Mysterio fools the world | 2024 | chapter-61-spider-men
+earth-616 | Strange's spell; the three Spider-Men | 2024 | chapter-61-spider-men
+link: earth-688 -> earth-616 | Strange's spell pulls Eddie Brock through
+earth-688 | The Vulture meets Morbius | 2024 | chapter-61-spider-men
+earth-688 | Venom's last dance | 2025 | chapter-61-spider-men
+earth-616 | Kamala Khan becomes Ms. Marvel | 2025 | chapter-62-marvels
+earth-616 | Mantis gives Peter Quill a sister for Christmas | 2025 | chapter-63-the-guardians
+earth-616 | Carol, Monica and Kamala become the Marvels | 2026 | chapter-62-marvels
+earth-616 | The Guardians save Rocket and break up | 2026 | chapter-63-the-guardians
+link: earth-616 -> earth-10005-b1 | Monica is lost through the tear
+earth-10005-b1 | Monica wakes beside Binary and the Beast | 2026 | chapter-62-marvels
+wi-zombies | The Quantum Virus | 2018 | what-if-zombies
+wi-zombies | Camp Lehigh |
+wi-zombies | T'Challa destroys Zombie Thanos |
+wi-zombies | The Infinity Hulk |
+earth-616 | Scott escapes the Quantum Realm | 2023 | chapter-52-endgame
+earth-616 | The Time Heist | 2023 | chapter-52-endgame
+earth-616 | Natasha dies on Vormir | 2023 | chapter-52-endgame
+earth-616 | The Blip: the vanished come back | 2023 | chapter-52-endgame
+earth-616 | The Battle of Earth; Tony Stark dies | 2023 | chapter-52-endgame
+earth-616 | Steve passes the shield to Sam | 2023 | chapter-52-endgame
+earth-616 | The Westview Hex | 2023 | chapter-53-west-view
+earth-616 | Wanda becomes the Scarlet Witch | 2023 | chapter-53-west-view
+earth-616 | Sam Wilson becomes Captain America | 2024 | chapter-54-soldiers
+earth-616 | Shang-Chi and the Ten Rings | 2024 | chapter-54-soldiers
+earth-616 | Moon Knight stops Ammit | 2025 | chapter-54-soldiers
+wi-mech | The Gamma War |
+wi-mech | The Mega Hulk |
+earth-616 | T'Challa dies | 2025 | chapter-55-vibranium-war
+earth-616 | Shuri becomes the Black Panther | 2025 | chapter-55-vibranium-war
+earth-616 | Riri makes a deal with Mephisto | 2025 | chapter-55-vibranium-war
+earth-616 | Jane becomes the Mighty Thor | 2025 | chapter-56-the-god-butcher
+earth-616 | Gorr's wish; Jane dies | 2025 | chapter-56-the-god-butcher
+earth-616 | The Emergence: Tiamut turned to stone | 2024 | chapter-57-the-emergence
+wi-emergence | Tiamut breaks the Earth |
+wi-emergence | Ironheart defeats Mysterio |
+earth-616 | Kate Bishop becomes Hawkeye | 2024 | chapter-58-streets
+earth-616 | Echo comes home | 2025 | chapter-58-streets
+wi-1872 | Shang-Chi and Hawkeye hunt the Hood | 1872 | what-if-1872
+earth-616 | Loki escapes with the Tesseract | 2012 | chapter-59-god-of-time
+earth-616 | Sylvie kills He Who Remains; the timeline branches | Outside of time | chapter-59-god-of-time
+earth-616 | Loki becomes the heart of Yggdrasil | Outside of time | chapter-59-god-of-time
+earth-616 | Paradox sends Deadpool and Wolverine to the Void | Outside of time | chapter-60-the-time-variance-authority
+link: wi-carter -> wi-1602 | pulled through a rift
+earth-616-shield | The team is taken to the Lighthouse in 2091 | 2018 | chapter-50-the-agents
+earth-616-shield | Daisy stops Graviton; Fitz dies | 2018 | chapter-50-the-agents
+earth-616-shield | The Runaways beat Morgan le Fay | 2019 | chapter-50-the-agents
+earth-616-shield | Sarge and Izel | 2019 | chapter-50-the-agents
+earth-616-shield | S.H.I.E.L.D. jumps back to the 1930s | 2019 | chapter-50-the-agents
+earth-616-shield | The Chronicom war through time | 2019 | chapter-60-the-time-variance-authority
+earth-616-shield | Fitz returns; the Chronicoms are destroyed | 2020 | chapter-60-the-time-variance-authority
 wi-strange | Christine Dies | 2016
 wi-strange | Strange Supreme |
 wi-strange | A Universe Destroyed |
 earth-10005-b | Deadpool | 2016 | chapter-30-man-in-a-cave
 earth-10005-b | The New Mutants | 2017 | chapter-46-a-second-earth
 earth-10005 | The Gifted: the Mutant Underground | 2017 | chapter-46-a-second-earth
-earth-10005-a | The Sentinel War | 2023 | chapter-15-the-1973-fracture
+earth-10005-a | The Sentinel War | 2023 | chapter-51-messing-with-the-timeline
 earth-10005-b | Deadpool 2: Cable Arrives | 2018 | chapter-47-ragnarok
 earth-10005-b2 | Firefist's Future | 2054
 link: earth-10005-b2 -> earth-10005-b | Cable's time travel
 earth-10005-b1 | Wade saves Vanessa and Peter | 2018 | chapter-47-ragnarok
-earth-10005-b1 | A Better Future | 2023
+earth-10005-b1 | A Better Future | 2023 | chapter-51-messing-with-the-timeline
 earth-10005-b1 | Logan | 2029
-earth-10005-b1 | Deadpool & Wolverine | 2024
+earth-10005-b1 | Wade digs up Logan's grave | 2029 | chapter-60-the-time-variance-authority
+earth-10005-b1 | Deadpool & Wolverine stop the Time Ripper | 2024 | chapter-60-the-time-variance-authority
 
 == Outside space and time
 wi-ultron | The Watcher Breaks His Oath | Outside of time | what-if-the-watcher-broke-his-oath

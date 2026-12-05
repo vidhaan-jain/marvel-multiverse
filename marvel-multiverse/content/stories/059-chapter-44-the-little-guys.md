@@ -3,40 +3,12 @@ type: chapter
 number: 44
 title: The Little Guys
 part: 9
-source: The Punisher, Season 1; Iron Fist, Season 1; Spider-Man: Homecoming (2017); Deadpool 2 (2018)
+source: The Punisher, Season 1; Spider-Man: Homecoming (2017); Deadpool 2 (2018)
 ---
-
-::: earth-616
-
-Later that year, with the Avengers broken apart and half of them living in the shadows, New York was left to face the Hand without them.
-
-The five exiles from K’un-Lun who had founded the Hand two thousand years earlier had outlived age after age on a resurrection elixir they called the Substance, and now it was running out. Alexandra Reid, their leader, was failing from the inside, and she had spent the last of it raising Elektra Natchios from the stone vessel as the Black Sky: the weapon the Hand had waited centuries for, with all of Elektra’s old skill and none of her memories.
-
-Only one supply of the Substance was left anywhere on Earth: the fossilized skeleton of a dragon, the same kind of creature every Iron Fist must face, buried deep beneath Manhattan. The Hand had bought a company called Midland Circle to dig for it, down the same pit Matt Murdock and Elektra had found the year before. Tearing the dragon out of the ground would take the city’s foundations with it, and the streets above were already trembling. To founders who had watched empires rise and fall, New York was a price worth paying.
-
-Between them and the bones stood a wall their former masters had built long ago, and only the Iron Fist could open it.
-
-The Iron Fist was already on his way back to New York. Danny Rand was the boy the monks of K’un-Lun had found in the snow after the plane crash that killed his parents. He trained there for fifteen years, until he defeated the dragon Shou-Lao and took its power into his fist. His duty was to guard the pass into the hidden city against the Hand, and he had abandoned it to come home and reclaim his family’s company. When he finally went back, with Colleen Wing, a martial arts teacher who had discovered that her own master, Bakuto, was one of the Hand’s five founders, the city was gone, and the Hand’s soldiers lay dead at its gate. The two of them had been hunting the Hand ever since, and in Cambodia they learned its war had moved to New York.
-
-Luke Cage, sent back to Seagate once his real name went public, walked out early thanks to Foggy Nelson’s work. He came home to find Harlem’s young men taking jobs from an organization nobody could name, and some of them disappearing.
-
-Jessica Jones, hired to find a missing architect named John Raymond, discovered the explosives he had been quietly stockpiling before she ever found the man himself. The Hand came for him the same night she did, so he never lived to explain them. Misty Knight, the detective who had arrested Luke’s brother, arrested Jessica at the scene, and Matt Murdock, who had put the mask away after losing Elektra, took her case.
-
-Every thread led to Midland Circle. When the four of them followed their threads inside, they met the Black Sky, and they fought their way out together. It was the first time the four of them stood as one.
-
-Stick, the old soldier of the Chaste who had trained both Matt and Elektra as children, found the four and told them what the Hand wanted with Danny, and they hid him. When the Hand came for them anyway, Matt recognized the Black Sky as Elektra. She didn’t know him, but she stopped Murakami, one of the five founders, from killing him: the first sign that the woman she had been was coming back. In the same fight, Luke captured another founder, Sowande, and Stick finished him.
-
-For the Iron Fist, Stick had a harsher answer. The only sure way to stop the Hand from using Danny, he said, was to kill him first. When he tried, Elektra stopped him, taking the life of the man who had raised her, and carried the Iron Fist away. Her memories were returning in pieces, and when Alexandra insisted she was no longer that person, Elektra killed her too and took the Hand for herself. The founders who were left followed her, because she was now their only road to the Substance. She tricked Danny into opening the wall, and the dragon’s skeleton lay bare at last.
-
-Carrying John Raymond’s explosives, Matt, Jessica and Luke went down after Danny, meaning to bury the Hand and its prize under the building for good. Above them, Colleen and Claire Temple, the nurse who had patched up the city’s vigilantes through all of it, set the charges, guarded by Misty, who had heard enough about the Hand to stand with them. When Bakuto came for them, he cut off Misty’s arm before Colleen ended the man who had once been her teacher.
-
-Below, the three found Danny and fought beside him until the blast was moments away. Then Matt sent the others up and stayed behind with Elektra, trying to reach the woman he had loved inside the weapon she had become, as Midland Circle came down on them both. Madame Gao, Wilson Fisk’s old partner, and Murakami, the last of the five founders, were buried with the last of what had kept them alive for two thousand years. And Matt Murdock and Elektra Natchios were listed among the missing.
-
-:::
 
 ::: earth-10005-b
 
-In that same year of 2016, while Earth-616 counted its missing, history itself had begun to repeat on Earth-10005, the home of the X-Men.
+In that same year of 2016, while Earth-616 counted the cost of its heroes' civil war, history itself had begun to repeat on Earth-10005, the home of the X-Men.
 
 This is the Earth that was written twice, the biggest timekeeping headache in the multiverse. Its first version ended in a war that drove mutantkind to the edge of extinction, until Logan, the Wolverine, was sent back to 1973 to undo the single choice that had started it. Every year after that unfolded differently the second time around. But Hank McCoy, the X-Men’s own scientist, had once warned of a theory: that time is like a river, where a thrown stone makes only a ripple before the current returns to its old course. A mercenary named Wade Wilson was about to become the proof.
 
@@ -68,21 +40,37 @@ So the river did find its old course in the end. In both histories, Wade Wilson 
 
 Back on Earth-616, in the autumn of 2016, while Wade Wilson was turning down the X-Men, fifteen-year-old Peter Parker was still dreaming of joining the Avengers, even though the team lay in pieces.
 
-That spring, Tony Stark had given him a gleaming new suit and flown him to Germany to fight at his side, in the battle where the Avengers turned on each other. Peter came home with the suit and Tony’s promise that someone would call. So he kept watch over the streets of Queens, and he left message after message on a phone that never rang back. He wanted to prove he deserved that call.
+That spring, Tony Stark had given him a gleaming new suit and flown him to Germany to fight at his side, in the battle where the Avengers turned on each other. Peter had filmed the whole trip on his phone, talking excitedly to the camera, and stolen Captain America's shield, and got knocked flat by a giant Ant-Man. Then Happy Hogan drove him home to Queens, and Tony told him in the car that he could keep the suit, and that someone would call. So Peter kept watch over the streets of Queens, and he left message after message for Happy on a phone that never rang back. He stopped bicycle thieves. He gave an old lady directions. He wanted to prove he deserved that call.
 
-Instead of a call, Peter found the Vulture, a winged arms dealer selling alien weapons to the criminals of Queens. The Vulture was Adrian Toomes, the father of Liz, the girl Peter had a crush on, though Peter wouldn’t learn that until the night of her school dance. Toomes, remember, was the working man who lost everything when Damage Control, the agency Tony set up with the government, took over the cleanup after the Battle of New York. Out of that loss he built his wings, and a black-market business made from stolen Chitauri and Stark technology. For four years he had lived off the wreckage of the Avengers’ own battles, unseen by the heroes who had left it behind.
+At school, at the Midtown School of Science and Technology, he was a quiet, clever boy on the academic decathlon team, and he kept quitting things to go out as Spider-Man. His best friend, Ned Leeds, was loud and kind and built Lego. A sharp-tongued girl named Michelle sat at the edge of every group, reading and sketching people in crisis. And there was Liz, a senior and the captain of the decathlon team, whom Peter had a crush on.
 
-When the Vulture nearly drowned Peter, Tony finally spoke to him, and told the boy to leave arms dealers to the authorities and stay close to the ground, as a friendly neighborhood Spider-Man. To Peter, it sounded like a door shutting in his face. So he went after the Vulture alone.
+Instead of a call, Peter found the Vulture. Remember Adrian Toomes, the salvage contractor from Queens who lost everything when Damage Control, the agency Tony set up with the government, took over the clean-up after the Battle of New York, and the truckload of alien technology he kept. Out of that loss he had built himself a pair of great metal wings, and a black-market business making weapons from stolen Chitauri and Stark technology. For four years he had lived off the wreckage of the Avengers' own battles, unseen by the heroes who had left it behind. His men robbed Damage Control's trucks, and sold weapons to every small-time crook in the city.
 
-The chase led Peter onto a crowded ferry, straight into an FBI sting on the Vulture’s men that Tony had quietly arranged. In the chaos, a misfiring alien weapon tore the ship in two, and only Iron Man’s arrival held it together. Tony punished Peter by taking the suit away, and when Peter pleaded that he was nothing without it, Tony told him that if that was true, he shouldn’t have it.
+Peter found some of them robbing a cash machine, in Avengers masks, with alien guns. A blast from one of those guns destroyed the sandwich shop on his corner. Then Ned walked into Peter's bedroom while he was in the suit, and found out who he was, and nearly dropped his Lego Death Star. After that, Ned wanted to be Peter's "guy in the chair."
 
-The ferry had also cost Toomes his secret, because the FBI and Iron Man both knew about his business now. With his operation exposed, he set his sights on one last job: a cargo plane due to fly the last of the Avengers’ armor and weapons out of Stark Tower, which Tony had just sold. The tower had been the Avengers’ home since the Battle of New York, and the buyer’s name was kept a mystery.
+Peter followed the weapons dealers. He followed them to a house in the suburbs, and the Vulture caught him, and dropped him into a lake, wrapped in a parachute he had not known his suit had. He nearly drowned. An Iron Man suit flew in and pulled him out. Tony was not inside it. He spoke to Peter through the suit from India, and told the boy to leave arms dealers to the authorities and stay close to the ground, as a friendly neighbourhood Spider-Man. To Peter, it sounded like a door shutting in his face.
 
-The plane took off on the night of Liz’s school dance. Peter put on his old homemade suit and walked out on her to go after her father. Alone in the sky above the city, with no help from Tony, he stopped the Vulture from robbing that plane. A hero is what is left when the suit is gone.
+So he went after the Vulture alone. He and Ned hacked his suit, and switched off the "training wheels" protocol Tony had put in it, and found hundreds of new gadgets, and a friendly computer voice, which Peter named Karen. He went with the decathlon team to Washington, D.C., to follow a weapon's trail, and when a piece of alien energy blew up inside Ned's bag at the Washington Monument, he climbed the outside of the monument and rescued his friends from a falling lift at the top.
 
-That night finally convinced Tony that the boy was worthy, and he called the press to the Avengers facility upstate to make Spider-Man an Avenger in front of the cameras. Peter had dreamed of that call for months, and when it finally came, he turned it down. He would rather stay close to the ground for a while, he said, in Tony’s own words, as a friendly neighborhood Spider-Man. Somebody, he added, had to look out for the little guy.
+The chase led Peter onto a crowded Staten Island ferry, straight into an F.B.I. sting on the Vulture's men that Tony had quietly arranged. Peter barged in. In the chaos, a misfiring alien weapon sliced the ferry in two, and Peter held the halves together with his webs, and they began to tear. Iron Man arrived and welded the ship back together. Afterwards, sitting on a rooftop, Tony punished Peter by taking the suit away. Peter pleaded that he was nothing without it. Tony told him that if that was true, he should not have it.
 
-His refusal left Tony with a room full of reporters and no Avenger to show them. So Tony turned the moment into a proposal to Pepper Potts, who had come back to him after his life as Iron Man had driven them apart. And Peter went home to Queens and took up his watch over the streets again, no longer waiting for anyone to call.
+Peter went back to being an ordinary boy, more or less. Aunt May found out he had been sneaking out, and was hurt, and he lied to her. He asked Liz to the homecoming dance, and she said yes.
+
+When he went to pick her up, her father opened the door. It was Adrian Toomes.
+
+Toomes drove them to the dance himself. On the way, while Liz chatted in the front seat, he worked out from Peter's face and from his excuses who Peter was. When Liz got out of the car, he made Peter stay behind, and told him, calmly, that he had saved his daughter's life in Washington, and that he would let him live, if Peter stayed out of his way. Otherwise, he would kill him, and everyone he loved.
+
+The ferry had cost Toomes his secret, because the F.B.I. and Iron Man both knew about his business now. With his operation exposed, he had set his sights on one last job: a cargo plane due to fly the last of the Avengers' armour and weapons out of Stark Tower to the new Avengers base upstate, because Tony had just sold the tower. The plane was taking off that night.
+
+Peter walked out on Liz at the dance, and put on his old homemade suit, a red hoodie and blue tracksuit bottoms and goggles. Toomes's partner, a man called the Shocker, attacked him in the school car park. Ned shot the Shocker with a web from a window. Peter went to Toomes's hideout, and the Vulture brought the whole building down on top of him, and left him trapped under the concrete, alone in the dark. Peter cried for help, and nobody came. Then he remembered what Tony had said, and he lifted the building off himself.
+
+Alone in the sky above the city, he caught the plane. He fought the Vulture on top of it as it flew, and the plane crashed on the beach at Coney Island. The Vulture's wings, damaged in the crash, were about to explode. Peter pulled him out of the fire and saved his life. He left him webbed up for the police, with all the stolen Avengers weapons beside him. A hero is what is left when the suit is gone.
+
+Liz's father went to prison. Liz and her mother moved away. In prison, a gangster named Mac Gargan asked Toomes whether he knew who Spider-Man was. Toomes said he did not.
+
+That night finally convinced Tony that the boy was worthy. Happy took Peter to the Avengers facility upstate, and Tony showed him a new suit, an Iron Spider suit, and a room full of reporters waiting to see him become an Avenger. Peter had dreamed of that call for months, and when it finally came, he turned it down. He would rather stay close to the ground for a while, he said, in Tony's own words, as a friendly neighbourhood Spider-Man. Somebody had to look out for the little guy.
+
+His refusal left Tony with a room full of reporters and no Avenger to show them. So Tony turned the moment into a proposal to Pepper Potts, who had come back to him. Tony gave Peter his old suit back, and Peter went home to Queens. He put it on in his bedroom, and turned round, and found Aunt May standing in the doorway, staring at him.
 
 Still in New York that autumn, Frank Castle, the Marine the press called the Punisher, believed he had finally avenged his family. Alone, he had waged war on the three gangs whose clash at the Central Park carousel took his wife and children. With his hunt over, he burned the vest he had painted with a white skull. To keep his enemies away from the people he still cared about, he let almost everyone believe Frank Castle was in his grave.
 

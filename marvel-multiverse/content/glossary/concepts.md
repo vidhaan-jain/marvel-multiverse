@@ -88,3 +88,21 @@ aliases: Snap, the Decimation
 universe: earth-616
 related: Thanos, Infinity Gauntlet
 The moment Thanos snapped his fingers with all six Infinity Stones and turned half of all life in the universe to dust.
+
+## The Time Heist
+aliases: Time Heist
+universe: earth-616
+related: Infinity Stones, Quantum Realm
+The Avengers' plan to travel back through the Quantum Realm and borrow the Infinity Stones from the past.
+
+## The Blip
+aliases: Blip
+universe: earth-616
+related: The Snap
+The moment, five years after the Snap, when Bruce Banner brought back everyone who had vanished.
+
+## The Emergence
+aliases: Emergence
+universe: earth-616
+related: Tiamut, Arishem
+The birth of a Celestial from inside a planet, which destroys the planet.

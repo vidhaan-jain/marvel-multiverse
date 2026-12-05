@@ -532,3 +532,56 @@ kind: species
 related: Knull (Earth-688)
 members: Venom (Earth-688), Riot
 Living creatures of black goo made by Knull, which must bond with a host to survive.
+
+## Chronicoms
+universe: earth-616-shield
+members: Enoch, Atarah, Malachi
+A race of robots who keep records of the universe.
+
+## S.W.O.R.D.
+aliases: SWORD, S.W.O.R.D
+universe: earth-616
+members: Maria Rambeau (founder), Tyler Hayward, Monica Rambeau
+An agency set up to watch over threats from space.
+
+## Flag Smashers
+universe: earth-616
+members: Karli Morgenthau (leader)
+Super-soldiers who wanted a world without borders after the Blip.
+
+## Deadpool Corps
+universe: outside, earth-10005-b1
+related: Deadpool, Cassandra Nova, Nicepool, Dogpool
+An army of Deadpools from every universe, summoned by Cassandra Nova.
+members: Nicepool, Dogpool
+
+## Spider-Society
+aliases: Spider Society
+universe: earth-1610, earth-65
+related: Miguel O'Hara, Jessica Drew, Gwen Stacy (Earth-65)
+members: Miguel O'Hara (leader), Jessica Drew, Gwen Stacy (Earth-65), Pavitr Prabhakar, Hobie Brown, Peter B. Parker, Margo Kess
+A league of Spider-People from across the multiverse, based in Nueva York, that protects the canon events.
+
+## Xenophages
+aliases: Xenophage
+universe: earth-688
+related: Knull, Codex
+Huge black creatures that eat symbiotes, sent by Knull to fetch the Codex.
+
+## Imperium
+universe: earth-688
+related: Rex Strickland, Patrick Mulligan
+A secret government base near Area 51 that caught and studied symbiotes.
+
+## Red Daggers
+universe: earth-616
+related: Kareem, Waleed, Clandestines
+members: Waleed (leader), Kareem
+A secret order in Karachi that has protected the world from the Djinn for centuries.
+
+## The Marvels
+aliases: Marvels
+universe: earth-616
+related: Carol Danvers, Monica Rambeau, Kamala Khan
+members: Carol Danvers, Monica Rambeau, Kamala Khan
+The team Kamala named after her, Carol and Monica were tangled together by the broken jump points.

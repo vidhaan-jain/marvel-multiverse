@@ -20,6 +20,10 @@ export const STYLES = {
   'earth-121698': { stops: ['#1a2a32', '#3e5a66', '#7e9aa6', '#24363e'], core: '#e2eef2', arrow: '#333333' },
   'earth-121347': { stops: ['#0a0a0a', '#3a1a0a', '#ff6a1f', '#1a0a04'], core: '#ffd29a', arrow: '#333333' },
   'earth-688': { stops: ['#1a0a1e', '#5a1a4a', '#c23a6a', '#2a0e2a'], core: '#ffd0e0', arrow: '#333333' },
+  'earth-838': { stops: ['#070c16', '#1e3a64', '#d9b45a', '#13223a'], core: '#fff4d6', arrow: '#333333' },
+  'spider-verse': { stops: ['#0a0610', '#5a1240', '#e0306a', '#20101f'], core: '#ffe6f0', arrow: '#333333' },
+  'earth-65': { stops: ['#0a0912', '#3a2a5a', '#f2a7d0', '#1d1a2e'], core: '#fff0f8', arrow: '#333333' },
+  'earth-1610': { stops: ['#14060e', '#7a0f2a', '#ff2d55', '#2a0a18'], core: '#ffe0ea', arrow: '#333333' },
   'earth-trn1832': { stops: ['#0a0a0a', '#3a3a3a', '#bdbdbd', '#1a1a1a'], core: '#ffffff', arrow: '#333333' },
 };
 export const styleOf = (s) => STYLES[s] || STYLES['earth-616'];

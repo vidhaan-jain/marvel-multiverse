@@ -350,3 +350,31 @@ The sacred plant of the Black Panthers.
 universe: earth-616
 related: Thor, Eitri
 An axe forged on Nidavellir from the heart of a dying star, with a handle grown by Groot.
+
+## Necrosword
+aliases: All-Black
+universe: earth-616
+related: Gorr
+A god-killing sword that chose Gorr.
+
+## Time Ripper
+universe: outside, earth-10005-b1
+related: Mr. Paradox, Deadpool
+A TVA machine built to tear a whole universe apart in one moment. Deadpool and Logan broke it together.
+
+## E.D.I.T.H.
+aliases: EDITH, E.D.I.T.H
+universe: earth-616
+related: Tony Stark, Peter Parker, Mysterio
+Sunglasses Tony Stark left to Peter, linked to every Stark satellite, drone and weapon.
+
+## Codex
+universe: earth-688
+related: Knull, Venom (Earth-688), Xenophages
+The key to Knull's prison, made when a symbiote brings its host back from death. It was destroyed when Venom died.
+
+## Jump points
+aliases: jump point, jump points
+universe: earth-616
+related: Dar-Benn, Quantum Band
+Doorways through space in a great network across the galaxy, which Dar-Benn tore open with a Quantum Band.

@@ -43,35 +43,43 @@
   "parts": [
     {
       "number": 1,
-      "title": "Time and Gods"
+      "title": "Time and Gods",
+      "upcoming": []
     },
     {
       "number": 2,
-      "title": "Wars"
+      "title": "Wars",
+      "upcoming": []
     },
     {
       "number": 3,
-      "title": "Experiments"
+      "title": "Experiments",
+      "upcoming": []
     },
     {
       "number": 4,
-      "title": "Burnt History"
+      "title": "Burnt History",
+      "upcoming": []
     },
     {
       "number": 5,
-      "title": "Origins"
+      "title": "Origins",
+      "upcoming": []
     },
     {
       "number": 6,
-      "title": "Assemble"
+      "title": "Assemble",
+      "upcoming": []
     },
     {
       "number": 7,
-      "title": "Intelligence"
+      "title": "Intelligence",
+      "upcoming": []
     },
     {
       "number": 8,
-      "title": "Dispute"
+      "title": "Dispute",
+      "upcoming": []
     },
     {
       "number": 9,
@@ -81,167 +89,17 @@
     {
       "number": 10,
       "title": "Endgame",
-      "upcoming": [
-        {
-          "type": "chapter",
-          "number": 50,
-          "title": "The Agents",
-          "sources": [
-            "Agents of S.H.I.E.L.D., Seasons 5–6",
-            "Runaways, Season 3"
-          ]
-        },
-        {
-          "type": "what-if",
-          "title": "What If… The Avengers Assembled in 1602?"
-        },
-        {
-          "type": "chapter",
-          "number": 51,
-          "title": "Messing with the Timeline",
-          "sources": [
-            "Spider-Man: Into the Spider-Verse (2018)",
-            "X-Men: Days of Future Past (2014)"
-          ]
-        },
-        {
-          "type": "what-if",
-          "title": "What If… Zombies?"
-        },
-        {
-          "type": "chapter",
-          "number": 52,
-          "title": "Endgame",
-          "sources": [
-            "Avengers: Endgame (2019)"
-          ]
-        }
-      ]
+      "upcoming": []
     },
     {
       "number": 11,
       "title": "Repercussions",
-      "upcoming": [
-        {
-          "type": "chapter",
-          "number": 53,
-          "title": "West View",
-          "sources": [
-            "WandaVision (2021)"
-          ]
-        },
-        {
-          "type": "chapter",
-          "number": 54,
-          "title": "Soldiers",
-          "sources": [
-            "Shang-Chi and the Legend of the Ten Rings (2021)",
-            "The Falcon and the Winter Soldier (2021)",
-            "Moon Knight (2022)"
-          ]
-        },
-        {
-          "type": "what-if",
-          "title": "What If… The Hulk Fought the Mech Avengers?"
-        },
-        {
-          "type": "chapter",
-          "number": 55,
-          "title": "Vibranium War",
-          "sources": [
-            "Black Panther: Wakanda Forever (2022)",
-            "Ironheart (2025)"
-          ]
-        },
-        {
-          "type": "chapter",
-          "number": 56,
-          "title": "The God Butcher",
-          "sources": [
-            "Thor: Love and Thunder (2022)"
-          ]
-        },
-        {
-          "type": "chapter",
-          "number": 57,
-          "title": "The Emergence",
-          "sources": [
-            "Eternals (2021)"
-          ]
-        },
-        {
-          "type": "what-if",
-          "title": "What If… The Emergence Destroyed the Earth?"
-        },
-        {
-          "type": "chapter",
-          "number": 58,
-          "title": "Streets",
-          "sources": [
-            "Hawkeye (2021)",
-            "Echo (2024)"
-          ]
-        },
-        {
-          "type": "what-if",
-          "title": "What If… 1872?"
-        },
-        {
-          "type": "chapter",
-          "number": 59,
-          "title": "God of Time",
-          "sources": [
-            "Loki, Season 1",
-            "Loki, Season 2"
-          ]
-        }
-      ]
+      "upcoming": []
     },
     {
       "number": 12,
       "title": "Aftermath",
       "upcoming": [
-        {
-          "type": "chapter",
-          "number": 60,
-          "title": "The Time Variance Authority",
-          "sources": [
-            "Deadpool & Wolverine (2024)",
-            "Agents of S.H.I.E.L.D., Season 7"
-          ]
-        },
-        {
-          "type": "chapter",
-          "number": 61,
-          "title": "Spider-Men",
-          "sources": [
-            "Spider-Man: Far From Home (2019)",
-            "Venom: Let There Be Carnage (2021)",
-            "Spider-Man: No Way Home (2021)",
-            "Morbius (2022)",
-            "Venom: The Last Dance (2024)",
-            "Kraven the Hunter (2024)",
-            "Spider-Man: Across the Spider-Verse (2023)"
-          ]
-        },
-        {
-          "type": "chapter",
-          "number": 62,
-          "title": "Marvels",
-          "sources": [
-            "Ms. Marvel (2022)",
-            "The Marvels (2023)"
-          ]
-        },
-        {
-          "type": "chapter",
-          "number": 63,
-          "title": "The Guardians",
-          "sources": [
-            "The Guardians of the Galaxy Holiday Special (2022)",
-            "Guardians of the Galaxy Vol. 3 (2023)"
-          ]
-        },
         {
           "type": "chapter",
           "number": 64,

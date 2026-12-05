@@ -1418,7 +1418,7 @@ Antonia Dreykov, injured when Natasha attacked her father in Budapest. A chip in
 
 ## Hank McCoy
 aliases: Hank McCoy, Beast
-universe: earth-10005, earth-10005-a, earth-10005-b
+universe: earth-10005, earth-10005-a, earth-10005-b, earth-10005-b1
 related: Charles Xavier, X-Men
 The X-Men's brilliant scientist, a mutant with blue fur and enormous strength.
 
@@ -3266,3 +3266,865 @@ aliases: Knull
 universe: earth-688
 related: Symbiotes (Earth-688)
 The god of the dark who made the symbiotes as his army, until they rose against him and locked him away on Klyntar.
+
+## Yo-Yo Rodriguez
+aliases: Yo-Yo, Elena Rodriguez
+universe: earth-616-shield
+related: Mack
+An Inhuman S.H.I.E.L.D. agent who can run anywhere and snap back to where she started in a heartbeat.
+
+## Deke Shaw
+aliases: Deke
+universe: earth-616-shield
+related: Leo Fitz, Jemma Simmons
+A scavenger from the Lighthouse of 2091 who turned out to be Fitz and Simmons's grandson.
+
+## Kasius
+universe: earth-616-shield
+related: Kree
+The Kree aristocrat who ruled the Lighthouse in 2091.
+
+## Enoch
+universe: earth-616-shield
+related: Chronicoms
+A Chronicom, a robot record-keeper, who became Fitz's friend.
+
+## Flint
+universe: earth-616-shield
+An Inhuman boy from the Lighthouse who can move and shape rock.
+
+## Robin Hinton
+aliases: Robin
+universe: earth-616-shield
+An Inhuman who could see the future, like her father.
+
+## Ruby Hale
+aliases: Ruby
+universe: earth-616-shield
+related: General Hale
+General Hale's daughter, raised as Hydra's weapon.
+
+## General Hale
+aliases: Hale
+universe: earth-616-shield
+related: Hydra, Ruby Hale
+A Hydra general who made a deal with the alien Confederacy.
+
+## Sarge
+aliases: Pachakutiq
+universe: earth-616-shield
+related: Izel
+An ancient being who came to Earth wearing Phil Coulson's face and hunted the Shrikes.
+
+## Izel
+universe: earth-616-shield
+related: Shrikes, Monoliths
+A being who could possess any body she touched, and tried to bring her people to Earth.
+
+## Morgan le Fay
+universe: earth-616-shield
+related: Nico Minoru, Darkhold
+An ancient sorceress trapped in the Dark Dimension, who escaped through Nico Minoru.
+
+## Rogers Hood
+aliases: Steve Rogers (1602)
+universe: what-if
+related: Captain Carter
+A Steve Rogers from another universe, thrown back to 1602 by the Time Stone, who lived as an outlaw in Sherwood Forest.
+
+## King Thor
+aliases: Thor (1602)
+universe: what-if
+The proud and angry king of England in the world of 1602.
+
+## Sir Happy Hogan
+aliases: Happy Hogan (1602)
+universe: what-if
+King Thor's head of security in 1602, who turns into a purple Hulk when angry.
+
+## Wanda Merlin
+aliases: Scarlet Witch (1602)
+universe: what-if
+The royal sorceress of 1602, who pulled Captain Carter across the multiverse.
+
+## Miles Morales
+aliases: Miles, Spider-Man (Earth-1610)
+universe: earth-1610
+related: Peter B. Parker, Gwen Stacy (Earth-65)
+A Brooklyn teenager bitten by a spider from Alchemax, who became his world's new Spider-Man.
+
+## Peter B. Parker
+aliases: Peter B.
+universe: earth-1610
+related: Miles Morales
+An older, tired Spider-Man from another universe who was pulled into Miles's world and taught him.
+
+## Gwen Stacy (Earth-65)
+aliases: Spider-Woman, Spider-Gwen, Gwen
+universe: earth-65, earth-1610
+related: Miles Morales
+The Gwen Stacy of a world where she was bitten instead of Peter.
+
+## Kingpin (Earth-1610)
+aliases: Kingpin, Wilson Fisk
+universe: earth-1610
+The crime boss who built a super-collider to bring back his dead wife and son from other universes.
+
+## Aaron Davis
+aliases: Prowler, Uncle Aaron
+universe: earth-1610
+related: Miles Morales
+Miles's uncle, secretly the Kingpin's enforcer, the Prowler.
+
+## Doctor Octopus (Earth-1610)
+aliases: Olivia Octavius, Doc Ock
+universe: earth-1610
+The Alchemax scientist who built the collider.
+
+## Peni Parker (Earth-1610)
+aliases: Peni Parker, SP//dr
+universe: earth-1610
+A girl from the far future who pilots a spider-robot.
+
+## Spider-Ham
+aliases: Peter Porker
+universe: earth-1610
+A cartoon pig bitten by a radioactive spider.
+
+## Jefferson Davis
+universe: earth-1610
+related: Miles Morales
+Miles's father, a New York police officer.
+
+## Kitty Pryde
+aliases: Kitty, Shadowcat
+universe: earth-10005-a
+A mutant who can walk through walls and send a mind back in time.
+
+## Blink
+universe: earth-10005-a
+A mutant who opens portals.
+
+## Warpath
+universe: earth-10005-a
+A mutant who can sense anything coming.
+
+## Iceman (Earth-10005)
+aliases: Bobby Drake, Iceman
+universe: earth-10005
+A mutant who turns himself and everything around him to ice.
+
+## Bishop (Earth-10005)
+aliases: Bishop
+universe: earth-10005-a
+A mutant soldier who absorbs energy and fires it back.
+
+## Rintrah
+universe: what-if
+A sorcerer of Kamar-Taj who saved Peter Parker and Scott Lang from the blast in Wakanda.
+
+## Infinity Hulk
+aliases: Hulk (Zombies)
+universe: what-if
+The Hulk of the zombie world, who absorbed the power of five shattered Infinity Stones.
+
+## Morgan Stark
+aliases: Morgan
+universe: earth-616
+related: Tony Stark, Pepper Potts
+Tony and Pepper's daughter, born after the Snap.
+
+## Blade Knight
+aliases: Blade (Zombies)
+universe: what-if
+related: Khonshu
+Blade, the vampire hunter, in the zombie world, where he became the avatar of the moon god Khonshu.
+
+## Queen of the Dead
+aliases: Wanda (Zombies), Queen of Sokovia, Red Queen
+universe: what-if
+The zombie Wanda Maximoff, who took back her mind and ruled the dead.
+
+## Monica Rambeau
+aliases: Monica
+universe: earth-616
+related: Maria Rambeau, Carol Danvers, S.W.O.R.D.
+Maria Rambeau's daughter, a S.W.O.R.D. captain who gained the power to see and use light after passing through Wanda's Hex.
+
+## Tyler Hayward
+aliases: Hayward
+universe: earth-616
+related: S.W.O.R.D.
+The director of S.W.O.R.D. who rebuilt Vision's body as a weapon.
+
+## White Vision
+universe: earth-616
+related: Vision
+Vision's original body, rebuilt by S.W.O.R.D., who flew away after receiving Vision's memories.
+
+## Tommy Maximoff
+aliases: Tommy
+universe: earth-616
+related: Wanda Maximoff, Billy Maximoff
+One of Wanda's twin sons in Westview, as fast as his uncle.
+
+## Billy Maximoff
+universe: earth-616
+related: Wanda Maximoff, Tommy Maximoff
+One of Wanda's twin sons in Westview, who could hear thoughts.
+
+## John Walker
+aliases: Walker, U.S. Agent
+universe: earth-616
+A decorated soldier named the new Captain America, who lost the title after killing a man with the shield.
+
+## Karli Morgenthau
+aliases: Karli
+universe: earth-616
+related: Flag Smashers
+The leader of the Flag Smashers.
+
+## Lemar Hoskins
+aliases: Battlestar, Lemar
+universe: earth-616
+related: John Walker
+John Walker's partner and best friend.
+
+## Ayo
+universe: earth-616
+related: Dora Milaje, Bucky Barnes
+A warrior of the Dora Milaje who helped Bucky in Wakanda.
+
+## Joaquin Torres
+aliases: Torres
+universe: earth-616
+related: Sam Wilson
+An Air Force officer who flew missions with Sam Wilson.
+
+## Katy
+aliases: Katy Chen
+universe: earth-616
+related: Shang-Chi
+Shang-Chi's best friend in San Francisco.
+
+## Ying Nan
+universe: earth-616
+related: Ta Lo
+Shang-Chi's aunt, who guards the village of Ta Lo.
+
+## Morris
+universe: earth-616
+related: Trevor Slattery
+A faceless, winged hundun from Ta Lo.
+
+## Razor Fist
+universe: earth-616
+related: Ten Rings
+A Ten Rings fighter with a machete for an arm.
+
+## Dweller-in-Darkness
+universe: earth-616
+A soul-eating monster sealed behind a gate near Ta Lo.
+
+## Marc Spector
+aliases: Moon Knight, Marc
+universe: earth-616
+related: Khonshu, Steven Grant, Layla El-Faouly
+A mercenary brought back from death by Khonshu to be his avatar, the Moon Knight.
+
+## Steven Grant
+aliases: Mr. Knight, Steven
+universe: earth-616
+related: Marc Spector
+A gentle gift-shop worker in London who shares a body with Marc Spector.
+
+## Jake Lockley
+aliases: Jake
+universe: earth-616
+related: Marc Spector, Khonshu
+A third person living in Marc Spector's mind.
+
+## Layla El-Faouly
+aliases: Layla, Scarlet Scarab
+universe: earth-616
+related: Marc Spector, Taweret
+Marc's wife, an archaeologist who became the avatar of Taweret.
+
+## Arthur Harrow
+aliases: Harrow
+universe: earth-616
+related: Ammit
+Khonshu's former avatar, who served Ammit.
+
+## Taweret
+universe: earth-616
+A hippopotamus goddess who guides souls through the Egyptian afterlife.
+
+## Ammit
+universe: earth-616
+related: Arthur Harrow
+An Egyptian goddess who wanted to punish people before they committed their crimes.
+
+## The Apex
+aliases: Apex, Apex Hulk
+universe: what-if
+A monster of raw gamma radiation, split from Bruce Banner when he tried to cure himself of the Hulk.
+
+## Mega Hulk
+universe: what-if
+related: The Apex
+The giant Hulk Bruce Banner became to defeat the Apex.
+
+## Namor (Earth-616)
+aliases: Namor, K'uk'ulkan, K’uk’ulkan
+universe: earth-616
+related: Talokan, Namora
+The five-hundred-year-old king of Talokan, the hidden undersea city.
+
+## Namora
+universe: earth-616
+related: Namor
+Namor's cousin, a warrior of Talokan.
+
+## Aneka
+universe: earth-616
+related: Dora Milaje, Okoye
+A warrior of the Dora Milaje who became one of the Midnight Angels.
+
+## Toussaint
+aliases: T'Challa (son)
+universe: earth-616
+related: Nakia, T’Challa
+T'Challa and Nakia's son, raised in secret in Haiti.
+
+## Parker Robbins
+aliases: the Hood, Parker
+universe: earth-616
+related: Mephisto (Earth-616)
+A Chicago thief who made a deal with Mephisto for a magic hooded cloak.
+
+## Zeke Stane
+aliases: Joe McGillicuddy, Zeke
+universe: earth-616
+related: Obadiah Stane
+Obadiah Stane's son, an arms dealer in Chicago.
+
+## Natalie Washington
+aliases: Natalie, N.A.T.A.L.I.E.
+universe: earth-616
+related: Riri Williams
+Riri's best friend, killed in a drive-by shooting, copied by Riri's A.I., and brought back by Mephisto.
+
+## Mephisto (Earth-616)
+aliases: Mephisto
+universe: earth-616
+A smiling devil who makes deals with mortals.
+
+## Ronnie Williams
+aliases: Ronnie
+universe: earth-616
+related: Riri Williams
+Riri's mother.
+
+## Zelma Stanton
+aliases: Zelma
+universe: earth-616
+A young woman in Chicago who once trained at Kamar-Taj.
+
+## Gorr
+aliases: Gorr the God Butcher, God Butcher
+universe: earth-616
+related: Necrosword, Love
+A man whose god let his people die, who took up the Necrosword and swore to kill every god.
+
+## Love
+universe: earth-616
+related: Gorr, Thor
+Gorr's daughter, brought back by Eternity and raised by Thor.
+
+## Hercules
+universe: earth-616
+related: Zeus
+The son of Zeus, sent to find Thor.
+
+## Mighty Thor
+aliases: Jane (Mighty Thor)
+universe: earth-616
+related: Jane Foster, Mjolnir
+Jane Foster, when Mjolnir rebuilt itself in her hand.
+
+## Kro
+universe: earth-616
+related: Deviants
+A Deviant leader who absorbed the powers of the Eternals he killed.
+
+## Pip
+aliases: Pip the Troll
+universe: earth-616
+related: Eros
+Eros's small, cheerful companion.
+
+## Karun
+universe: earth-616
+related: Kingo
+Kingo's valet, who filmed a documentary about him.
+
+## Mysterio (Emergence)
+aliases: Quentin Beck (Emergence)
+universe: what-if
+A Mysterio who took over Stark Industries and ruled the broken Earth with illusions.
+
+## The Eminence
+aliases: Eminence
+universe: what-if
+related: The Watcher
+One of the Watcher's three overseers, with the Incarnate and the Executioner.
+
+## Eleanor Bishop
+aliases: Eleanor
+universe: earth-616
+related: Kate Bishop, Wilson Fisk
+Kate's mother, who ran a security company and secretly worked for Wilson Fisk.
+
+## Jack Duquesne
+aliases: Jack
+universe: earth-616
+related: Eleanor Bishop
+Eleanor Bishop's sword-loving fiancé.
+
+## Lucky the Pizza Dog
+aliases: Lucky
+universe: earth-616
+related: Kate Bishop
+A one-eyed golden retriever who loves pizza.
+
+## Chula
+universe: earth-616
+related: Maya Lopez
+Maya Lopez's grandmother in Tamaha, Oklahoma.
+
+## Biscuits
+universe: earth-616
+related: Maya Lopez
+Maya's cheerful cousin.
+
+## Henry Lopez
+aliases: Henry, Black Crow
+universe: earth-616
+related: Maya Lopez
+Maya's uncle, who runs a roller-skating rink.
+
+## Skully
+universe: earth-616
+related: Maya Lopez, Chula
+Maya's grandfather, who made her prosthetic legs.
+
+## Bonnie
+universe: earth-616
+related: Maya Lopez
+Maya's cousin, who was once her closest friend.
+
+## Zane
+universe: earth-616
+related: Wilson Fisk
+A gangster working for Fisk in Oklahoma.
+
+## Jun-Fan
+universe: what-if
+A boy in the Wild West of 1872 with iron fists.
+
+## The Hood (1872)
+aliases: Xialing (1872)
+universe: what-if
+A cloaked villain of the Wild West, secretly Shang-Chi's sister, Xu Xialing.
+
+## Sylvie
+aliases: Sylvie Laufeydottir
+universe: outside
+related: Loki, He Who Remains
+A variant of Loki, taken by the TVA as a girl, who spent her life running from it and killed He Who Remains.
+
+## Classic Loki
+universe: outside
+related: Loki
+An old Loki variant in the Void, who gave his life to distract Alioth.
+
+## Kid Loki
+universe: outside
+related: Loki
+A young Loki variant who ruled the Void.
+
+## Brad Wolfe
+aliases: X-5, Hunter X-5
+universe: outside
+A TVA hunter who deserted and became a film star in 1977 London.
+
+## Whitney Frost
+aliases: Whitney
+universe: earth-616
+related: Peggy Carter, Zero Matter
+A Hollywood film star and secret genius in 1947 Los Angeles. Zero Matter from another dimension got inside her and let her pull people into darkness, until Peggy Carter and Howard Stark drew it out of her.
+
+## Dottie Underwood
+aliases: Dottie
+universe: earth-616
+related: Peggy Carter, Leviathan
+A cheerful young woman who lived across the hall from Peggy Carter in 1946. She was really a Leviathan assassin, trained since childhood in a Soviet school for girls.
+
+## Johann Fennhoff
+aliases: Dr. Ivchenko, Fennhoff
+universe: earth-616
+related: Peggy Carter, Leviathan, Arnim Zola
+A Leviathan agent who posed as a kindly psychiatrist and could hypnotise people with his voice. He tried to gas Times Square with Howard Stark's Midnight Oil in 1946.
+
+## Daniel Sousa
+aliases: Sousa
+universe: earth-616
+related: Peggy Carter
+An S.S.R. agent who lost a leg in the war. He was the only man in the New York office who treated Peggy Carter as an equal, and later ran the S.S.R. in Los Angeles.
+
+## Jack Thompson
+aliases: Thompson
+universe: earth-616
+related: Peggy Carter, Daniel Sousa
+An arrogant, ambitious S.S.R. agent who took credit for Peggy Carter's work and later ran the New York office.
+
+## Harold Meachum
+aliases: Harold
+universe: earth-616
+related: Danny Rand, The Hand
+Danny Rand's father's business partner. He had Danny's parents killed and was kept alive by the Hand after his own death, until his son Ward shot him.
+
+## Daniel Whitehall
+aliases: Whitehall, Werner Reinhardt
+universe: earth-616
+related: Hydra, Calvin Zabo
+A Hydra scientist captured by Peggy Carter in 1945 who stayed young by cutting apart a woman who never aged. He rebuilt Hydra after S.H.I.E.L.D. fell, until Coulson shot him.
+
+## Calvin Zabo
+aliases: Cal, Calvin, the Doctor
+universe: earth-616
+related: Daisy Johnson, Jiaying
+A brilliant doctor who spent decades searching for his stolen daughter, Daisy Johnson, and turned himself into a monster along the way.
+
+## Bobbi Morse
+aliases: Bobbi, Mockingbird
+universe: earth-616
+related: Lance Hunter, Phil Coulson
+A S.H.I.E.L.D. agent who spent years undercover inside Hydra. She and her ex-husband Lance Hunter were burned on a mission in Russia and had to leave S.H.I.E.L.D.
+
+## Lance Hunter
+aliases: Hunter
+universe: earth-616
+related: Bobbi Morse, Phil Coulson
+A joking English mercenary who joined Coulson's S.H.I.E.L.D. and never stopped arguing with, or loving, his ex-wife Bobbi Morse.
+
+## Harley Keener
+aliases: Harley
+universe: earth-616
+related: Tony Stark
+A clever, lonely boy in Rose Hill, Tennessee, who helped Tony Stark when his house was destroyed and the world thought he was dead.
+
+## Ned Leeds
+aliases: Ned
+universe: earth-616
+related: Peter Parker
+Peter Parker's best friend at school in Queens, who found out Peter was Spider-Man and appointed himself his "guy in the chair".
+
+## Robert Kelly
+aliases: Senator Kelly
+universe: earth-10005-a
+related: Magneto, Mutant Registration Act
+A senator who wanted every mutant in America registered. Magneto turned him into a mutant with his machine, and the change killed him.
+
+## Mr. Paradox
+aliases: Paradox
+universe: outside, earth-10005-b1
+related: Time Variance Authority, Time Ripper, Deadpool
+A smiling, fast-talking TVA officer who tried to destroy Earth-10005 B.1 with the Time Ripper without his superiors knowing, until Hunter B-15 arrested him.
+
+## Cassandra Nova
+aliases: Cassandra
+universe: outside, earth-10005-b1
+related: Charles Xavier, The Void, Alioth
+Charles Xavier's twin sister, with his mind powers and none of his kindness. She ruled the Void under a deal with the TVA, and wanted to destroy every timeline so that only the Void would remain.
+
+## Logan (Deadpool & Wolverine)
+aliases: Logan, Wolverine
+universe: outside, earth-10005-b1
+related: Deadpool, Laura (X-23), Cassandra Nova
+A Wolverine from another universe, called the worst Wolverine in the multiverse because his X-Men died after he walked away from them. Deadpool brought him to the TVA; he helped stop the Time Ripper and stayed on in Wade's world.
+
+## Laura (X-23)
+aliases: Laura, X-23
+universe: outside, earth-10005-b1
+related: Logan (Deadpool & Wolverine), Wolverine
+A young woman made in a laboratory from Logan's blood, with claws in her hands and feet. Pruned to the Void, she joined the resistance against Cassandra Nova and was rescued by the TVA.
+
+## Gambit (Deadpool & Wolverine)
+aliases: Gambit, Remy
+universe: outside
+related: Elektra (Earth-701306), Blade, Laura (X-23)
+A fast-talking Cajun mutant who charges objects with explosive energy. Pruned to the Void, he fought in the resistance against Cassandra Nova.
+
+## Nicepool
+universe: outside
+related: Deadpool, Dogpool
+A very nice Deadpool variant with long hair who led Wade and Logan to the resistance in the Void. Cassandra Nova killed him.
+
+## Dogpool
+universe: outside, earth-10005-b1
+related: Deadpool, Nicepool
+A little dog in a Deadpool mask, another Deadpool from another world, who ended up living with Wade.
+
+## Sibyl
+universe: earth-616-shield
+related: Chronicoms, Nathaniel Malick
+The predicting mind that led the Chronicoms' war against S.H.I.E.L.D. through time. She died when Daisy destroyed the Chronicom fleet.
+
+## Wilfred Malick
+aliases: Freddy, Freddy Malick
+universe: earth-616-shield
+related: Gideon Malick, Nathaniel Malick, Hydra
+A young thief in 1931 New York whom S.H.I.E.L.D. had to save from the Chronicoms, because he would grow into one of the men who built Hydra inside S.H.I.E.L.D.
+
+## Nathaniel Malick
+aliases: Nathaniel
+universe: earth-616-shield
+related: Wilfred Malick, Kora, Daisy Johnson, Sibyl
+Gideon Malick's younger brother, who learned to steal Inhuman powers and joined the Chronicoms. He died when Daisy destroyed their ships.
+
+## Mysterio
+aliases: Quentin Beck, Beck
+universe: earth-616
+related: Peter Parker, E.D.I.T.H., Tony Stark
+A former Stark Industries engineer who faked a hero's story with drones and illusions, took Tony Stark's E.D.I.T.H. glasses from Peter, and with his dying video told the world that Spider-Man was Peter Parker.
+
+## George Stacy (Earth-65)
+aliases: George Stacy, Captain Stacy
+universe: earth-65
+related: Gwen Stacy (Earth-65)
+Gwen's father, a police captain who hunted Spider-Woman, arrested his own daughter, then quit and told her he was proud of her.
+
+## Betty Brant
+aliases: Betty
+universe: earth-616
+related: Ned Leeds, Peter Parker
+A classmate of Peter's who fell for Ned on the school trip to Europe.
+
+## Carnage
+universe: earth-688
+related: Venom (Earth-688), Shriek, Patrick Mulligan
+A serial killer who bit Eddie Brock and bonded with Venom's red offspring. Venom ate both of them in St. Estes Cathedral.
+
+## Shriek
+aliases: Frances Barrison, Frances
+universe: earth-688
+related: Carnage
+Kasady's childhood love from St. Estes, with a scream that could break walls. She died in the bell tower on her wedding day.
+
+## Patrick Mulligan
+aliases: Mulligan, Detective Mulligan
+universe: earth-688
+related: Carnage, Imperium
+A tired, honest detective who survived Carnage, was bonded with a symbiote at Imperium, and was eaten by a Xenophage.
+
+## Mrs. Chen
+universe: earth-688
+related: Venom (Earth-688)
+The owner of the corner shop near Eddie Brock's apartment, who kept Venom's secret and once danced with him in Las Vegas.
+
+## Rex Strickland
+aliases: Strickland, General Strickland
+universe: earth-688
+related: Imperium, Venom (Earth-688)
+The general who ran Imperium, the secret base studying symbiotes near Area 51. He died blowing up the last Xenophages.
+
+## Michael Morbius
+aliases: Morbius, Michael
+universe: earth-688
+related: Milo, Martine Bancroft, Emil Nicholas
+A brilliant scientist dying of a blood disease who cured himself with vampire bat blood and became a vampire.
+
+## Milo
+aliases: Lucien
+universe: earth-688
+related: Michael Morbius
+Michael Morbius's surrogate brother from the hospital in Greece, who stole the cure, loved being a vampire, and died in Michael's arms.
+
+## Martine Bancroft
+aliases: Martine
+universe: earth-688
+related: Michael Morbius
+Michael Morbius's colleague and love. Milo killed her, and a drop of Michael's blood brought her back.
+
+## Emil Nicholas
+aliases: Dr. Nicholas, Nicholas
+universe: earth-688
+related: Michael Morbius, Milo
+The hospital director in Greece who raised Michael and Milo. Milo killed him.
+
+## Nikolai Kravinoff
+aliases: Nikolai
+universe: earth-688
+related: Kraven (Earth-688), Dmitri Kravinoff
+Kraven's father, a cold crime lord who raised his sons to be predators. He was killed by a bear after his son took his bullets.
+
+## Dmitri Kravinoff
+aliases: Dmitri
+universe: earth-688
+related: Kraven (Earth-688), Nikolai Kravinoff
+Kraven's gentle younger half-brother, who later took over their father's empire and gained the power to change his face.
+
+## Rhino
+aliases: Aleksei Sytsevich, Aleksei
+universe: earth-688
+related: Kraven (Earth-688), Dmitri Kravinoff
+A gangster changed by an experiment into a rhinoceros-like brute. Kraven killed him.
+
+## The Foreigner
+aliases: Foreigner
+universe: earth-688
+related: Rhino, Kraven (Earth-688)
+An assassin who hypnotised people with his eyes. Calypso shot him with a crossbow.
+
+## Miguel O'Hara
+aliases: Spider-Man 2099, Miguel
+universe: earth-1610, earth-65
+related: Spider-Society, Jessica Drew, Miles Morales
+The Spider-Man of the year 2099, leader of the Spider-Society, who believes the canon events must never be broken.
+
+## Jessica Drew
+aliases: Spider-Woman (Jessica Drew)
+universe: earth-65, earth-1610
+related: Miguel O'Hara, Spider-Society
+A motorcycle-riding Spider-Woman from another world and a leader of the Spider-Society.
+
+## Pavitr Prabhakar
+aliases: Pavitr
+universe: earth-1610
+related: Miles Morales, Spider-Society
+The cheerful Spider-Man of Mumbattan, Earth-50101.
+
+## Hobie Brown
+aliases: Spider-Punk, Hobie
+universe: earth-1610, earth-65
+related: Miles Morales, Gwen Stacy (Earth-65)
+A punk Spider-Man from London who hates rules and helped Miles escape the Spider-Society.
+
+## The Spot
+aliases: Spot, Jonathan Ohnn
+universe: earth-1610
+related: Miles Morales
+An Alchemax scientist turned into a man of portals by the collider's explosion, who blames Miles for ruining his life.
+
+## Mayday Parker
+aliases: Mayday
+universe: earth-1610
+related: Peter B. Parker
+Peter B. Parker's baby daughter, who has spider powers of her own.
+
+## Margo Kess
+aliases: Spider-Byte, Margo
+universe: earth-65
+related: Gwen Stacy (Earth-65), Spider-Society
+A Spider-Woman who can hack the Spider-Society's computers.
+
+## Spider-Man Noir
+aliases: Noir
+universe: earth-1610
+related: Miles Morales, Earth-90214
+A grim Spider-Man from a black-and-white world of the 1930s who talks like an old detective film. He fought beside Miles at the collider. He is not the Ben Reilly of Earth-TRN1832.
+
+## Bruno Carrelli
+aliases: Bruno
+universe: earth-616
+related: Kamala Khan
+Kamala Khan's best friend in Jersey City, who can build anything, helped her train, and found the mutation in her genes.
+
+## Nakia Bahadir
+universe: earth-616
+related: Kamala Khan
+Kamala's fierce friend who ran for the board of their mosque.
+
+## Muneeba Khan
+aliases: Muneeba
+universe: earth-616
+related: Kamala Khan, Yusuf Khan, Sana
+Kamala's strict, loving mother, who made her daughter's Ms. Marvel costume.
+
+## Yusuf Khan
+aliases: Yusuf
+universe: earth-616
+related: Kamala Khan, Muneeba Khan
+Kamala's gentle, joking father, who told her that her name means "marvel".
+
+## Aamir Khan
+aliases: Aamir
+universe: earth-616
+related: Kamala Khan
+Kamala's older brother, who married Tyesha.
+
+## Zoe Zimmer
+aliases: Zoe
+universe: earth-616
+related: Kamala Khan
+A popular girl at Kamala's school whom Kamala saved at AvengerCon, and who later helped hide Kamran.
+
+## Kareem
+universe: earth-616
+related: Red Daggers, Kamala Khan, Kamran
+A young Red Dagger in Karachi who first fought Kamala and then became her friend.
+
+## Waleed
+universe: earth-616
+related: Red Daggers, Najma
+The kind, tired leader of the Red Daggers, killed by Najma at the Karachi railway station.
+
+## Sadie Deever
+aliases: Deever, Agent Deever
+universe: earth-616
+related: Department of Damage Control, Kamala Khan
+A Damage Control agent who hunted Kamala and Kamran through Jersey City and was taken off the case.
+
+## Dar-Benn
+universe: earth-616
+related: Kree, Carol Danvers, Quantum Band, Hala
+The Kree leader who rose after the civil war, carried Ronan's Universal Weapon, and tried to save Hala by stealing air, water and light from the places Carol loved. Two Quantum Bands burned her away.
+
+## Prince Yan
+aliases: Yan
+universe: earth-616
+related: Carol Danvers, Aladna
+The prince of the singing water world Aladna, and Carol Danvers's husband by a marriage made for peace.
+
+## Binary (Earth-10005)
+aliases: Binary, Maria Rambeau (Earth-10005)
+universe: earth-10005-b1
+related: Monica Rambeau, Hank McCoy
+The Maria Rambeau of another world, a superhero called Binary, who found Monica when she came through the tear.
+
+## Goose
+universe: earth-616
+related: Carol Danvers, Nick Fury
+Carol Danvers's flerken, an alien that looks like a cat. She took Nick Fury's eye in 1995, and her kittens later swallowed the whole crew of S.A.B.E.R. to save them.
+
+## Cosmo
+universe: earth-616
+related: Kraglin, Guardians of the Galaxy
+A Soviet space dog sent into orbit long ago who came back with powers of the mind, and joined the Guardians on Knowhere.
+
+## Theel
+universe: earth-616
+related: High Evolutionary
+One of the High Evolutionary's servants, who took Rocket's file to Counter-Earth. Gamora shot him.
+
+## Phyla
+universe: earth-616
+related: Rocket, Guardians of the Galaxy
+A girl rescued from the High Evolutionary's cages, with powers of her own, who joined Rocket's new Guardians.
+
+## Blurp
+universe: earth-616
+related: Rocket, Guardians of the Galaxy
+A little furry creature who joined Rocket's new Guardians of the Galaxy.

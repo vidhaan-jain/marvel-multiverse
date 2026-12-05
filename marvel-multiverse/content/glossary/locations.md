@@ -431,3 +431,122 @@ The symbiotes' world, where they imprisoned Knull.
 universe: earth-616
 related: Soul Stone, Red Skull
 A dark planet where the Soul Stone is kept, guarded by the Red Skull. The Stone can only be taken by sacrificing someone you love.
+
+## The Garden
+aliases: Garden
+universe: earth-616
+related: Thanos
+The quiet farm planet where Thanos went to rest after the Snap, and where Thor killed him.
+
+## Westview
+aliases: Westview Hex, the Hex
+universe: earth-616
+related: Wanda Maximoff
+A small town in New Jersey that Wanda turned into a television show.
+
+## Omnipotence City
+universe: earth-616
+related: Zeus
+A golden palace where the gods of every world meet.
+
+## Earth-42
+universe: earth-1610
+related: Miles Morales
+The world the spider that bit Miles came from, where there is no Spider-Man and its own Miles Morales became the Prowler.
+
+## The Spider-Verse
+aliases: Spider-Verse
+kind: dimension
+universe: earth-1610, earth-65
+related: Spider-Society, Miguel O'Hara, Miles Morales, Gwen Stacy (Earth-65)
+The great web of universes that each have their own Spider-Person. Miles Morales's Earth-1610 and Gwen Stacy's Earth-65 are two of its worlds, linked by the Spider-Society's watches and the holes left by the Kingpin's collider.
+
+## Earth-50101
+aliases: Mumbattan
+kind: place
+universe: earth-1610
+related: Pavitr Prabhakar, The Spot
+A world where Mumbai and Manhattan grew into one city, Mumbattan, home of Spider-Man Pavitr Prabhakar. Miles saved Inspector Singh there and broke a canon event.
+
+## Earth-928
+aliases: Nueva York
+kind: place
+universe: earth-1610, earth-65
+related: Miguel O'Hara, Spider-Society
+The world of the year 2099, where the Spider-Society has its headquarters in the shining city of Nueva York.
+
+## Earth-138
+kind: place
+universe: earth-1610
+related: Hobie Brown
+Hobie Brown's world, a punk London where Spider-Punk fights against the people in charge.
+
+## Peter B. Parker's world
+aliases: Earth-616B
+kind: place
+universe: earth-1610
+related: Peter B. Parker, Mayday Parker
+The world of the tired, older Peter Parker who taught Miles to swing, now a father with his wife Mary Jane and their daughter Mayday.
+
+## Earth-14512
+kind: place
+universe: earth-1610
+related: Peni Parker (Earth-1610)
+Peni Parker's world of the far future, where she pilots the spider-robot SP//dr.
+
+## Earth-8311
+kind: place
+universe: earth-1610
+related: Spider-Ham
+A cartoon world where everyone is an animal, home of Peter Porker, Spider-Ham.
+
+## Earth-90214
+kind: place
+universe: earth-1610
+related: Spider-Man Noir
+A black-and-white world of the 1930s, home of the Spider-Man Noir who fought beside Miles. He is not the Ben Reilly of Earth-TRN1832.
+
+## Hala
+kind: place
+universe: earth-616
+related: Kree, Supreme Intelligence, Dar-Benn
+The home world of the Kree, torn by civil war after Carol destroyed the Supreme Intelligence, until she relit its sun.
+
+## Tarnax
+kind: place
+universe: earth-616
+related: Skrulls, Carol Danvers
+A Skrull refugee colony Carol helped build. Dar-Benn stole its air.
+
+## Aladna
+kind: place
+universe: earth-616
+related: Prince Yan, Carol Danvers
+A water planet where people sing instead of speaking. Dar-Benn stole its water.
+
+## S.A.B.E.R.
+aliases: SABER, S.A.B.E.R
+kind: place
+universe: earth-616
+related: Nick Fury
+Nick Fury's space station high above the Earth.
+
+## Counter-Earth
+kind: place
+universe: earth-616
+related: High Evolutionary
+The High Evolutionary's copy of Earth, peopled by gentle animal-people. He destroyed it when it was not perfect.
+
+## The Arête
+aliases: Arête
+kind: place
+universe: earth-616
+related: High Evolutionary, Rocket
+The High Evolutionary's great ship and laboratory, where Rocket was made and where the Guardians rescued the last of his experiments.
+
+## OrgoCorp headquarters
+aliases: OrgoCorp
+kind: place
+universe: earth-616
+related: High Evolutionary
+A living building of flesh and bone in space, the headquarters of the High Evolutionary's company.

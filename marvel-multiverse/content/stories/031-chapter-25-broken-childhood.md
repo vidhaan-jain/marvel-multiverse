@@ -5,7 +5,7 @@ title: Broken Childhood
 part: 5
 time: 1996
 universe: Earth-616 and Earth-26320
-source: Blade (1998); Guardians of the Galaxy (2014); Echo (2024); Iron Man 3 (2013)
+source: Blade (1998); Blade II (2002); Guardians of the Galaxy (2014); Echo (2024); Iron Man 3 (2013)
 ---
 
 ::: earth-616
@@ -26,19 +26,65 @@ The crash was terrifying. Metal screamed against rock and ice. Danny woke up alo
 
 ::: earth-26320
 
-Far away, on a different Earth known as Earth-26320, the night itself was learning to fight back. In 1998, a half-vampire hunter named Blade moved like a shadow through the rain-slicked streets. He was tall and powerfully built, with dark skin that gleamed under flickering streetlights, sharp, intense features, and a long black leather coat that billowed behind him like a cape of darkness. His eyes burned with quiet, unyielding rage, and his twin swords rested at his sides, ready to flash out at a moment’s notice. For years he had hunted the vampires who preyed on the innocent, a lone warrior standing between humanity and the creatures that hid in the dark.
+Far away, on a different Earth known as Earth-26320, the night itself was learning to fight back.
 
-That year he faced his greatest enemy yet — Deacon Frost, a ruthless vampire lord with pale, almost ghostly skin, ice-cold blue eyes that held no mercy, and an army of followers who dreamed of a new age ruled by blood. The battle was fierce and bloody, fought in the hidden underbelly of the city where humans never dared to look. Blade stood alone against the horde, his swords singing through the air, his face set in grim determination. The night belonged to him, and he would never stop fighting.
+Years before, in 1967, a pregnant woman had been attacked by a vampire. She died in hospital, and the doctors saved her baby. The vampire's bite had changed him before he was born. He grew up half human and half vampire. He was strong and fast like a vampire, he healed like one, and he needed blood like one. But the sunlight did not burn him, and garlic and silver did not hurt him. The vampires called him the Daywalker. He called himself Blade.
+
+In 1998, Blade moved like a shadow through the rain-slicked streets. He was tall and powerfully built, with dark skin, sharp, intense features, and a long black leather coat. His eyes burned with quiet, unyielding rage, and he carried a sword on his back, and a belt of silver stakes and blades. For years he had hunted the vampires who preyed on the innocent, a lone warrior standing between humanity and the creatures that hid in the dark. Beside him was the only friend he had, an old man called Whistler, who had found him on the streets as a teenager, feeding on people, and taught him to control his thirst. Whistler built his weapons and made the serum Blade injected every day to hold back his hunger for blood.
+
+The vampires lived hidden among humans. They had their own banks and clubs and lawyers, and the police on their side. They were ruled by a council of old pure-blood vampires, born vampires, who believed the vampires should stay hidden and live quietly in the shadows.
+
+That year, Blade raided a vampire nightclub hidden behind a meat warehouse. At midnight, the sprinklers in the ceiling sprayed the dancers with blood, and the vampires went wild. Blade walked in and killed them all. One of them, a fat, sneering vampire named Quinn, he pinned to a wall and set on fire, and Quinn escaped. Quinn worked for a vampire named Deacon Frost.
+
+Frost was not a pure-blood. He had been human once, and had been turned. He was young and ambitious and handsome, with pale skin and cold eyes, and he despised the old pure-bloods for hiding. He believed vampires should rule the world, and that humans were just food.
+
+Quinn, burned and furious, attacked a hospital, where a blood specialist, Dr. Karen Jenson, was examining him, and bit her. Blade saved her and took her to Whistler's hideout. She was turning into a vampire herself. Whistler wanted to kill her before she turned. Blade would not let him. Karen, being a doctor, started working on a cure, using Blade's own blood, and on a weapon: an anticoagulant, a chemical that made vampire blood explode. She also found that the serum Blade used was starting to stop working.
+
+Frost, meanwhile, had found an old book, a sacred vampire text that had been kept hidden for centuries. It spoke of a blood god, La Magra, who could be woken with the right ritual. Whoever did it would gain the god's power and become unstoppable. The ritual needed the blood of twelve pure-blood vampires. And it needed the blood of the Daywalker.
+
+Frost kidnapped the pure-blood elders, and killed their leader, Dragonetti, by dragging him out into the sunrise. He sent his people after Blade. They attacked Whistler's hideout while Blade was away, and when Blade got back, Whistler lay dying, and had been bitten. Whistler asked Blade for a gun, so that he would not turn. Blade gave it to him and walked out. He heard the shot.
+
+Frost had taken Karen. And Frost had something else. Blade's mother, Vanessa, was alive. It was Frost who had bitten her, the night Blade was born, and he had turned her into a vampire and kept her ever since. She was one of his followers now.
+
+Blade went to Frost's temple, a great hall full of vampires, to save Karen. His mother met him there and stabbed him. Frost's people hung Blade up, and drained his blood for the ritual. The twelve elders were placed in the temple, and Frost stood in the middle of it all, and the ritual began. Frost's body filled with the power of La Magra.
+
+Karen escaped from the pit where she had been thrown, and found Blade, and let him drink her blood to give him his strength back. Blade got up. He killed his mother. He fought Frost, sword against sword. Frost was a god now. He could not be cut or wounded. Every time Blade sliced him in half, he poured back together again. Blade took Karen's anticoagulant syringes and drove them into Frost's body, one after another. Frost swelled and burst.
+
+Karen offered Blade a cure, a way to become fully human. Blade said no. He said he needed what he was to keep fighting. Instead, she made him a better serum.
+
+Not long afterwards, in Moscow, a vampire stepped out of a nightclub into the snow, and Blade came down from above with his sword. The night belonged to him, and he would never stop fighting.
 
 ![](images/art/chapter-25-broken-childhood-a.svg "w=100 center")
 
-2 years later, a new and terrible kind of creature had begun appearing across Europe. They were called Reapers. They were faster, stronger, and hungrier than any vampire the world had ever known. Unlike ordinary vampires, the Reapers fed on both humans and vampires alike. To most people it looked like a deadly mutation — a new strain of the vampire virus that had spiraled out of control.
+Two years later, Blade found Whistler.
 
-The Reapers spread quickly. For the first time in thousands of years, the ancient vampire elders faced the real possibility of extinction. In their desperation, they turned to the one man they both feared and respected more than any other — Blade.
+The vampires had not let Whistler die. Before he could shoot himself, they had taken him away and turned him, and kept him for two years in a tank in Eastern Europe. Blade tracked him down and pulled him out, and gave him a cure, and held him while it worked. Whistler came back to himself, slowly. A young mechanic named Scud, who had been working with Blade while Whistler was away, did not trust him. He was not sure Whistler was human again.
 
-An ancient pure-blood vampire named Eli Damaskinos led the elders. He had lived for thousands of years and looked every grim day of it. He offered Blade a deal: join forces with a special unit of vampire warriors called the Bloodpack — soldiers who had originally been trained to hunt Blade himself — and help destroy the Reapers together. Blade accepted.
+That year, a new and terrible kind of creature had begun appearing across Europe. They were called Reapers. They were faster, stronger and hungrier than any vampire the world had ever known. Their jaws split open into great mouths with tongues like hooks, and they fed on humans and vampires alike, and anyone they bit became a Reaper too. To most people it looked like a deadly disease, a new kind of vampirism that had spun out of control.
 
-Together they hunted the Reapers through the dark, twisting sewers of Prague. But somewhere deep in those tunnels, the Bloodpack turned on him. They overpowered Blade, captured him, and dragged him straight back to Damaskinos’ hidden compound — exactly where the old vampire had wanted him from the very beginning.There, the truth finally came out. The Reapers were not a natural mutation. They had been deliberately engineered. Damaskinos had been trying for years to create a new kind of vampire — one that could walk in sunlight, resist silver and garlic, and never have to hide again. He had even tested his experiments on his own son, a man named Nomak, turning the boy into the very first Reaper The process still wasn’t perfect. But Blade was already everything Damaskinos dreamed of creating. With enough of Blade’s blood, the new bloodline would be complete. In the chaos that followed, Nomak finally turned on his father. Damaskinos paid the price for what he had done. But Nomak was not finished. He wanted every last trace of his father’s bloodline destroyed — including his own sister, Nyssa, the one member of the Bloodpack who had ever shown Blade any kindness. When Nomak came for her, Blade stepped in. He ran Nomak through with his own sword. The bloodline that was supposed to change the world ended that night on the cold floor of Damaskinos’ compound. Blade walked away into the shadows once more — the Daywalker, the hunter who stood alone between humanity and the darkness.
+The Reapers spread quickly. For the first time in thousands of years, the old vampire lords faced the real possibility of extinction. In their desperation, they turned to the one man they both feared and respected more than any other: Blade.
+
+Two vampire envoys came to his hideout to ask for a truce. One of them was a young woman named Nyssa. The other was Asad. They took Blade to their master, an ancient pure-blood vampire named Eli Damaskinos, who had lived for thousands of years and looked every grim day of it. He offered Blade a deal. Blade would join forces with a special unit of vampire warriors called the Bloodpack, who had spent two years training for one purpose, to hunt and kill Blade himself, and together they would destroy the Reapers. Blade accepted.
+
+The Bloodpack did not like him. Their leader, Reinhardt, a big, sneering vampire, hated him most of all. Blade put a small bomb on the back of Reinhardt's head, and told him he would set it off if Reinhardt caused trouble.
+
+Together they hunted the Reapers through a vampire nightclub in Prague, where the Reapers attacked, and then down into the dark, twisting sewers beneath the city, where the Reapers made their nest. The Reapers' leader was a pale, bald, scarred man named Jared Nomak, who could fight even Blade to a standstill. In the tunnels, Blade and Nyssa discovered that the Reapers could not be harmed by silver or garlic, but they were weak in one place: in the side of the chest, where their hearts were covered only by a thin layer of bone. And they could still be killed by sunlight. Most of the Bloodpack were killed in the sewers, eaten by the Reapers. Blade saved Nyssa, and let her drink his blood to stay alive. She was beginning to trust him.
+
+Nyssa captured a Reaper and examined it. She found that the Reapers were not a natural disease at all. They had been made. And when Blade and Nyssa went to Damaskinos to tell him, they discovered that it was Damaskinos who had made them. He had been trying for years to create a new kind of vampire, one that could walk in sunlight and resist silver and garlic and never have to hide again. He had tested it on his own son. Nomak was the first Reaper. Nyssa, Nomak's sister, had never known.
+
+Damaskinos had made the Reapers to be his army, and they had escaped his control. But Blade was already everything Damaskinos dreamed of creating. With enough of Blade's blood, the new bloodline would be complete. The whole truce had been a trap to bring Blade to him.
+
+And Whistler had never been the one to watch. Scud, the cheerful young mechanic, worked for Damaskinos. He had been spying on Blade the whole time. Blade had already guessed, and had swapped the batteries in Scud's bombs, and when Scud tried to blow him up, nothing happened.
+
+The Bloodpack turned on Blade. They captured him and dragged him back to Damaskinos's hidden compound, and strapped him into a machine that would drain all his blood. Whistler escaped and got to him, and Blade, nearly dead, crawled into a pool of blood in the compound and drank from it, and came out stronger than ever. He fought his way through the vampires. He fought Reinhardt and cut him in half, from the top of his head down.
+
+In the chaos, Nomak came for his father. Damaskinos tried to talk to him, to explain. Nomak bit him, and Damaskinos died. Then Nomak went looking for his sister. Nomak bit her too.
+
+Blade stepped in. He fought Nomak alone, hand to hand. Nomak was faster and stronger, and he beat him. Then Blade found the weak spot in his chest and drove his sword into it. Nomak looked at Blade, and took the sword in both hands and pushed it deeper, and died.
+
+Nyssa was dying from the bite. She was turning into a Reaper. She asked Blade to take her outside to see the sunrise before she died. He carried her out, and held her while the sun came up over the city, and she burned away in his arms.
+
+Blade went back to his work, the Daywalker, the hunter who stood alone between humanity and the darkness.
 
 :::
 

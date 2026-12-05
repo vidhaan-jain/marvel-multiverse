@@ -59,6 +59,8 @@
 - [ ] The Gifted, Seasons 1–2 (Earth-10005, 2017) | chapter: 46 | check: Sentinel Services, Reeva
 - [ ] Runaways, Season 2 (Earth-616 S) | chapter: 48 | check: Runaways
 - [ ] Thanos wipes out half of Xandar and takes the Power Stone, then heads for the Tesseract | chapter: 48 | check: Xandar, Power Stone
+- [ ] Avengers: Endgame opening: Clint's family, Carol rescues Tony and Nebula, Thor kills Thanos on the Garden | chapter: 50 | check: I went for the head
+- [ ] Marvel Zombies (2025): Kamala, the Queen of the Dead, the Infinity Hulk (draft kept in drafts/held-for-later) | chapter: 65 | check: Queen of the Dead
 - [ ] Thor: Ragnarok mid-credits scene: Thanos's ship finds the Asgardian ship | chapter: 49 | check: Sanctuary
 - [ ] Ant-Man and the Wasp mid-credits scene: Scott in the Quantum Realm when the Snap happens | chapter: 49 | check: Quantum Realm
 - [ ] Deadpool & Wolverine: Vanessa leaves Wade; Happy Hogan turns him down for the Avengers (2018) | chapter: 47 | check: Happy Hogan
