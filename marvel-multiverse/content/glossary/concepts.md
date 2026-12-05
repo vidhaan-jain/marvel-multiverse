@@ -82,3 +82,9 @@ Buildings swapping with buildings from other eras across Manhattan.
 aliases: Hellfire Gala
 universe: rivals
 Krakoa’s great party, attacked by Ultron.
+
+## The Snap
+aliases: Snap, the Decimation
+universe: earth-616
+related: Thanos, Infinity Gauntlet
+The moment Thanos snapped his fingers with all six Infinity Stones and turned half of all life in the universe to dust.

@@ -18,15 +18,23 @@ The bus delivered him straight into the waiting hands of the Collector, who clai
 
 Wade knew perfectly well that the Collector was not doing this out of the kindness of his shriveled old heart. But if he told himself it was a rescue mission, it was fine. Probably.
 
-So off he went. He knocked out Psylocke and dragged her aboard. He scooped up a frog carrying a tiny thunder hammer, a dog in a spacesuit, a werewolf Captain America and a giant red Tyrannosaurus. He grabbed the Darkhold, a couple of cosmic cubes and a handful of Infinity Stones like they were candy. And then, on a sunny beach, he grabbed Jeff the Land Shark.
+So off he went. His first catch was a telepathic ninja called Psylocke. Wade opened a portal with a borrowed sling ring, knocked her out cold before she could draw her psychic blade, and dragged her aboard, and only just escaped her pet wolf.
+
+After that, it got easier. He scooped up a frog carrying a tiny thunder hammer. He scooped up a dog in a spacesuit, a werewolf Captain America and a giant red Tyrannosaurus. He grabbed the Darkhold, a couple of cosmic cubes and a handful of Infinity Stones like they were sweets in a shop. And then, on a sunny beach, he grabbed Jeff the Land Shark in the middle of a frolic.
 
 Jeff did not bite him. Jeff *licked* him.
 
 The first rule of being a mercenary is never to bond with the target. Wade broke it in about half a second.
 
-What followed was the greatest road trip in the history of the multiverse. Wrestling matches. A cosmic casino. A mysterious mirror that turned them both into gods, until they got bored with omnipotence and handed it back. Then Wade fought his way into a Brood hive, saved Jeff, and bagged the Brood queen herself, but Jeff was badly hurt. The Collector could heal him. The price was every memory Jeff had of Wade.
+What followed was the greatest road trip in the history of the multiverse.
 
-Wade hugged his squishy little friend one last time, and got back on his bus, alone.
+They went wrestling at the Black Hand of God, a ring where the fighters were aliens and the crowd was worse. They spent a long, loud stint at the Profiteers' Casino Cosmico, where Jeff turned out to be very lucky and Wade turned out not to be. They found a strange mirror swirling with a black vortex, looked into it, unlocked their full cosmic potential, and became gods. After a while they got bored with being all-powerful, and handed it back.
+
+Then the trip went wrong. The Brood, the insect-like aliens that lay their eggs inside living things, took Jeff. Wade fought his way into the heart of their hive, through tunnel after tunnel of screeching monsters. He got Jeff out, and he bagged the Brood Queen herself on the way. But Jeff was badly hurt, and badly frightened, and he would not stop shaking.
+
+The Collector could heal him. The price was that wiping away the trauma would also wipe away every memory Jeff had of Wade.
+
+Wade hugged his squishy little friend one last time, and got back on his bus alone, telling himself Jeff was better off without him. After that, he decided, he would not let feelings get in the way of the job anymore.
 
 ## The real monster
 

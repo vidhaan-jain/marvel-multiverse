@@ -138,4 +138,8 @@ She had become something far greater.
 
 A cosmic entity.
 
+When the dust settled, nobody was watching the ruins of the Weapon X base at Alkali Lake. A few weeks later, men in plain dark suits walked through its empty corridors. They knew exactly what they were looking for. From a sealed cold-storage room they took a single vial of blood, labelled with the code name of the program's most famous prisoner, and placed it carefully in a briefcase.
+
+The case bore the name of the company that had sent them: Essex Corp. Logan's blood was leaving the facility without him, and no one who had known him would ever learn where it went.
+
 :::

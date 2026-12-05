@@ -415,3 +415,19 @@ The realm only cosmic beings can walk.
 ## White Hot Room
 universe: rivals
 The place of pure light where the Phoenix is reborn.
+
+## Attilan
+universe: earth-616-shield
+related: Inhumans, Black Bolt
+The hidden city of the Inhumans on the far side of the Moon.
+
+## Klyntar (Earth-688)
+aliases: Klyntar
+universe: earth-688
+related: Knull (Earth-688)
+The symbiotes' world, where they imprisoned Knull.
+
+## Vormir
+universe: earth-616
+related: Soul Stone, Red Skull
+A dark planet where the Soul Stone is kept, guarded by the Red Skull. The Stone can only be taken by sacrificing someone you love.

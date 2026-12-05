@@ -459,3 +459,76 @@ Fanatics who follow Magneto, even after his death.
 universe: earth-92131
 members: Bastion (creator), Bolivar Trask (Earth-92131) (turned into one)
 Humans turned into living Sentinels by Bastion.
+
+## Pride
+universe: earth-616-shield
+related: Jonah
+members: Geoffrey Wilder, Catherine Wilder, Robert Minoru, Tina Minoru, Leslie Dean, Frank Dean, Victor Stein, Janet Stein, Dale Yorkes, Stacey Yorkes
+A charity run by six rich Los Angeles families, secretly serving Jonah.
+
+## Runaways
+universe: earth-616-shield
+members: Alex Wilder, Nico Minoru, Karolina Dean, Gert Yorkes, Chase Stein, Molly Hernandez, Old Lace
+The children of Pride, who ran away after learning their parents' secret.
+
+## Mutant Underground
+aliases: Underground
+universe: earth-10005
+members: Lorna Dane (Earth-10005), Marcos Diaz, Clarice Fong, John Proudstar, Reed Strucker, Caitlin Strucker, Lauren Strucker, Andy Strucker
+Mutants hiding and helping each other after the X-Men vanished.
+
+## Sentinel Services
+universe: earth-10005
+members: Jace Turner
+The government force that hunted mutants after the X-Men vanished.
+
+## Frost sisters
+universe: earth-10005
+members: Esme Frost, Sophie Frost, Phoebe Frost
+Three telepathic sisters, clones grown as weapons.
+
+## Inner Circle (Earth-10005)
+aliases: Hellfire Club, Inner Circle
+universe: earth-10005
+members: Reeva Payge (leader), Frost sisters, Andy Strucker, Lorna Dane (Earth-10005)
+The Hellfire Club's leaders, fighting for a mutant homeland.
+
+## Purifiers
+universe: earth-10005
+members: Jace Turner
+A violent anti-mutant group.
+
+## X-Force
+universe: earth-10005-b
+related: Deadpool
+members: Deadpool, Domino, Cable (Earth-10005 B), Bedlam, Shatterstar, Zeitgeist, the Vanisher, Peter
+The team Deadpool put together to save Russell Collins.
+
+## Jabari
+universe: earth-616
+members: M'Baku (leader)
+The mountain tribe of Wakanda, who turned away from its technology.
+
+## IGH
+universe: earth-616
+members: Karl Malus
+A company that secretly experimented on people, including Jessica Jones and her mother.
+
+## Life Foundation
+universe: earth-688
+members: Carlton Drake (head), Dora Skirth
+A company that brought symbiotes to Earth and tested them on people.
+
+## Church of Gibborim
+universe: earth-616-shield
+related: Jonah, Pride
+members: Leslie Dean (leader), Jonah (founder)
+A church in Los Angeles founded by Jonah, which chose the Pride's sacrifices.
+
+## Symbiotes (Earth-688)
+aliases: symbiotes, symbiote
+universe: earth-688
+kind: species
+related: Knull (Earth-688)
+members: Venom (Earth-688), Riot
+Living creatures of black goo made by Knull, which must bond with a host to survive.

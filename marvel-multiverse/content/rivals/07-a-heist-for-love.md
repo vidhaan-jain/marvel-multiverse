@@ -62,7 +62,19 @@ She blasted the Master of Magnetism clean off his feet and went after her husban
 
 Meanwhile, the Elders had a problem of their own: who would rule their new shared realm? Naturally, they settled it with a game.
 
-The Collector and the Grandmaster built lifelike copies of champions from across reality and hurled them into battle. A werewolf Captain America. Angela. A young Tony Stark in his clunky first armor. An Emma Frost who won her round by simply paying Tony to leave. An octopus Namor. Moon Knight. A Lady Loki. The Human Torch.
+Not every Elder wanted to play. The Gardener only wanted to tend his flowers, and the Contemplator only wanted to think. But the Collector was eager, and the Grandmaster had never once in his life turned down a game.
+
+The rules were simple. Each Elder would build lifelike copies of champions from any reality and send them onto the board one at a time, to duel until only one was left standing. The winner would rule the new shared realm, and take one treasure of his choosing from the loser's collection.
+
+The Collector went first. Out of the mist stepped a Captain America who was also a werewolf, snarling behind his shield. The Grandmaster answered with Angela, the warrior of Heaven, and she dropped the wolf with one thrust of her spear.
+
+The Collector smiled and played a young Tony Stark, sweating inside his first clunky iron suit, the one he had built in a cave. Tony shattered Angela's spear and knocked her off the board.
+
+So the Grandmaster played Emma Frost. She did not even use her powers. She looked young Tony up and down, named a price, and paid it, and he walked off the board with a grin on his face.
+
+The Collector fielded an octopus-like Namor, all tentacles and crown, and Namor promised Emma a throne of her own beneath the sea. Emma switched sides on the spot.
+
+The Grandmaster sent in Moon Knight, and Moon Knight knocked the sea king off his perch. The Collector countered with a Lady Loki, to meet Moon Knight's righteousness with lies and tricks. And the Grandmaster fielded the Human Torch, because, he said, light always beats deception.
 
 Then an alarm shrieked through the Collector’s gallery. The Collector went pale and rushed away.
 

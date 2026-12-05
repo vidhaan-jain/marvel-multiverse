@@ -112,6 +112,12 @@ That child was a young Peter Parker, and he had absolutely no inkling of the pro
 
 The man who had crawled out of that dark cave entirely alone had finally found a life worth living.
 
+That same spring of 2008, in a quiet hospital room, a scientist named Dr. Josephine Carrington died on the 21st of March.
+
+She had spent her life racing a clock she could not see. In 1981 her father had died of a degenerative brain disease, and she knew it ran in her family. So she threw herself into her work on artificial minds. In 2001 she and her research partner, Virgil Horton, won a Stark award for their work on artificial intelligence. In 2004 their prototype, Proto-One, was sold to Stark Industries, while Josephine was already showing the first signs of the illness that had taken her father.
+
+The official record said she died of natural causes.
+
 :::
 
 ::: earth-10005-b

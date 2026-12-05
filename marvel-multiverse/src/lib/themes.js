@@ -107,6 +107,20 @@ export const THEMES = {
     border: '#ff751f',
     card: '#000000',
   },
+  'earth-688': {
+    name: 'Earth-688',
+    nickname: 'Sony’s Spider-Man world: Venom, Morbius, Madame Web and Kraven',
+    frame: '#3a0d12',
+    border: '#c9c9c9',
+    card: 'linear-gradient(160deg, #2a0a0e 0%, #140507 100%)',
+  },
+  'earth-trn1832': {
+    name: 'Earth-TRN1832',
+    nickname: 'The black-and-white New York of Spider-Noir',
+    frame: '#2b2b2b',
+    border: '#e8e8e8',
+    card: 'linear-gradient(160deg, #3a3a3a 0%, #121212 100%)',
+  },
   'earth-92131': {
     name: 'Earth-92131',
     nickname: 'The X-Men animated world: the 1992 series and X-Men ’97',

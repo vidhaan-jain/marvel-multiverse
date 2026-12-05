@@ -345,3 +345,8 @@ Chronovium made from Dracula’s immortal blood.
 aliases: heart-shaped herb
 universe: rivals
 The sacred plant of the Black Panthers.
+
+## Stormbreaker
+universe: earth-616
+related: Thor, Eitri
+An axe forged on Nidavellir from the heart of a dying star, with a handle grown by Groot.

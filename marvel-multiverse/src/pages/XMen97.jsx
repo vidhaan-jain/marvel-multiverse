@@ -14,7 +14,7 @@ const CHEATS = [
   },
   {
     t: 'Two eras',
-    d: 'Episodes 1–7 retell the five seasons of the original series (1992–97). Episodes 8–11 are X-Men ’97, which picks up right where it ended.',
+    d: 'Episodes 1–12 retell all five seasons of the original series (1992–97), every story arc in full. Episodes 13–18 are X-Men ’97, which picks up right where it ended.',
   },
   {
     t: 'The Phoenix',

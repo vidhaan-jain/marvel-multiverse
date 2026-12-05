@@ -19,6 +19,8 @@ export const STYLES = {
   'earth-701306': { stops: ['#4a0606', '#a01818', '#f0503a', '#600a0a'], core: '#ffd2c8', arrow: '#333333' },
   'earth-121698': { stops: ['#1a2a32', '#3e5a66', '#7e9aa6', '#24363e'], core: '#e2eef2', arrow: '#333333' },
   'earth-121347': { stops: ['#0a0a0a', '#3a1a0a', '#ff6a1f', '#1a0a04'], core: '#ffd29a', arrow: '#333333' },
+  'earth-688': { stops: ['#1a0a1e', '#5a1a4a', '#c23a6a', '#2a0e2a'], core: '#ffd0e0', arrow: '#333333' },
+  'earth-trn1832': { stops: ['#0a0a0a', '#3a3a3a', '#bdbdbd', '#1a1a1a'], core: '#ffffff', arrow: '#333333' },
 };
 export const styleOf = (s) => STYLES[s] || STYLES['earth-616'];
 

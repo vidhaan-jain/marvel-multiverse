@@ -42,6 +42,12 @@ By the time the smoke cleared in Washington, Strucker’s fortress held the last
 
 The age of spies had just burned down.
 
+That year, Foggy Nelson took on a client he had never expected to defend: Lionel McCoy, known as Ray, the boy who had bullied him when they were children and whose brother had been Foggy's friend. Ray was facing prison, and he refused every plea deal, because he knew there were men inside waiting to kill him. It was Matt who found the technicality that set him free, one of the very first times the two friends worked a case as a team. Foggy went even further: he gave Ray the money they had saved, so he could start over somewhere far away.
+
+Ray had crossed the wrong people. Wilson Fisk was quietly building his empire while dressing himself up as a respectable businessman, and his right-hand man, James Wesley, handled the problems. Wesley hired a young fixer named Buck to find Ray and get rid of him.
+
+Wesley also had other advice for his boss: a respectable man should invest in art, and Wesley knew a gallery. There, in late 2014, Fisk stood in front of a stark white painting and met the woman who had chosen it, Vanessa Marianna. He bought the painting so he would have a reason to see her again. For the first time in his life, Wilson Fisk had something he was afraid to lose.
+
 :::
 
 ::: earth-120703

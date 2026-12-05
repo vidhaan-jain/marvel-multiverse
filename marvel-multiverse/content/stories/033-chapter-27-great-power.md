@@ -40,6 +40,63 @@ Peter walked away from the fight as something close to whole. Mary Jane had seen
 
 :::
 
+::: earth-688
+
+On another Earth, one where spiders kept turning up in strange places, the story began in the Amazon rainforest in 1973.
+
+Constance Webb was a scientist, and she was heavily pregnant. She had come deep into the Peruvian jungle searching for a spider that no one in the outside world had ever studied, a rare creature whose venom was said to heal almost anything. To find it, she hired a guide and bodyguard named Ezekiel Sims, a quiet man who carried a rifle and watched everything.
+
+After weeks of searching, Constance found the spider. And the moment she did, Ezekiel turned his rifle on her. He had never cared about medicine. He wanted the spider's power for himself. He shot Constance, took the creature, and disappeared into the trees.
+
+The jungle was not empty. It was home to Las Arañas, a hidden tribe of spider-people who could run along the branches and leap like hunting spiders. They found Constance dying among the roots. They could not save her, but they could save her child. Constance gave birth there in the jungle and died soon after, and the baby girl, Cassandra, was carried out of the rainforest and sent back to America to grow up with no idea where she came from.
+
+Thirty years later, in 2003, Cassandra Webb was a paramedic in New York City. She worked the night shift on an ambulance with her partner, Ben Parker, a warm, patient man who always seemed to know what to say. She was good at her job and terrible at people. She had grown up in foster homes, she kept everyone at a distance, and she told herself she liked it that way.
+
+Ben's family kept pulling her in anyway. His sister-in-law, Mary Parker, was expecting a baby, and Ben was determined that Cassie would come to the baby shower whether she wanted to or not.
+
+One night a car went off a bridge into the river. Cassie climbed down to the sinking vehicle to pull the driver out, and the water closed over her. For a few terrible minutes she stopped breathing. Ben dragged her out and brought her back.
+
+From that night on, something was wrong. Moments repeated themselves. A ball would roll across a hospital floor, and Cassie would know exactly where it would stop a second before it did. A conversation would play out, and then she would hear it again, word for word. She thought she was losing her mind. She was actually seeing a few moments into the future.
+
+Ezekiel Sims had done well out of his stolen spider. Its venom had given him a spider's powers: he could cling to walls, he was stronger than any man, and his touch was poisonous. He had used them to become rich and powerful, and he lived in a penthouse high above the city.
+
+But he was not at peace. Every night he had the same dream. Three young women in spider-like costumes surrounded him, and he died at their hands. Ezekiel decided not to wait for that future. With a stolen government surveillance program and the help of his assistant, Amaria, he searched the city for the faces from his dream, and found them: three teenage girls who did not even know each other.
+
+They were Julia Carpenter, a shy girl who lived with a foster family; Mattie Franklin, a rebellious rich kid with absent parents; and Anya Corazon, a quiet, clever girl new to the city.
+
+Riding a subway train one afternoon, Cassie had a vision clearer than any before. She saw a man in a black suit crawl across the roof and walls of the carriage and murder three girls sitting near her. When the vision ended, the same three girls were sitting right there, alive. And the man in black was coming.
+
+Cassie grabbed the girls and dragged them off the train. Ezekiel came after them, swinging down from the girders, and she ran with them through the station and into the street. She stole a taxi, and drove with no plan at all, except to keep them away from the man who wanted them dead.
+
+The girls did not trust her, and she did not blame them. They were three strangers being kidnapped by a stranger who said she could see the future. But every time Ezekiel found them, Cassie saw him coming a few seconds early, and every time those few seconds kept them alive.
+
+She hid them in the woods outside the city and told them to stay put. Then she did something she had avoided her whole life: she went looking for her mother.
+
+Cassie followed her mother's research notes back to the Amazon. There, the spider-people of Las Arañas found her, and their leader, Santiago, told her the truth. Her mother had come to the jungle looking for the spider to help the child she was carrying. The spider's gift had passed to Cassie before she was born. The visions were not madness; they had always been inside her, and the near-drowning had simply woken them up.
+
+Santiago told her that her power was greater than she knew. She did not only see what would happen. If she learned to use it, she could see the whole web of things that might happen, and choose between them.
+
+The girls had not stayed in the woods. They had wandered into town and ended up at a diner, singing and laughing, and Ezekiel found them there. Cassie came back just in time, and this time she did not just run. She used her visions to stay one step ahead of him, to lead him into traps, to turn every one of his attacks into a mistake.
+
+The final fight came on the Fourth of July, in a fireworks factory by the water. The girls fought beside her, each one braver than she had been a week earlier. Cassie set the fireworks off around Ezekiel and, at the moment she had seen in her mind, drove a car straight into him. In the chaos, a giant neon sign broke loose from a rooftop and came crashing down. Ezekiel Sims was crushed beneath it.
+
+Cassie was thrown into the river. Again the water closed over her. This time it was the three girls who pulled her out.
+
+Cassie survived, but at a cost. She was left blind, and she would never walk again. She did not mind as much as she expected. With her eyes closed, she could see further than ever: not just a few seconds ahead, but the whole web of what might come. The frightened, solitary paramedic had become something new. She called herself Madame Web.
+
+She did not leave the girls. She had promised to look after them, and she kept that promise.
+
+That same night, at a hospital across the city, Mary Parker gave birth to a baby boy. Ben Parker held his nephew for the first time. They named him Peter.
+
+On that same Earth, far from New York, a boy named Sergei Kravinoff was growing up in the cold shadow of his father. Nikolai Kravinoff was a Russian crime lord who believed the world belonged to predators, and he raised his sons to be hunters. Sergei's mother had died, and the only person he truly loved was his younger brother, Dmitri, a gentle boy who was nothing like their father.
+
+Nikolai took his sons on a hunting trip to Ghana. Out on the plains, he made them watch a lion hunt, and then the lion turned on Sergei. It tore into him and dragged him down, and the boy lay bleeding in the grass, close to death.
+
+A local girl named Calypso found him. She carried a potion her grandmother had made, a remedy from an old tradition, and she poured it into his mouth. The potion mixed with the lion's blood in his wounds, and it did more than heal him. When Sergei woke, the world was louder and sharper than it had ever been. He could smell fear. He could hear a heartbeat across a room. He was faster and stronger than a boy should be. Something of the predator had passed into him.
+
+Sergei looked at his father, and for the first time he saw a man he did not want to become. He left his father's world behind and went to live in the wild, and the hunters who crossed his path there began to call him Kraven.
+:::
+
 ::: earth-26320
 
 On Earth-26320, the vampires Blade had spent his life hunting were tired of being hunted. The FBI had been on Blade’s trail for a while too, convinced he was a dangerous vigilante taking down innocent people based on wild conspiracy theories about vampires. So the vampires gave the authorities exactly what they needed. They used a human dressed up to look like one of their own and made sure Blade took him out — with witnesses and cameras rolling. The footage went straight to the authorities. Just like that, the world’s most wanted vampire hunter became the world’s most wanted man. The FBI picked him up, and for the first time, Blade was off the board. He didn’t stay there for long.
@@ -63,5 +120,17 @@ Years later, Elektra received an unusually large offer from an anonymous client.
 Elektra made her choice. She refused the contract and decided to protect them instead. The Hand — a dangerous syndicate of ninja mercenaries — sent their best a ssassins after them. Led by the ruthless Kirigi, along with deadly warriors like Typhoid, Stone, Kinkou, and Tattoo, they hunted the trio across the island. Elektra fought with everything she had. She protected Mark and Abby with a fierce determination she had never shown before. In the final confrontation at her childhood home, she faced Kirigi — the same warrior who had taken her mother from her years earlier. The battle was brutal and intense. Elektra was defeated at first, but when Abby’s life hung in the balance, she found a new strength. She let go of her rage, calmed her mind, and fought with true clarity for the first time. She defeated Kirigi. When Typhoid poisoned and killed Abby, Elektra refused to accept the loss. She held the young girl in her arms, closed her eyes, and used the sacred art of Kimagure she had learned from Stick. With a calm heart and pure intention, she brought Abby back to life. In the quiet aftermath, Elektra shared one final gentle moment with Mark. She told Abby to live a normal life — to be happy and free. As she prepared to leave, Stick appeared in the shadows. He looked at her with quiet pride and said she had not turned out so badly after all. Elektra bowed to her old master. Stick bowed back and vanished into the night.
 
 Elektra walked away alone once more, but this time her heart was lighter. The cold assassin had taken her first true steps toward becoming something more — a protector, a woman who could choose mercy over rage.
+
+:::
+
+::: earth-616
+
+Back on Earth-616, in the hidden city of K'un-Lun, two boys were training to become the greatest warriors of their generation.
+
+One was Danny Rand, the American boy the monks had found in the snow after the plane crash that killed his parents. The other was Davos, the son of Lei Kung, the master who trained them both. Davos was proud and fierce, and he wanted more than anything to earn the title of Iron Fist.
+
+In 2003 they were still friends. When the training broke Danny's body, Davos brought him warm melange to drink. In return, Danny showed him something from the outside world that no one in K'un-Lun had ever seen: how to fold a sheet of paper into an airplane and send it gliding through the cold mountain air.
+
+But Davos's mother, Priya, saw the friendship as weakness. When her son held back from finishing a fight, she punished him harshly for lacking a killer's instinct. Davos never forgot that lesson. The two boys were growing up side by side, and for the first time there was something cold between them.
 
 :::

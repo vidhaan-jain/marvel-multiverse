@@ -2165,8 +2165,8 @@ aliases: Hulk, Bruce Banner, Bruce, Banner
 universe: rivals
 Bruce Banner, whose Gamma Belt fed the Hulk more power every time he used it, until Thor knocked it loose.
 
-## Knull
-aliases: King in Black
+## Knull (Rivals)
+aliases: Knull, King in Black
 universe: rivals
 The god of darkness who made the first symbiote and the Necrosword All-Black. Sealed inside Klyntar, he was woken by the Entanglement.
 
@@ -2491,6 +2491,96 @@ The giant messenger squirrel of Yggdrasil, with horns of World Tree wood.
 universe: rivals
 CEO of Alchemax.
 
+<!-- added with the chronological additions (Dec 2026) -->
+
+## Phineas Horton
+aliases: Horton, Phineas T. Horton
+universe: earth-616
+A 1939 scientist who sold his family's estate to build J.I.M., the first synthetic man, as a replacement for his dead son.
+
+## Paladin
+aliases: Paul Denning
+universe: earth-616
+A mercenary trained since boyhood by the older Paladin, the man who killed his abusive father in 1983.
+
+## Bushmaster
+aliases: John McIver
+universe: earth-616
+related: Luke Cage
+A Jamaican-born fighter whose family was destroyed by the Stokes family. Healed and strengthened by the herb nightshade.
+
+## Mabel Stokes
+aliases: Mama Mabel
+universe: earth-616
+related: Mariah Dillard, Cottonmouth
+Buggy Stokes's daughter, who ruled Harlem's crime and Harlem's Paradise.
+
+## Krista Dumont
+aliases: Krista
+universe: earth-616
+related: Billy Russo
+A therapist who survived her father's fall from a window when she was a child.
+
+## Davos
+universe: earth-616
+related: Danny Rand, Shou-Lao
+Danny Rand's friend and rival in K'un-Lun, son of the master Lei Kung, who dreamed of becoming the Iron Fist.
+
+## Josephine Carrington
+aliases: Carrington
+universe: earth-616
+A scientist who worked on artificial minds, won a Stark award in 2001, and died in 2008.
+
+## Riri Williams
+aliases: Riri
+universe: earth-616
+A young genius from Chicago, nicknamed "old Ironhead" by her stepfather as a child.
+
+## James Wesley
+aliases: Wesley
+universe: earth-616
+related: Wilson Fisk
+Wilson Fisk's loyal right-hand man.
+
+## Lionel McCoy
+aliases: Ray McCoy
+universe: earth-616
+related: Foggy Nelson, Matt Murdock
+A man from Foggy Nelson's childhood whom Matt and Foggy got out of prison in 2014.
+
+## Ben Reilly (Earth-TRN1832)
+aliases: Ben Reilly, Ben, the Spider
+universe: earth-trn1832
+related: Silvermane
+A tired 1930s private investigator who was once New York's only superhero, the Spider.
+
+## Silvermane
+universe: earth-trn1832
+A 1930s crime boss who turned criminals into superhumans.
+
+## Cassandra Webb
+aliases: Cassie, Madame Web, Cassie Webb
+universe: earth-688
+related: Ezekiel Sims
+A paramedic who can see the future, born in the Amazon in 1973.
+
+## Ezekiel Sims
+aliases: Ezekiel
+universe: earth-688
+related: Cassandra Webb
+The man who stole the Amazon spider's power and hunted three girls he believed would kill him.
+
+## Kraven (Earth-688)
+aliases: Kraven, Sergei Kravinoff, Sergei
+universe: earth-688
+related: Calypso
+A Russian crime lord's son who gained a predator's powers after a lion attack.
+
+## Calypso
+universe: earth-688
+related: Kraven (Earth-688)
+The girl whose grandmother's potion saved Sergei Kravinoff's life.
+
 <!-- x-men animated series and x-men '97 (earth-92131) -->
 
 ## Professor X (Earth-92131)
@@ -2726,3 +2816,453 @@ aliases: Scarlet Witch, Wanda Maximoff, Wanda
 universe: earth-92131
 related: Magneto (Earth-92131), Quicksilver (Earth-92131)
 Magneto's daughter, who can bend probability with hex power.
+
+## Black Bolt
+aliases: Blackagar Boltagon
+universe: earth-616-shield
+related: Medusa, Maximus, Inhumans
+King of the Inhumans of Attilan. His voice can level a building, so he never speaks, and gives his orders in sign language.
+
+## Medusa
+universe: earth-616-shield
+related: Black Bolt, Crystal
+Queen of Attilan, whose living red hair moves like an extra pair of hands.
+
+## Maximus
+aliases: Maximus the Mad
+universe: earth-616-shield
+related: Black Bolt
+Black Bolt's younger brother, who came out of Terrigenesis without powers and seized his brother's throne.
+
+## Karnak
+universe: earth-616-shield
+related: Black Bolt, Gorgon
+Black Bolt's cousin, who can see the flaw in anything, from a wall to a plan.
+
+## Gorgon
+universe: earth-616-shield
+related: Karnak
+Black Bolt's cousin, whose hooves send out shockwaves when he stamps.
+
+## Crystal
+universe: earth-616-shield
+related: Medusa, Lockjaw
+Medusa's younger sister, who commands fire, water and lightning.
+
+## Lockjaw
+universe: earth-616-shield
+related: Crystal
+A giant teleporting bulldog with a tuning fork on his head, loyal to the royal family of Attilan.
+
+## Triton
+universe: earth-616-shield
+A member of Attilan's royal family who can breathe underwater.
+
+## Louise Fraser
+aliases: Louise
+universe: earth-616-shield
+A scientist at Callisto Aerospace who dreamed of the Moon and helped the Inhumans when they came to Earth.
+
+## Alex Wilder
+aliases: Alex
+universe: earth-616-shield
+related: Runaways, Pride
+Son of Geoffrey and Catherine Wilder, who brought his old friends back together.
+
+## Nico Minoru
+aliases: Nico
+universe: earth-616-shield
+related: Runaways, Staff of One
+Daughter of Robert and Tina Minoru, who wields the Staff of One.
+
+## Karolina Dean
+aliases: Karolina
+universe: earth-616-shield
+related: Runaways, Jonah
+Daughter of Leslie Dean of the Church of Gibborim, and secretly of the alien Jonah. Her skin glows and she can fly.
+
+## Gert Yorkes
+aliases: Gert
+universe: earth-616-shield
+related: Runaways, Old Lace
+Daughter of Dale and Stacey Yorkes, linked to the dinosaur Old Lace.
+
+## Chase Stein
+aliases: Chase
+universe: earth-616-shield
+related: Runaways, Fistigons
+Son of Victor and Janet Stein, who built the Fistigons.
+
+## Molly Hernandez
+aliases: Molly
+universe: earth-616-shield
+related: Runaways
+An orphan adopted by the Yorkes family, with great strength.
+
+## Old Lace
+universe: earth-616-shield
+related: Gert Yorkes
+A deinonychus built by the Yorkes family, bound to Gert's feelings.
+
+## Jonah
+universe: earth-616-shield
+related: Pride, Karolina Dean
+An ancient alien who controlled Pride through a yearly sacrifice.
+
+## Tandy Bowen
+aliases: Dagger, Tandy
+universe: earth-616-shield
+related: Tyrone Johnson
+A young woman in New Orleans who makes daggers of light and sees people's hopes.
+
+## Tyrone Johnson
+aliases: Cloak, Tyrone
+universe: earth-616-shield
+related: Tandy Bowen
+A young man in New Orleans who teleports through shadow and sees people's fears.
+
+## Brigid O'Reilly
+aliases: O'Reilly
+universe: earth-616-shield
+An honest New Orleans detective.
+
+## James Connors
+aliases: Connors
+universe: earth-616-shield
+The New Orleans police officer who shot Billy Johnson.
+
+## Dani Moonstar
+aliases: Danielle Moonstar, Dani
+universe: earth-10005-b
+related: Demon Bear
+A Cheyenne girl whose power makes people's deepest fears real.
+
+## Cecilia Reyes
+aliases: Dr. Reyes
+universe: earth-10005-b
+related: Essex Corporation
+A doctor who can make force fields, who held young mutants in a hospital for the Essex Corporation.
+
+## Sam Guthrie
+aliases: Cannonball, Sam
+universe: earth-10005-b
+A boy from Kentucky who can launch himself through the air like a rocket.
+
+## Roberto da Costa (Earth-10005 B)
+aliases: Roberto da Costa, Sunspot, Roberto
+universe: earth-10005-b
+A rich young mutant who burns with the heat of the sun.
+
+## Rahne Sinclair
+aliases: Wolfsbane, Rahne
+universe: earth-10005-b
+A Scottish girl who can turn into a wolf.
+
+## Illyana Rasputin
+aliases: Magik, Illyana
+universe: earth-10005-b
+related: Lockheed
+A young sorceress who can walk between dimensions.
+
+## Lockheed
+universe: earth-10005-b
+related: Illyana Rasputin
+Illyana's purple dragon.
+
+## Demon Bear
+universe: earth-10005-b
+related: Dani Moonstar
+A giant shadow bear made of Dani Moonstar's deepest fear.
+
+## Reed Strucker
+aliases: Reed
+universe: earth-10005
+related: Caitlin Strucker, Andy Strucker, Lauren Strucker
+A district attorney who prosecuted mutants until his own children turned out to be mutants.
+
+## Caitlin Strucker
+aliases: Caitlin
+universe: earth-10005
+related: Reed Strucker
+Reed's wife, a nurse.
+
+## Andy Strucker
+aliases: Andy
+universe: earth-10005
+related: Lauren Strucker, Fenris
+Reed and Caitlin's son, a powerful telekinetic.
+
+## Lauren Strucker
+aliases: Lauren
+universe: earth-10005
+related: Andy Strucker, Fenris
+Reed and Caitlin's daughter, who makes shields of force.
+
+## Lorna Dane (Earth-10005)
+aliases: Lorna Dane, Polaris, Lorna
+universe: earth-10005
+related: Marcos Diaz
+A leader of the Mutant Underground who controls magnetism.
+
+## Marcos Diaz
+aliases: Eclipse, Marcos
+universe: earth-10005
+related: Lorna Dane (Earth-10005)
+A leader of the Mutant Underground who shoots burning light.
+
+## Clarice Fong
+aliases: Blink, Clarice
+universe: earth-10005
+A mutant who opens portals with her mind.
+
+## John Proudstar
+aliases: Thunderbird, John
+universe: earth-10005
+A tracker of great strength in the Mutant Underground.
+
+## Jace Turner
+aliases: Jace
+universe: earth-10005
+related: Sentinel Services, Purifiers
+A Sentinel Services agent whose daughter died on 7/15.
+
+## Esme Frost
+aliases: Esme
+universe: earth-10005
+related: Frost sisters
+One of the Frost sisters, telepathic clones grown in a laboratory.
+
+## Reeva Payge
+aliases: Reeva
+universe: earth-10005
+related: Inner Circle (Earth-10005)
+Leader of the Hellfire Club's Inner Circle, who wanted a mutant homeland.
+
+## Nakia
+universe: earth-616
+related: T’Challa
+A War Dog, one of Wakanda’s spies, and the woman T’Challa loves.
+
+## Okoye
+universe: earth-616
+related: Dora Milaje
+General of the Dora Milaje, the Wakandan king’s guard.
+
+## M'Baku
+aliases: M’Baku
+universe: earth-616
+related: Jabari
+Leader of the Jabari, the mountain tribe of Wakanda.
+
+## W'Kabi
+aliases: W’Kabi
+universe: earth-616
+related: Okoye
+Head of Wakanda’s Border Tribe and T’Challa’s closest friend, whose parents were killed by Klaue.
+
+## Ramonda
+universe: earth-616
+related: T’Challa, Shuri
+Queen mother of Wakanda.
+
+## Everett Ross
+aliases: Ross
+universe: earth-616
+A C.I.A. agent who was healed in Wakanda and fought for it.
+
+## Valkyrie
+aliases: Scrapper 142, Brunnhilde
+universe: earth-616
+related: Thor
+The last of Asgard’s warrior women, who hid on Sakaar until Thor found her.
+
+## Skurge
+universe: earth-616
+related: Hela
+An Asgardian who guarded the Bifrost and became Hela’s executioner, then died saving his people.
+
+## Alisa Jones
+aliases: Alisa
+universe: earth-616
+related: Jessica Jones, Karl Malus
+Jessica Jones’s mother, rebuilt by IGH after the crash that everyone thought killed her.
+
+## Karl Malus
+aliases: Malus, Dr. Malus
+universe: earth-616
+related: Alisa Jones, IGH
+The doctor who ran IGH’s experiments.
+
+## Jeri Hogarth
+aliases: Hogarth
+universe: earth-616
+A ruthless New York lawyer.
+
+## Malcolm Ducasse
+aliases: Malcolm
+universe: earth-616
+related: Jessica Jones
+Jessica’s neighbour, who came to work for her and then for Hogarth.
+
+## Tilda Johnson
+aliases: Tilda
+universe: earth-616
+related: Mariah Dillard
+Mariah Dillard’s daughter, a doctor of herbal medicine.
+
+## Mary Walker
+aliases: Walker, Mary
+universe: earth-616
+A soldier whose mind broke into several people after she was tortured in Sokovia.
+
+## Joy Meachum
+aliases: Joy
+universe: earth-616
+related: Ward Meachum
+Danny Rand’s childhood friend, who turned against him.
+
+## Ray Nadeem
+aliases: Nadeem
+universe: earth-616
+An F.B.I. agent assigned to Wilson Fisk, who died telling the truth about him.
+
+## Sister Maggie
+aliases: Maggie
+universe: earth-616
+related: Matt Murdock
+A nun at the orphanage where Matt Murdock grew up, and his mother.
+
+## Father Lantom
+aliases: Lantom
+universe: earth-616
+related: Matt Murdock
+The priest who heard Matt Murdock’s confessions.
+
+## Cable (Earth-10005 B)
+aliases: Cable
+universe: earth-10005-b
+related: Russell Collins
+A soldier from 2054 who came back in time to stop Firefist.
+
+## Russell Collins
+aliases: Firefist, Russell
+universe: earth-10005-b
+related: Cable
+A boy from the Essex House orphanage who can burn with his hands.
+
+## Domino
+universe: earth-10005-b
+related: X-Force
+A mercenary whose power is luck.
+
+## Juggernaut (Earth-10005 B)
+aliases: Juggernaut
+universe: earth-10005-b
+A giant mutant who can smash through anything.
+
+## Venom (Earth-688)
+aliases: Eddie Brock, Eddie, Venom
+universe: earth-688
+related: Anne Weying, Carlton Drake
+A San Francisco reporter bonded to an alien symbiote that likes biting the heads off bad people.
+
+## Carlton Drake
+aliases: Drake
+universe: earth-688
+related: Riot, Life Foundation
+The billionaire head of the Life Foundation, who brought symbiotes to Earth.
+
+## Riot
+universe: earth-688
+related: Carlton Drake
+The symbiote that bonded with Carlton Drake.
+
+## Anne Weying
+aliases: Anne
+universe: earth-688
+related: Venom (Earth-688)
+A lawyer, and the woman Eddie Brock was going to marry.
+
+## Cletus Kasady
+aliases: Kasady
+universe: earth-688
+A serial killer in San Quentin prison.
+
+## Xavin
+universe: earth-616-shield
+related: Karolina Dean
+A shape-shifting alien who came to Earth for Karolina, her betrothed.
+
+## Topher
+universe: earth-616-shield
+A boy made strong by the glowing rocks, who lied his way into the Runaways' home.
+
+## Andre Deschaine
+aliases: Andre, D'Spayre
+universe: earth-616-shield
+A jazz musician in New Orleans who drained people's hope and tried to become a god.
+
+## Mayhem
+universe: earth-616-shield
+related: Brigid O'Reilly
+The colder, more violent half of Brigid O'Reilly, split off by the dark energy.
+
+## Evita Fusilier
+aliases: Evita
+universe: earth-616-shield
+related: Tyrone Johnson
+Tyrone's classmate and the girl he loves, who knows the ways of Vodou.
+
+## John Pilgrim
+aliases: Pilgrim
+universe: earth-616
+related: Schultz family
+A quiet, religious killer working for the Schultz family.
+
+## Amy Bendix
+aliases: Amy
+universe: earth-616
+related: Frank Castle
+A teenage thief Frank Castle protected.
+
+## Erik Gelden
+aliases: Erik
+universe: earth-616
+related: Jessica Jones
+An empath who feels pain near people who have done evil.
+
+## Gregory Sallinger
+aliases: Sallinger
+universe: earth-616
+A serial killer who believed he was better than everyone.
+
+## Dorothy Walker
+aliases: Dorothy
+universe: earth-616
+related: Trish Walker
+Trish Walker's mother.
+
+## Ava Starr
+aliases: Ghost, Ava
+universe: earth-616
+related: Bill Foster
+A woman whose body shifts in and out of reality after a quantum accident.
+
+## Sonny Burch
+universe: earth-616
+A black-market dealer who wanted Hank Pym's technology.
+
+## Jimmy Woo
+universe: earth-616
+An F.B.I. agent who watched Scott Lang during his house arrest.
+
+## Luis
+universe: earth-616
+related: Scott Lang
+Scott Lang's friend and business partner at X-Con Security.
+
+## Knull (Earth-688)
+aliases: Knull
+universe: earth-688
+related: Symbiotes (Earth-688)
+The god of the dark who made the symbiotes as his army, until they rose against him and locked him away on Klyntar.

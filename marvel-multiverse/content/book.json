@@ -76,50 +76,7 @@
     {
       "number": 9,
       "title": "Inevitable",
-      "upcoming": [
-        {
-          "type": "chapter",
-          "number": 46,
-          "title": "A Second Earth",
-          "sources": [
-            "Jessica Jones, Season 2",
-            "Luke Cage, Season 2",
-            "Iron Fist, Season 2",
-            "Daredevil, Season 3",
-            "Deadpool 2 (2018)"
-          ]
-        },
-        {
-          "type": "chapter",
-          "number": 47,
-          "title": "Ragnarok",
-          "sources": [
-            "Inhumans (2017)",
-            "Runaways",
-            "Cloak & Dagger",
-            "Thor: Ragnarok (2017)"
-          ]
-        },
-        {
-          "type": "chapter",
-          "number": 48,
-          "title": "Silence Before a Storm",
-          "sources": [
-            "Venom (2018)",
-            "The Punisher, Season 2",
-            "Jessica Jones, Season 3",
-            "Ant-Man and the Wasp (2018)"
-          ]
-        },
-        {
-          "type": "chapter",
-          "number": 49,
-          "title": "Infinity War",
-          "sources": [
-            "Avengers: Infinity War (2018)"
-          ]
-        }
-      ]
+      "upcoming": []
     },
     {
       "number": 10,
@@ -130,7 +87,8 @@
           "number": 50,
           "title": "The Agents",
           "sources": [
-            "Agents of S.H.I.E.L.D., Seasons 5–6"
+            "Agents of S.H.I.E.L.D., Seasons 5–6",
+            "Runaways, Season 3"
           ]
         },
         {
@@ -233,6 +191,7 @@
           "number": 59,
           "title": "God of Time",
           "sources": [
+            "Loki, Season 1",
             "Loki, Season 2"
           ]
         }
@@ -259,6 +218,9 @@
             "Spider-Man: Far From Home (2019)",
             "Venom: Let There Be Carnage (2021)",
             "Spider-Man: No Way Home (2021)",
+            "Morbius (2022)",
+            "Venom: The Last Dance (2024)",
+            "Kraven the Hunter (2024)",
             "Spider-Man: Across the Spider-Verse (2023)"
           ]
         },
@@ -296,11 +258,12 @@
         {
           "type": "chapter",
           "number": 65,
-          "title": "Zombies",
+          "title": "Monsters and Misfits",
           "sources": [
             "She-Hulk: Attorney at Law (2022)",
             "Wonder Man, Season 1",
-            "Marvel Zombies, Season 1"
+            "Marvel Zombies, Season 1",
+            "Werewolf by Night (2022)"
           ]
         }
       ]
@@ -361,17 +324,24 @@
         {
           "type": "chapter",
           "number": 70,
-          "title": "(title to come)",
+          "title": "Web of Worlds",
           "sources": [
             "Spider-Man: Brand New Day",
-            "Spider-Man: Beyond the Spider-Verse",
-            "VisionQuest"
+            "Spider-Man: Beyond the Spider-Verse"
           ]
         },
         {
           "type": "chapter",
           "number": 71,
-          "title": "Doom",
+          "title": "The Ghost of Ultron",
+          "sources": [
+            "VisionQuest"
+          ]
+        },
+        {
+          "type": "chapter",
+          "number": 72,
+          "title": "Doomsday",
           "sources": [
             "Avengers: Doomsday"
           ]

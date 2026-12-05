@@ -68,4 +68,8 @@ In his terrible grief, 89P13 let out a long, heartbroken cry. The High Evolution
 
 back on Earth, Lorna Wu, the lead singer of the band Wu and the Coral Shore, carried a dangerous family curse that had taken her mother’s life. Determined to keep her daughter Alice safe, Lorna poured her love and magic into a song — The Ballad of the Witches’ Road. She performed it again and again, turning it into a powerful protection spell. The more people sang her song, the stronger the shield around Alice became. Even after the curse eventually took Lorna’s life in a hotel fire while she was on tour, her music continued to watch over her daughter for years to come.
 
+In 1983, in a run-down house far from any of this, a boy named Paul Denning lived in fear of his own father. Edgar Denning was a cruel man, and the boy had learned to hide his thoughts behind a blank face. One night a stranger came to the door: a hardened mercenary who went by the name Paladin. He shot Edgar dead. Then, instead of leaving the boy behind, he took him with him.
+
+The old Paladin raised Paul as his own and trained him in everything he knew: how to track, how to fight, how to feel nothing while doing it. Paul was not a Paladin by blood, but the old man gave him the name all the same.
+
 :::

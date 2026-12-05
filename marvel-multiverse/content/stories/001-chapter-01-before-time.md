@@ -3,7 +3,7 @@ type: chapter
 number: 1
 title: Before Time
 part: 1
-source: Eternals (2021); Loki, Seasons 1–2; Guardians of the Galaxy (2014); Thor: The Dark World (2013)
+source: Eternals (2021); Loki, Seasons 1–2; Guardians of the Galaxy (2014); Thor: The Dark World (2013); Venom: The Last Dance (2024)
 ---
 
 ::: outside
@@ -87,3 +87,20 @@ Far away in a place called the Observational Plane, a group of wise fifth-dimens
 Looking at the vast universe, the infinty stones were scattered in different corners, the time stone established itself on Earth perhaps having seen the future and knowing the importance of Earth, waiting to be found, the space stone, inside a self made container, rested on Asgard, the mind stone was weilded by a wise saint known as lorespeaker, who encased it in a sceptre, the reality stone too unstable for this reality, took on a liquid form, found by the dark elves understanding this new reality of light, the power stone was held by the great celestials, but as you have read it was later stored in an orb and safely put inan temple in Morag, the sould stone, wisest of all, hid in a secret location waiting for a guardian and seeker.
 
 :::
+
+::: earth-688
+
+In another universe, one we call Earth-688, the darkness at the beginning of everything was not empty either. Something lived in it.
+
+His name was Knull. He was a god of the dark, as old as the void itself, with long white hair and a face as pale as bone, and he hated the light that was beginning to spread across the stars. He wanted the universe to be dark again, and he wanted it to be his.
+
+So he made himself an army. Out of his own shadow, he shaped living creatures of black, liquid goo, with no bodies of their own. They could not live alone. They had to pour themselves into another living thing and bond with it, sharing its body and its mind, and when they did, they made their host stronger, faster and hungrier than anything else alive. They were the symbiotes, and they were his children, and they did whatever he told them.
+
+For a long time, Knull sent his children out across the universe to conquer for him. World after world fell into the dark.
+
+Then the symbiotes turned against him. They had spent so long bonded to other creatures that they had started to feel what those creatures felt, and they did not want to be weapons anymore. They rose up together against their maker and overpowered him. They could not kill a god. So they did the next best thing. On Klyntar, the symbiotes' world, they locked Knull away in a prison of darkness, bound so tightly that he could not move or reach the stars, and they left him there.
+
+The prison held. And the symbiotes scattered across the universe, free for the first time, drifting from world to world on comets and falling stars, looking for hosts of their own.
+
+:::
+

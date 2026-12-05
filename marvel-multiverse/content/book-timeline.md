@@ -3,7 +3,7 @@
 # LANES — one line each:
 #   lane: id | name | style | grows from (lane id) | label on the branch arrow
 #   style: beginning, other, earth-616, earth-616-shield, what-if, earth-10005, earth-10005-a, earth-10005-b, earth-10005-b1, earth-10005-b2,
-#          earth-828, earth-26320, earth-96283, earth-701306, earth-121698, earth-121347
+#          earth-828, earth-26320, earth-96283, earth-701306, earth-121698, earth-121347, earth-688, earth-trn1832
 #   "story:" after a What If lane links the whole branch to its story in the book.
 #
 # EVENTS — top to bottom, in the order they appear on the pages:
@@ -38,6 +38,8 @@ lane: wi-tchalla | What If… T'Challa Became a Star-Lord? | what-if | earth-616
 lane: wi-killmonger | What If… Killmonger Saved Tony Stark? | what-if | earth-616 | what if branch | story: what-if-killmonger-saved-tony-stark
 lane: wi-thor | What If… Thor Were an Only Child? | what-if | earth-616 | what if branch | story: what-if-thor-were-an-only-child
 lane: wi-howard | What If… Howard the Duck Got Hitched? | what-if | earth-616 | what if branch | story: what-if-howard-the-duck-got-hitched
+lane: earth-trn1832 | Earth-TRN1832 | earth-trn1832 | other | Earth-TRN1832
+lane: earth-688 | Earth-688 | earth-688 | other | Earth-688
 lane: wi-mightiest | What If… the World Lost Its Mightiest Heroes? | what-if | earth-616 | what if branch | story: what-if-the-world-lost-its-mightiest-heroes
 lane: wi-grandmaster | What If… Iron Man Crashed into the Grandmaster? | what-if | earth-616 | what if branch | story: what-if-iron-man-crashed-into-the-grandmaster
 lane: wi-happy | What If… Happy Hogan Saved Christmas? | what-if | earth-616 | what if branch | story: what-if-happy-hogan-saved-christmas
@@ -52,6 +54,8 @@ beginning | Ego Takes Shape | 60M BC
 beginning | Rise of the Asgard | 30M BC
 beginning | Eternals and Deviants | 20M BC
 earth-616 | Formation of TVA and Sacred Timeline | Outside of time
+
+earth-688 | Knull and the symbiotes | Before time | chapter-01-before-time
 
 == Ancient world
 earth-616 | Vibranium Meteor | 2.5M BC
@@ -101,6 +105,7 @@ earth-616 | Death of Nicholas Scratch | 1756
 earth-616 | Creation of the Witches' Road | 1780
 
 == The age of war
+earth-trn1832 | The Spider returns | 1933 | chapter-08-brooklyn-brothers
 wi-carter | Peggy Takes the Serum | 1943
 wi-carter | Captain Carter and the Howling Commandos |
 wi-carter | The Hydra Stomper |
@@ -156,6 +161,7 @@ earth-96283 | Spider-Man | 2002
 earth-96283 | Spider vs Octopus | 2004
 earth-26320 | Dracula and Blade | 2004
 earth-701306 | Elektra | 2005
+earth-688 | Madame Web and the boy Kraven | 2003 | chapter-27-great-power
 
 == The 2000s
 earth-616 | Ronan the Accuser | 2003
@@ -214,15 +220,40 @@ earth-616 | The Defenders at Midland Circle | 2016 | chapter-44-the-little-guys
 earth-616-shield | Ghost Rider and the Darkhold | 2016 | chapter-45-the-sorcerer-supreme
 earth-616-shield | AIDA and the Framework | 2017 | chapter-45-the-sorcerer-supreme
 earth-616 | Doctor Strange becomes Sorcerer Supreme | 2017 | chapter-45-the-sorcerer-supreme
+earth-616 | T'Challa becomes king of Wakanda | 2016 | chapter-47-ragnarok
+earth-616-shield | Attilan falls; the Inhumans come to Earth | 2017 | chapter-46-a-second-earth
+earth-616-shield | The Runaways leave home | 2017 | chapter-46-a-second-earth
+earth-616-shield | Cloak and Dagger save New Orleans | 2018 | chapter-46-a-second-earth
+earth-616 | Jessica Jones finds her mother | 2017 | chapter-47-ragnarok
+earth-616 | Luke Cage becomes Harlem's sheriff | 2018 | chapter-47-ragnarok
+earth-616 | Colleen Wing becomes the Iron Fist | 2018 | chapter-47-ragnarok
+earth-616 | Daredevil returns; Fisk goes back to prison | 2018 | chapter-47-ragnarok
+earth-616 | Happy Hogan turns Deadpool down | 2018 | chapter-47-ragnarok
+link: earth-10005-b1 -> earth-616 | Deadpool crosses over
+earth-616 | Ragnarok: Asgard falls | 2017 | chapter-47-ragnarok
+earth-616-shield | The Runaways kill Jonah | 2018 | chapter-48-trouble-before-a-storm
+earth-616-shield | Cloak and Dagger beat D'Spayre | 2018 | chapter-48-trouble-before-a-storm
+earth-616 | The Punisher kills Billy Russo | 2018 | chapter-48-trouble-before-a-storm
+earth-616 | Trish Walker is sent to the Raft | 2018 | chapter-48-trouble-before-a-storm
+earth-616 | Janet van Dyne comes home | 2018 | chapter-48-trouble-before-a-storm
+earth-688 | Eddie Brock becomes Venom | 2018 | chapter-48-trouble-before-a-storm
+earth-616 | Thanos takes the Power Stone from Xandar | 2018 | chapter-48-trouble-before-a-storm
+earth-616 | Thanos attacks the Asgardians; Loki dies | 2018 | chapter-49-infinity-war
+earth-616 | Gamora is sacrificed on Vormir | 2018 | chapter-49-infinity-war
+earth-616 | The Battle of Titan | 2018 | chapter-49-infinity-war
+earth-616 | The Battle of Wakanda | 2018 | chapter-49-infinity-war
+earth-616 | The Snap | 2018 | chapter-49-infinity-war
 wi-strange | Christine Dies | 2016
 wi-strange | Strange Supreme |
 wi-strange | A Universe Destroyed |
 earth-10005-b | Deadpool | 2016 | chapter-30-man-in-a-cave
-earth-10005-b | The New Mutants | 2017
+earth-10005-b | The New Mutants | 2017 | chapter-46-a-second-earth
+earth-10005 | The Gifted: the Mutant Underground | 2017 | chapter-46-a-second-earth
 earth-10005-a | The Sentinel War | 2023 | chapter-15-the-1973-fracture
-earth-10005-b | Deadpool 2: Cable Arrives | 2018
+earth-10005-b | Deadpool 2: Cable Arrives | 2018 | chapter-47-ragnarok
 earth-10005-b2 | Firefist's Future | 2054
 link: earth-10005-b2 -> earth-10005-b | Cable's time travel
+earth-10005-b1 | Wade saves Vanessa and Peter | 2018 | chapter-47-ragnarok
 earth-10005-b1 | A Better Future | 2023
 earth-10005-b1 | Logan | 2029
 earth-10005-b1 | Deadpool & Wolverine | 2024

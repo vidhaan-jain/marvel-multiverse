@@ -100,11 +100,17 @@ Jeff found the Collector’s private gallery and ate nearly everything in it, in
 
 Jeff: Om, nom, nom!
 
-He grew. And grew. And kept growing, until he was the size of a building, and he went stomping through the park smashing open every enclosure he passed. The three escapees stole a ship, hid from the Collector’s battleship inside the open mouth of a gigantic space whale, and Psylocke drew her psychic blade and drove off the Brood infesting it.
+He grew. And grew. And kept growing, until he was the size of a building, and he went stomping through the park smashing open every enclosure he passed. Mantis talked him down, gently, the way she talked to everything, and coaxed him towards the hangar. There the three escapees stole a spaceship and blasted off into the dark. As they flew away, Jeff pressed his face to the window and looked back at all the creatures still trapped in their cages. Mantis promised him that they would come back, free every one of them, and make the Collector pay.
+
+They had not gone far when Jeff sniffed the air and started to whimper. They were being followed. The Collector's enormous battleship shimmered out of nowhere behind them. Mantis dived into an asteroid field, weaving between tumbling rocks, and when that was not enough, she flew straight into the open mouth of a gigantic space whale, and hid there in the dark.
+
+The whale was sick. Something was crawling inside it. Psylocke drew her psychic blade, thinking she had found the insect demons she had been hunting back home before she was taken. They were not demons. They were the Brood, alien parasites eating the whale alive from the inside. She fought her way through the swarm until she reached their queen, and then, instead of killing her, she reached out with her mind and linked the queen to the whale, so the Brood Queen felt every bit of the pain she was causing. The queen fled into space, and her brood fled with her.
+
+The grateful whale offered to carry them to the star empire of Wakanda. Jeff thanked it by cleaning its teeth.
 
 Psylocke: Watch me soar!
 
-Then Mantis caught a distress call from the Guardians on Klyntar, and Psylocke heard a voice inside her head, Magneto’s call ringing across the stars. The new friends parted, swearing to come back for every prisoner still trapped in that terrible zoo.
+Before they reached Wakanda, Mantis caught a distress call from Star-Lord and the Guardians on Klyntar, and turned the ship around. And Psylocke heard a voice inside her head, ringing across the stars: *To me, my X-Men.* It was Magneto, calling every mutant home to the living island of Krakoa, and she knew that was where she had to go. The new friends parted, swearing to come back for every prisoner still trapped in that terrible zoo.
 
 ## The sea and the song
 

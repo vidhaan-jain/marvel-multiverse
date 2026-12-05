@@ -62,8 +62,6 @@ For more than thirty years, the X-Men had been this Earth’s most celebrated he
 
 So the river did find its old course in the end. In both histories, Wade Wilson was delivered to Weapon X, came away with the power to heal from anything, and ended up bearing the same name. But the current couldn’t carry everything back with it. The first Wade Wilson ended as a silent weapon in another man’s hand. The second walked away free, answering to no one: impossible to kill and impossible to shut up.
 
-Remember him. Of everyone on Earth-10005, he is the one who will someday step off this Earth and walk into the rest of the multiverse.
-
 :::
 
 ::: earth-616
@@ -78,7 +76,7 @@ When the Vulture nearly drowned Peter, Tony finally spoke to him, and told the b
 
 The chase led Peter onto a crowded ferry, straight into an FBI sting on the Vulture’s men that Tony had quietly arranged. In the chaos, a misfiring alien weapon tore the ship in two, and only Iron Man’s arrival held it together. Tony punished Peter by taking the suit away, and when Peter pleaded that he was nothing without it, Tony told him that if that was true, he shouldn’t have it.
 
-The ferry had also cost Toomes his secret, because the FBI and Iron Man both knew about his business now. With his operation exposed, he set his sights on one last job: a cargo plane due to fly the last of the Avengers’ armor and weapons out of Stark Tower, which Tony had just sold. The tower had been the Avengers’ home since the Battle of New York, and the buyer’s name was kept a mystery. We will learn much later that the buyer was Valentina Allegra de Fontaine, an intelligence officer who will one day run the CIA and fill that tower with a team of her own.
+The ferry had also cost Toomes his secret, because the FBI and Iron Man both knew about his business now. With his operation exposed, he set his sights on one last job: a cargo plane due to fly the last of the Avengers’ armor and weapons out of Stark Tower, which Tony had just sold. The tower had been the Avengers’ home since the Battle of New York, and the buyer’s name was kept a mystery.
 
 The plane took off on the night of Liz’s school dance. Peter put on his old homemade suit and walked out on her to go after her father. Alone in the sky above the city, with no help from Tony, he stopped the Vulture from robbing that plane. A hero is what is left when the suit is gone.
 
@@ -139,7 +137,5 @@ Hunted by Homeland Security, Billy came after Curtis to find Frank, and the two 
 Those blows put Billy into a coma, and while he lay unconscious, Frank was taken into custody. Three days later, Homeland Security and the CIA set him free with a clean slate, at the request of Madani, the agent Lieberman had trusted with his video. Officially, Frank Castle stayed in his grave, and Pete Castiglione was cleared of every charge. After Lieberman testified against the conspiracy, he came out of hiding and went home to Sarah and the children.
 
 In the end, Frank took a seat in Curtis’s support group, and admitted there that without a war to fight, he was afraid.
-
-When Billy Russo wakes up in a New York hospital, the damage to his head will have wiped out every memory since his years in the Marines, including everything he ever did to his brother in arms.
 
 :::

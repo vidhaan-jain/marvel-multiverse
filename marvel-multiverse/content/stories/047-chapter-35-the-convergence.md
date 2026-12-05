@@ -6,7 +6,7 @@ part: 7
 source: Thor: The Dark World (2013); The Wolverine (2013)
 ---
 
-::: earth-10005
+::: earth-10005-a
 
 Seven years after the battle of Alcatraz, Logan had completely vanished. There were no X-Men left, no mansion, and no grand mission. He lived alone in the frozen Canadian wilderness, a ghost who did not want to be found. But every night, Jean Grey was right there inside his head. He could still feel the weight of the woman he loved, the woman he had been forced to put down to save the world. That kind of guilt never fades; it just settles deep into the bone. The isolation didn't last. A young mutant named Yukio tracked him down to his remote cabin. She possessed a unique, unsettling gift: she could see exactly how a person would die before it ever happened.
 
@@ -41,6 +41,12 @@ The Silver Samurai unsheathed a pair of massive adamantium swords that hummed wi
 With a final, furious leap, Logan drove his original bone claws directly through the Silver Samurai's chest plates, hurling the old man out of the facility and down the mountain cliff. As the fires died down, Logan fell into a deep, quiet unconsciousness. In his mind, Jean Grey appeared one last time, standing in a field of white light. But this time, Logan didn't reach for her with guilt or sorrow. He simply smiled, took a breath, and let her go.
 
 He woke up on a private runway, the scars of the past finally starting to heal. With Yukio standing by his side as his self-appointed bodyguard, Logan boarded a plane out of Japan —a different man, carrying bone claws beneath his skin.
+
+Two years later, in 2015, Logan walked through an airport, heading for a flight. On the screens around the terminal, an advertisement played for a company called Trask Industries. Then every metal object around him froze in mid-air.
+
+Erik Lehnsherr, Magneto, stepped out of the crowd. Behind him rolled a man Logan had seen die: Charles Xavier, alive again. They had come with a warning. Something was being built that threatened every mutant on Earth, and they needed him.
+
+Logan let his bone claws slide back into his hands, and listened.
 
 :::
 

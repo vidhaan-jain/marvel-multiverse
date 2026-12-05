@@ -316,7 +316,7 @@ members: Charles Xavier (founder), Hank McCoy, Jean Grey, Kitty Pryde
   - **B.2**: Firefist's future (2054), which Cable comes back from.
 
 ## X-Men ’97 (a side story, like Marvel Rivals)
-`content/xmen97/` tells X-Men: The Animated Series (1992–97) and X-Men ’97 in 11 episodes. It is set in **Earth-92131** and has its own page, `#/xmen97`, and its own tab in the glossary.
+`content/xmen97/` tells X-Men: The Animated Series (1992–97) and X-Men ’97 in 18 episodes (1–12 the original series, 13–18 X-Men ’97). It is set in **Earth-92131** and has its own page, `#/xmen97`, and its own tab in the glossary.
 - Episode files work like the Rivals ones: front matter (`type: xmen97`, `number`, `title`, `tagline`, `time`, `banner`, `cast`, `source`), then a `::: earth-92131` block.
 - To add an episode, add a new numbered file.
 - Glossary entries for this world end in "(Earth-92131)" so they don't mix with the film versions.
@@ -344,3 +344,10 @@ The `reference` folder, the checklist and the layout editor are not included in 
 
 ## The look
 The site's calm, modern look (dark surfaces, thin borders, one font, the universe colours as accents) is the last block of `src/site.css`, starting at "FINISHED LOOK". To get the old, more colourful look back, delete that block. A copy of the old file is in `content/.backups/site-before-clean-look.css`.
+
+## Claude's writing in Word
+`drafts/Claude's writing - MCU A Retelling.docx` collects everything Claude has written for the site, so you can read and check it in Word:
+- Part 1: the events added to chapters you had already written.
+- Part 2: X-Men ’97.
+- Part 3: Marvel Rivals.
+- Part 4: new chapters, added as they're written.

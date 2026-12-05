@@ -128,11 +128,11 @@ Remember his hands, crushed on a wet road outside New York, and the rumor he cha
 
 Behind its gate, the Ancient One, who had led Agamotto’s order as Sorcerer Supreme for centuries, heard him out. Strange had come to be healed, but when she spoke of the spirit and of realities no scan had ever revealed, he scoffed at her. Faced with that arrogance, she showed him instead. She pushed his spirit out of his body and flung it through the multiverse. Thrown back into his body, the man of science begged to be taught.
 
-She still shut her door on him, because his pride and his hunger reminded her of Kaecilius, a former pupil who had turned on her and fled with a ritual torn from her library. But one of her disciples argued that someone as gifted as Strange might help them stop that thief, so she opened her door after all.
+She still shut her door on him, because his pride and his hunger reminded her of Kaecilius, a former pupil who had turned on her and fled with a ritual torn from her library. But Karl Mordo, one of her most devoted disciples and the sorcerer who had led Strange to her door, argued that someone as gifted as Strange might help them stop that thief, so she opened her door after all.
 
 Once inside, Strange learned at a startling pace, driven by the same hunger that had put him at the top of his field. That hunger kept him in the library deep into the night, devouring one text after another. At last he opened the Book of Cagliostro, the volume Kaecilius had torn the ritual from. Its boldest lesson bent time itself, and it called for the Eye of Agamotto, the amulet in which the order’s founder had sealed the Time Stone.
 
-Hanging the Eye around his neck without asking, Strange unwound time on the book until the missing pages grew back under his hands. His teachers caught him poring over them and warned that toying with such forces could trap a sorcerer inside a single minute forever. They led him to a hall whose doorways opened onto distant cities, and explained that Kaecilius had stolen the ritual to call Dormammu, the devouring lord of the Dark Dimension. In that realm, time didn’t exist, and its ruler promised life without end to whoever let him in. To Kaecilius, who saw time as the enemy that took everything, a kingdom beyond its reach was worth any price.
+Hanging the Eye around his neck without asking, Strange unwound time on the book until the missing pages grew back under his hands. Mordo and Wong, the stern keeper of the library, caught him poring over them and warned that toying with such forces could trap a sorcerer inside a single minute forever. They led him to a hall whose doorways opened onto distant cities, and explained that Kaecilius had stolen the ritual to call Dormammu, the devouring lord of the Dark Dimension. In that realm, time didn’t exist, and its ruler promised life without end to whoever let him in. To Kaecilius, who saw time as the enemy that took everything, a kingdom beyond its reach was worth any price.
 
 To bring that kingdom to Earth, he would have to break the shield Agamotto had raised over the planet, anchored by three Sanctums in London, New York and Hong Kong. Those houses held the front line. While the Avengers faced dangers of flesh and steel, the sorcerers stood against the kind no army could see.
 
@@ -144,11 +144,11 @@ While Strange listened, a Zealot crept up behind him and stabbed him. Strange op
 
 The Ancient One came to the Sanctum and offered Strange its empty post. He refused to become a warrior, because his oath as a doctor was to save lives, and he threw her secret in her face. She warned him to choose his words carefully and walked away.
 
-Moments later, the Zealots returned. As Kaecilius closed in, the Ancient One reappeared to face him herself, the mark of the Dark Dimension burning on her forehead as they fought, in plain sight of the student who had accused her. For all the borrowed power behind that mark, Kaecilius still ran her through, and Strange rushed her to the same hospital.
+Mordo arrived to help, and moments later the Zealots returned. Strange and Mordo fought side by side, chasing them through the Mirror Dimension. As Kaecilius closed in, the Ancient One reappeared to face him herself, the mark of the Dark Dimension burning on her forehead as they fought, in plain sight of the student who had accused her. For all the borrowed power behind that mark, Kaecilius still ran her through, and Strange rushed her to the same hospital.
 
 While the doctors worked, her spirit met his one last time. She told him she had spent centuries looking ahead to this moment, and could see nothing beyond it. She gave him the lesson he hadn’t been able to hear before: his fear of failing had kept him small, and none of this had ever been about him. Like Pangborn, who had gone home with his miracle, he could take back his old life, she said. Or he could serve something greater. All the while, she was stretching that single moment into a thousand, just to watch the snow fall over the city.
 
-By the time she let go, Kaecilius was already on his way to Hong Kong. Strange raced after him, but arrived too late to save the third Sanctum. With London already lost and only New York still standing, Agamotto’s shield gave way. Dormammu’s realm poured through the gap, and Strange watched it swallow the streets one by one.
+By the time she let go, Kaecilius was already on his way to Hong Kong. Strange, Mordo and Wong raced after him, but arrived too late to save the third Sanctum. With London already lost and only New York still standing, Agamotto’s shield gave way. Dormammu’s realm poured through the gap, and Strange watched it swallow the streets one by one.
 
 Opening the Eye on his chest, he ran the clock backwards over the ruined city, but the Zealots, bound to a kingdom without time, slipped out of the rewind. Kaecilius struck back with a blast that stopped the spell before it was finished, leaving every half-mended tower frozen where it stood.
 
@@ -156,10 +156,16 @@ Since the spell had stalled on Earth, Strange let his cloak carry him up into th
 
 Dormammu destroyed him. And it all started over, with Strange standing before him unharmed, saying he had come to bargain. Again and again, the ruler of that realm struck him down, and again and again the sorcerer returned with his offer. The terms never changed. Dormammu could leave Earth and take his servants with him, or he could spend eternity in that one minute with Strange. For a being who had never known time, sixty seconds on repeat became a prison, and at last he gave in. He left Earth as agreed and took Kaecilius and his Zealots with him, turned into mindless creatures living forever in his darkness.
 
+Mordo watched it all and felt the ground fall away beneath him. He had learned that his teacher drew her long life from the very darkness she had forbidden. Now he had watched Strange bend time itself to win. To Mordo, the laws of nature were sacred, and the people he had trusted most had both broken them. "The bill comes due," he warned, and he walked away from Kamar-Taj and everything he had served.
+
 A man who wouldn’t accept the loss of his hands had saved the planet by accepting defeat after defeat after defeat.
 
 Back in Hong Kong, Strange let the Eye finish its work, and the half-mended streets rose the rest of the way out of the rubble. With the city whole again, he carried the Eye back to Kamar-Taj, where no Sorcerer Supreme waited anymore. Choosing something greater over his old life, he took the keeper’s post he had once refused, and settled into the New York Sanctum on Bleecker Street as its master.
 
 From that house, in a year when the Avengers lay broken, the surgeon became the planet’s mystic protector. His hands still shook. By staying in the Sanctum, he had given up the cure he had come to Nepal to find.
+
+Months later, in August 2017, Jonathan Pangborn sat in a quiet room, using the magic that had given him back the use of his body. A visitor came to see him. It was Mordo. With a single spell, he tore the power out of Pangborn and left him broken on the floor.
+
+The trouble with the world, Mordo had decided, was that there were too many sorcerers. He meant to fix that, one at a time.
 
 :::
