@@ -1,3 +1,5 @@
+import { useEffect } from 'react';
+import { unlock } from '../lib/fun.js';
 import threads from '../../content/threads.json';
 import SiteHeader from '../components/SiteHeader.jsx';
 import { bySlug, label } from '../lib/book.js';
@@ -8,8 +10,11 @@ import { href } from '../lib/router.js';
 // The list lives in content/threads.json; each thread links to the paragraph where the book leaves it.
 const where = (t) => {
   const s = bySlug[t.slug];
+  return locate(s, t.find);
+};
+const locate = (s, find) => {
   if (!s) return null;
-  const q = (t.find || '').toLowerCase();
+  const q = (find || '').toLowerCase();
   for (let si = 0; si < s.sections.length; si++)
     for (let bi = 0; bi < s.sections[si].blocks.length; bi++) {
       const b = s.sections[si].blocks[bi];
@@ -19,7 +24,9 @@ const where = (t) => {
 };
 
 export default function Threads() {
-  const groups = [...new Set(threads.map((t) => t.group))];
+  useEffect(() => unlock('threads'), []);
+  const ORDER = ['Post-credits scenes', 'Story threads', 'Expected in Doomsday'];
+  const groups = [...new Set(threads.map((t) => t.group))].sort((a, b) => ORDER.indexOf(a) - ORDER.indexOf(b));
   return (
     <div className="page threads-page">
       <SiteHeader active="threads" />
@@ -28,7 +35,7 @@ export default function Threads() {
           <h1>Loose ends</h1>
           <p>
             Post-credits scenes and stories the book has told that nothing has followed up yet. Each one opens the book at the moment it was left
-            hanging.
+            hanging. The last few are expected to be picked up in Doomsday.
           </p>
         </header>
         {groups.map((g) => (
@@ -39,17 +46,26 @@ export default function Threads() {
                 .filter((t) => t.group === g)
                 .map((t) => {
                   const w = where(t);
+                  const also = t.also && locate(bySlug[t.also.slug], t.also.find);
+                  const link = (w2, slug) => href('read', slug) + (w2?.p ? '?p=' + w2.p : '');
                   return (
-                    <a key={t.title} className="thread-card" href={w ? href('read', t.slug) + (w.p ? '?p=' + w.p : '') : '#'} style={themeVars(w?.universe || 'earth-616')}>
+                    <div key={t.title} className={`thread-card ${g === 'Expected in Doomsday' ? 'soon' : ''}`} style={themeVars(w?.universe || 'earth-616')}>
                       <span className="thread-src">{t.source}</span>
-                      <b>{t.title}</b>
+                      <a className="thread-title" href={w ? link(w, t.slug) : '#'}>
+                        {t.title}
+                      </a>
                       <span className="thread-note">{t.note}</span>
-                      {w && (
-                        <span className="thread-where">
-                          Left in {label(w.s)} · {w.s.title} →
-                        </span>
+                      {also && (
+                        <a className="thread-where also" href={link(also, t.also.slug)}>
+                          {t.also.label} · {also.s.title} →
+                        </a>
                       )}
-                    </a>
+                      {w && (
+                        <a className="thread-where" href={link(w, t.slug)}>
+                          Left in {label(w.s)} · {w.s.title} →
+                        </a>
+                      )}
+                    </div>
                   );
                 })}
             </div>

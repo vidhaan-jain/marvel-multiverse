@@ -46,7 +46,7 @@ const TOUR = [
   { focus: { type: 'all' }, title: 'Grow it yourself', text: 'Use the time slider at the bottom to grow the tree through the story, or press ▶ to watch it grow. Gold-ringed dots are told in the book: click one and press "Read in the book".' },
 ];
 
-export default function YggdrasilTree({ layout, matchSet, selectedId, onSelect, focus, colourMode = 'book' }) {
+export default function YggdrasilTree({ layout, matchSet, selectedId, onSelect, focus, colourMode = 'book', journey = null }) {
   const wrapRef = useRef(null);
   const svgRef = useRef(null);
   const gRef = useRef(null);
@@ -210,6 +210,7 @@ export default function YggdrasilTree({ layout, matchSet, selectedId, onSelect, 
         const ys = pts.map((p) => p.y);
         flyToBox(Math.min(...xs) - pad, Math.min(...ys) - pad, Math.max(...xs) + pad, Math.max(...ys) + pad, maxK);
       };
+      if (f.type === 'journey') return box(layout.dots.filter((d) => f.ids.has(d.id)).map((d) => ({ x: d.x, y: d.y })), 220, 1.2);
       if (f.type === 'whatif') return box(layout.lines.filter((l) => l.kind === 'whatif').slice(0, 6).flatMap((l) => [l.start, l.tip]), 120);
       if (f.type === 'realms') return box([...layout.realms, ...layout.dimensions.map((d) => ({ x: d.cx, y: d.cy }))].slice(0, 6), 220, 1.3);
       if (f.type === 'incursion') return box(layout.incursions.map((c) => ({ x: c.x, y: c.y })), 320, 1.2);
@@ -482,6 +483,21 @@ export default function YggdrasilTree({ layout, matchSet, selectedId, onSelect, 
                   <circle r={18} />
                 </g>
               ))}
+          </g>
+        )}
+
+        {journey && journey.points.length > 1 && (
+          <g className="journey">
+            <path className="journey-glow" d={'M' + journey.points.map((p) => `${p.x},${p.y}`).join(' L')} />
+            <path className="journey-path" d={'M' + journey.points.map((p) => `${p.x},${p.y}`).join(' L')} />
+            {journey.points.map((p, i) => (
+              <g key={p.id} transform={`translate(${p.x},${p.y})`} className="journey-stop" onClick={() => onSelect(p.id)}>
+                <circle r={11} />
+                <text y={4} textAnchor="middle">
+                  {i + 1}
+                </text>
+              </g>
+            ))}
           </g>
         )}
 

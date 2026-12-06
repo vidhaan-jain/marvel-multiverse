@@ -3,6 +3,7 @@ import UniversePill from '../components/UniversePill.jsx';
 import book, { stories, bySlug, storiesInPart, lastRead, label, sagaPic, rivals, xmen97 } from '../lib/book.js';
 import { useArtMode } from '../lib/artMode.js';
 import { href } from '../lib/router.js';
+import { Daily } from './Play.jsx';
 
 export default function Home() {
   const [mode] = useArtMode();
@@ -34,6 +35,27 @@ export default function Home() {
           )}
           <a className="btn" href={href('yggdrasil')}>
             Explore Yggdrasil
+          </a>
+        </div>
+      </section>
+
+      <section className="wide home-fun">
+        <Daily compact />
+        <div className="home-fun-links">
+          <a className="play-card" href={href('play')}>
+            <span className="play-icon">🎮</span>
+            <b>Play</b>
+            <span>Which universe are you from? Sort the timeline. Guess who.</span>
+          </a>
+          <a className="play-card" href={href('collection')}>
+            <span className="play-icon">🃏</span>
+            <b>Your collection</b>
+            <span>Read chapters to unlock every character, object, place and team.</span>
+          </a>
+          <a className="play-card" href={href('feedback')}>
+            <span className="play-icon">✉️</span>
+            <b>Feedback</b>
+            <span>Tell Vidhaan what you think. Anonymous.</span>
           </a>
         </div>
       </section>

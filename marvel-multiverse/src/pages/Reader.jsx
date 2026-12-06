@@ -4,6 +4,8 @@ import Rich from '../components/Rich.jsx';
 import TermCard from '../components/TermCard.jsx';
 import UniversePill from '../components/UniversePill.jsx';
 import { isDoom, setDoom, DOOM_SLUG } from '../lib/doomsday.js';
+import { markRead, unlock } from '../lib/fun.js';
+import WhatIfBox from '../components/WhatIfBox.jsx';
 import { stories as bookStories } from '../lib/book.js';
 import { bySlug, neighbours, neighboursIn, inUniverse, partByNumber, sagaOfPart, label, saveProgress, isSide, SIDE } from '../lib/book.js';
 import { THEMES, themeOf, themeVars, UNIVERSE_ORDER } from '../lib/themes.js';
@@ -15,6 +17,7 @@ import { parseLayout, toLayout } from '../lib/figure.js';
 import { useArtMode, showPicture } from '../lib/artMode.js';
 import { storyPic } from '../lib/book.js';
 import Cast from '../components/Cast.jsx';
+import subheadings from '../../content/subheadings.json';
 import { platesFor, Plate } from '../components/Plates.jsx';
 
 // "Edit layout" only exists while running the site on your own computer (npm run dev)
@@ -207,10 +210,12 @@ export default function Reader({ slug, query }) {
   useEffect(() => {
     if (!story) return;
     saveProgress(slug);
+    markRead(slug);
     // reaching Doomsday (or anything after it) collapses the multiverse
     const at = bookStories.findIndex((x) => x.slug === slug);
     const doomAt = bookStories.findIndex((x) => x.slug === DOOM_SLUG);
     if (doomAt >= 0 && at >= doomAt && !isDoom()) setDoom(true);
+    if (slug === DOOM_SLUG) unlock('doomsday');
     setCurrent(story.sections[0]?.universe || (story.type === 'intro' ? 'intro' : 'earth-616'));
     // jump to a paragraph from search results, otherwise start at the top
     const target = query.p && document.getElementById('b-' + query.p);
@@ -223,6 +228,20 @@ export default function Reader({ slug, query }) {
       localStorage.setItem('mcu-text-size', size);
     } catch {}
   }, [size]);
+
+  // optional headings between the scenes of a chapter (off unless the reader turns them on)
+  const [heads, setHeads] = useState(() => {
+    try {
+      return localStorage.getItem('mcu-subheadings') === '1';
+    } catch {
+      return false;
+    }
+  });
+  useEffect(() => {
+    try {
+      localStorage.setItem('mcu-subheadings', heads ? '1' : '0');
+    } catch {}
+  }, [heads]);
 
   // The page colour follows the universe you are reading, like the book's coloured pages
   useEffect(() => {
@@ -269,6 +288,7 @@ export default function Reader({ slug, query }) {
   let lastUniverse = null;
   const seen = new Set(); // each glossary entry is linked on its first mention only
   const sections = editing && draft ? draft : story.sections;
+  const headAt = Object.fromEntries((subheadings[slug] || []).map((x) => [x.p, x.h]));
   const pickedBlock = picked && draft ? draft[picked.si]?.blocks[picked.bi] : null;
 
   return (
@@ -278,6 +298,11 @@ export default function Reader({ slug, query }) {
         {CAN_EDIT && !editing && (
           <button className="edit-btn" onClick={() => setEditing(true)}>
             ✏️ Edit layout
+          </button>
+        )}
+        {!editing && subheadings[slug]?.length > 0 && (
+          <button className={`heads-btn ${heads ? 'on' : ''}`} onClick={() => setHeads((h) => !h)} aria-pressed={heads} title="Show headings between scenes">
+            <span aria-hidden="true">¶</span> Headings
           </button>
         )}
         <div className="size-ctl" aria-label="Text size">
@@ -330,8 +355,10 @@ export default function Reader({ slug, query }) {
           lastUniverse = u;
           const renderBlock = (bi) => {
             const b = sec.blocks[bi];
+            const sub = heads && !editing ? headAt[`${si}-${bi}`] : null;
             return (
               <Fragment key={bi}>
+                    {sub && <h2 className="sub-head">{sub}</h2>}
                     <Block
                       b={b}
                       mode={editing ? 'all' : artMode}
@@ -430,6 +457,8 @@ export default function Reader({ slug, query }) {
             </section>
           );
         })}
+
+        <WhatIfBox slug={slug} />
 
         <nav className="pager">
           {prev ? (

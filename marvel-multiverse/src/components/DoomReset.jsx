@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { useDoom, setDoom } from '../lib/doomsday.js';
 import { stories } from '../lib/book.js';
 import { href } from '../lib/router.js';
+import { unlock } from '../lib/fun.js';
 
 // After Doomsday: a button on every page that puts the multiverse back the way it was,
 // and a flash of green the moment it falls apart.
@@ -21,6 +22,7 @@ export default function DoomReset() {
 
   const reset = () => {
     setDoom(false);
+    unlock('reset');
     try {
       localStorage.removeItem('mcu-last-read');
     } catch {}

@@ -53,7 +53,12 @@
     "source": "Shang-Chi and the Legend of the Ten Rings",
     "slug": "chapter-54-soldiers",
     "find": "Xialing",
-    "note": "Shang-Chi's sister took over their father's empire. What she has done with it is untold."
+    "note": "Shang-Chi's sister took over their father's empire. The only sign of it since is that her Ten Rings sold Paladin the adamantium vest he wore against Vision. What she means to do with the rings is still untold.",
+    "also": {
+      "slug": "chapter-71-the-ghost-of-ultron",
+      "find": "vest of adamantium",
+      "label": "Mentioned again in Chapter 71"
+    }
   },
   {
     "group": "Post-credits scenes",
@@ -88,7 +93,7 @@
     "note": "Sterns told Sam that other worlds were coming. He has not said any more."
   },
   {
-    "group": "Post-credits scenes",
+    "group": "Expected in Doomsday",
     "title": "Monica in the X-Men's world",
     "source": "The Marvels",
     "slug": "chapter-62-marvels",
@@ -104,7 +109,7 @@
     "note": "A third man shared Marc's body, and he killed Harrow. Marc and Steven still do not know about him."
   },
   {
-    "group": "Post-credits scenes",
+    "group": "Expected in Doomsday",
     "title": "Spider-Man in space",
     "source": "Spider-Man: Brand New Day",
     "slug": "chapter-70-brand-new-day",
@@ -176,7 +181,7 @@
     "note": "Earth has declared war on the Skrulls, and G'iah and Sonya are trying to protect them in secret, while Fury looks for them a home in space."
   },
   {
-    "group": "Story threads",
+    "group": "Expected in Doomsday",
     "title": "Doom wakes Wanda",
     "source": "VisionQuest",
     "slug": "chapter-71-the-ghost-of-ultron",
@@ -200,11 +205,11 @@
     "note": "Adam joined the new Guardians. His story has only just begun."
   },
   {
-    "group": "Story threads",
+    "group": "Expected in Doomsday",
     "title": "The Council of Kangs",
     "source": "Ant-Man and the Wasp: Quantumania",
     "slug": "chapter-66-the-quantum-realm",
     "find": "Council of Kangs",
-    "note": "Thousands of Kangs gathered outside time after the Conqueror died. They have not been seen since."
+    "note": "Thousands of Kangs gathered outside time after the Conqueror died, and swore to stop the heroes of Earth-616. They have not been seen since."
   }
 ]

@@ -12,6 +12,15 @@ import XMen97 from './pages/XMen97.jsx';
 import Follow from './pages/Follow.jsx';
 import DoomReset from './components/DoomReset.jsx';
 import Threads from './pages/Threads.jsx';
+import Stats from './pages/Stats.jsx';
+import Play from './pages/Play.jsx';
+import Trophies from './pages/Trophies.jsx';
+import Collection from './pages/Collection.jsx';
+import Feedback from './pages/Feedback.jsx';
+import EasterEggs from './components/EasterEggs.jsx';
+import Toasts from './components/Toasts.jsx';
+import SiteTour from './components/SiteTour.jsx';
+import { useAnalytics } from './lib/analytics.js';
 
 // Pages of the site:
 //   #/                     Home
@@ -22,15 +31,20 @@ import Threads from './pages/Threads.jsx';
 //   #/yggdrasil            The Yggdrasil timeline tree
 //   #/timeline             The timeline as a list
 //   #/follow/<entry>?src=main|whatif|rivals   Read the story following one character
+//   #/stats               Visitor counts (not in the menu)
 //   #/threads             Loose ends: threads the book has left hanging
 //   #/rivals              The Marvel Rivals story, told separately from the book
 //   #/xmen97              X-Men: The Animated Series and X-Men '97, another side story
 //   #/read/<story>?only=earth-10005   read only the parts of the book set in one universe
 export default function App() {
+  useAnalytics();
   return (
     <>
       <Page />
       <DoomReset />
+      <EasterEggs />
+      <Toasts />
+      <SiteTour />
     </>
   );
 }
@@ -46,6 +60,11 @@ function Page() {
   if (page === 'read' && arg) return <Reader slug={arg} query={query} />;
   if (page === 'read') return <Contents query={query} />;
   if (page === 'threads') return <Threads />;
+  if (page === 'stats') return <Stats />;
+  if (page === 'play') return <Play game={path[1]} />;
+  if (page === 'trophies') return <Trophies />;
+  if (page === 'collection') return <Collection />;
+  if (page === 'feedback') return <Feedback />;
   if (page === 'rivals') return <Rivals />;
   if (page === 'xmen97') return <XMen97 />;
   if (page === 'follow' && arg) return <Follow id={arg} query={query} key={arg + (query.src || '')} />;

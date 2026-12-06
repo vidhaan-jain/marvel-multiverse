@@ -109,30 +109,12 @@
     {
       "number": 14,
       "title": "Doom",
-      "upcoming": [
-        {
-          "type": "chapter",
-          "number": 73,
-          "title": "Web of Worlds",
-          "sources": [
-            "Spider-Man: Beyond the Spider-Verse"
-          ]
-        }
-      ]
+      "upcoming": []
     },
     {
       "number": 15,
       "title": "Battleworld",
-      "upcoming": [
-        {
-          "type": "chapter",
-          "number": null,
-          "title": "Battleworld",
-          "sources": [
-            "Avengers: Secret Wars"
-          ]
-        }
-      ]
+      "upcoming": []
     }
   ]
 }

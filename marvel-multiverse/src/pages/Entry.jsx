@@ -1,6 +1,7 @@
+import { unlock } from '../lib/fun.js';
 import SiteHeader from '../components/SiteHeader.jsx';
 import UniversePill from '../components/UniversePill.jsx';
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import glossary, { byId } from '../lib/glossary.js';
 import FamilyTree from '../components/FamilyTree.jsx';
 import { bySlug, label } from '../lib/book.js';
@@ -130,6 +131,15 @@ export default function Entry({ id }) {
   const e = byId[id];
   const [mode] = useArtMode();
   const [zoom, setZoom] = useState(null);
+  useEffect(() => {
+    if (!e) return;
+    try {
+      const seen = new Set(JSON.parse(localStorage.getItem('fun-gl-seen') || '[]'));
+      seen.add(e.id);
+      localStorage.setItem('fun-gl-seen', JSON.stringify([...seen]));
+      if (seen.size >= 10) unlock('glossary-10');
+    } catch {}
+  }, [id]); // eslint-disable-line react-hooks/exhaustive-deps
   if (!e)
     return (
       <div className="page">
