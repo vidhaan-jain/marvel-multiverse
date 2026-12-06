@@ -22,6 +22,7 @@ const STEPS = [
     icon: '🔎',
     title: 'Inside a chapter',
     list: [
+      ['♪ Song', 'a song that goes with the chapter, to play while you read'],
       ['A− A+', 'make the text smaller or bigger'],
       ['¶ Headings', 'shows headings between the scenes'],
       ['Underlined names', 'open a card about that character, place or object'],
@@ -31,11 +32,12 @@ const STEPS = [
   },
   { sel: 'glossary', icon: '📇', title: 'Glossary', body: 'Every character, object, place and team in the book, with which chapters they appear in. Teams show who joined and left over time.' },
   { sel: 'universes', icon: '🌌', title: 'Universes', body: 'What each Earth is (Earth-616, Earth-10005, Earth-828 and the rest) and the colour it uses across the site.' },
-  { sel: 'yggdrasil', icon: '🌳', title: 'Yggdrasil', body: 'The tree of every reality. Drag to move and scroll to zoom. Type a name like Loki or Tesseract in the journey box to trace their path through the tree.' },
-  { sel: 'timeline', icon: '🕰️', title: 'Timeline', body: 'The book laid out in time, one lane per universe. Click an event to jump to that part of the chapter.' },
+  { sel: 'yggdrasil', icon: '🌳', title: 'Yggdrasil', body: 'The tree of every reality. Drag to move and scroll to zoom, and click any point to see what happened there.' },
+  { sel: 'timeline', icon: '🕰️', title: 'Timeline', body: 'The book laid out in time, one lane per universe. Click an event to jump to that part of the chapter. Type a name like Loki or Tesseract in the 🧭 box to follow them through the whole timeline.' },
   { sel: 'threads', icon: '🧵', title: 'Loose ends', body: 'Post-credits scenes and story threads that have not been resolved yet, and what is expected in Doomsday.' },
   { sel: 'play', icon: '🎮', title: 'Play', body: 'Games made from the book: find out which universe you are from, put events in order, guess the character, and a new variant every day.' },
-  { sel: 'trophies', icon: '🏆', title: 'Achievements and cards', body: 'Reading unlocks trading cards for everyone in a chapter, and doing things around the site earns achievements. There are secret phrases you can type anywhere, too. Try your favourite line.' },
+  { sel: 'trophies', icon: '🏆', title: 'Achievements and cards', body: 'Reading unlocks trading cards for everyone in a chapter, and doing things around the site earns achievements.' },
+  { sel: 'secret', icon: '🔮', title: 'Secret lines', body: 'The site has hidden Easter eggs. Press this button, type a famous word or line from the films (try "I am Groot"), and press Enter. The trophy page has a clue for each one.' },
   { sel: 'feedback', icon: '✉️', title: 'Feedback', body: 'Tell the writer what you think. It is anonymous.' },
   { sel: 'help', icon: '🧭', title: 'You are ready', body: 'Press this button any time to see the tour again. Enjoy the story.' },
 ];
@@ -100,7 +102,9 @@ export default function SiteTour() {
   let style = {};
   if (rect) {
     const left = Math.max(12, Math.min(window.innerWidth - W - 12, rect.left + rect.width / 2 - W / 2));
-    style = { left, top: rect.bottom + 16, width: W };
+    const below = rect.top < window.innerHeight / 2;
+    style = below ? { left, top: rect.bottom + 16, width: W } : { left, bottom: window.innerHeight - rect.top + 16, width: W };
+    style.below = below;
   }
 
   return (
@@ -113,7 +117,7 @@ export default function SiteTour() {
       ) : (
         <div className="stour-dim" onClick={() => close(false)} />
       )}
-      <div className={`stour-card ${rect ? 'pinned' : 'center'}`} style={style}>
+      <div className={`stour-card ${rect ? 'pinned' : 'center'} ${rect && !style.below ? 'above' : ''}`} style={{ ...style, below: undefined }}>
         {rect && <span className="stour-arrow" style={{ left: rect.left + rect.width / 2 - (style.left || 0) - 8 }} />}
         <div className="stour-icon">{s.icon}</div>
         <h3>{s.title}</h3>

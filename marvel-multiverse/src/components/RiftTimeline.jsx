@@ -2,6 +2,8 @@ import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import data from '../data/book-timeline.json';
 import bookData from '../data/book.json';
 import { layoutRift, styleOf } from '../lib/riftLayout.js';
+import { journeyStops, journeyPool } from '../lib/journey.js';
+import { unlock } from '../lib/fun.js';
 import { useDoom, DOOM_SLUG, SURVIVE_RIFT, collapseSeen, markCollapseSeen } from '../lib/doomsday.js';
 
 // The book's own timeline, drawn the way it looks on the timeline pages:
@@ -199,6 +201,38 @@ export default function RiftTimeline({ query = '', focusId = null }) {
     if (hits.length) goHit(0);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [q]);
+  // ---------- follow a character or object through the timeline
+  const [jq, setJq] = useState('');
+  const [journey, setJourney] = useState(null); // { entry, ids:Set }
+  const [stop, setStop] = useState(0);
+  const jOptions = useMemo(() => {
+    const t = jq.trim().toLowerCase();
+    if (t.length < 2) return [];
+    return journeyPool
+      .filter((e) => [e.name, ...(e.aliases || [])].some((n) => n.toLowerCase().includes(t)))
+      .map((e) => ({ e, n: journeyStops(e).length }))
+      .filter((o) => o.n >= 2)
+      .sort((a, b) => b.n - a.n)
+      .slice(0, 10);
+  }, [jq]);
+  const jStops = useMemo(() => (journey ? L.events.filter((e) => journey.ids.has(e.id)).sort((a, b) => a.y - b.y) : []), [journey, L]);
+  const goStop = (k) => {
+    if (!jStops.length) return;
+    const i = (k + jStops.length) % jStops.length;
+    setStop(i);
+    setActive(jStops[i].id);
+    scrollRef.current?.scrollTo({ top: jStops[i].y - scrollRef.current.clientHeight / 2, behavior: 'smooth' });
+  };
+  const startJourney = (e) => {
+    setJourney({ entry: e, ids: new Set(journeyStops(e)) });
+    setJq('');
+    unlock(e.cat === 'objects' ? 'object-journey' : 'journey');
+  };
+  useEffect(() => {
+    if (journey) goStop(0);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [journey]);
+  const inJourney = (e) => !journey || journey.ids.has(e.id);
   // ---------- jump to a chapter
   const chapters = useMemo(
     () =>
@@ -263,6 +297,42 @@ export default function RiftTimeline({ query = '', focusId = null }) {
         </div>
       </div>
       <div className="rift-tools">
+        <div className="rj-pick">
+          {journey ? (
+            <div className="rj-on">
+              <span>
+                🧭 <b>{journey.entry.name}</b> · stop {jStops.length ? stop + 1 : 0} of {jStops.length}
+              </span>
+              <button onClick={() => goStop(stop - 1)} aria-label="Previous stop">
+                ▲
+              </button>
+              <button onClick={() => goStop(stop + 1)} aria-label="Next stop">
+                ▼
+              </button>
+              <a href={'#/glossary/' + journey.entry.id}>About</a>
+              <button onClick={() => setJourney(null)} aria-label="Stop following">
+                ✕
+              </button>
+            </div>
+          ) : (
+            <>
+              <input placeholder="🧭 Follow a character or object…" value={jq} onChange={(e) => setJq(e.target.value)} />
+              {jq.trim().length > 1 && (
+                <div className="rj-list">
+                  {jOptions.length === 0 && <span className="dim">Nobody by that name shows up enough on the timeline.</span>}
+                  {jOptions.map((o) => (
+                    <button key={o.e.id} onClick={() => startJourney(o.e)}>
+                      <b>{o.e.name}</b>
+                      <span>
+                        {o.e.cat === 'objects' ? 'Object' : 'Character'} · {o.n} stops
+                      </span>
+                    </button>
+                  ))}
+                </div>
+              )}
+            </>
+          )}
+        </div>
         <select className="rift-chapter" value="" onChange={(e) => goChapter(e.target.value)} aria-label="Go to a chapter">
           <option value="">Go to a chapter…</option>
           {chapters.map((c) => (
@@ -478,14 +548,25 @@ export default function RiftTimeline({ query = '', focusId = null }) {
               );
             })}
 
+            {jStops.length > 1 && (
+              <g className="rj-path">
+                <path className="journey-glow" d={'M' + jStops.map((e) => `${e.x},${e.y}`).join(' L')} />
+                <path className="journey-path" d={'M' + jStops.map((e) => `${e.x},${e.y}`).join(' L')} />
+              </g>
+            )}
             {L.events.map((e) => (
-              <g key={e.id} className={`rift-tick ${match(e) ? "" : "dim"} ${L.doom && !SURVIVE_RIFT.has(e.lane) && e.lane !== "beginning" ? "ghost" : ""}`}>
+              <g key={e.id} className={`rift-tick ${match(e) && inJourney(e) ? "" : "dim"} ${L.doom && !SURVIVE_RIFT.has(e.lane) && e.lane !== "beginning" ? "ghost" : ""}`}>
                 <line x1={e.x + e.side * 26} x2={e.x + e.side * 9} y1={e.y} y2={e.y} markerEnd="url(#ah-1c2445)" />
                 <circle cx={e.x} cy={e.y} r={active === e.id ? 7 : 3.4} className={active === e.id ? 'on' : ''} />
               </g>
             ))}
           </svg>
 
+          {jStops.map((e, i) => (
+            <button key={'j' + e.id} className={`rj-stop ${i === stop ? 'on' : ''}`} style={{ left: e.x - 12, top: e.y - 12 }} onClick={() => goStop(i)} title={e.title}>
+              {i + 1}
+            </button>
+          ))}
           {L.events.map((e) => {
             const Tag = e.link ? 'a' : 'div';
             const props = e.link ? { href: `#/read/${e.link.slug}${e.link.p ? '?p=' + e.link.p : ''}` } : {};
@@ -493,7 +574,7 @@ export default function RiftTimeline({ query = '', focusId = null }) {
               <Tag
                 key={e.id}
                 {...props}
-                className={`rift-label ${L.doom && !SURVIVE_RIFT.has(e.lane) && e.lane !== 'beginning' ? 'ghost' : ''} ${e.side > 0 ? 'right' : 'left'} ${e.link ? 'linked' : ''} ${match(e) ? '' : 'dim'} ${active === e.id ? 'on' : ''}`}
+                className={`rift-label ${L.doom && !SURVIVE_RIFT.has(e.lane) && e.lane !== 'beginning' ? 'ghost' : ''} ${e.side > 0 ? 'right' : 'left'} ${e.link ? 'linked' : ''} ${match(e) && inJourney(e) ? '' : 'dim'} ${journey && journey.ids.has(e.id) ? 'rj-hit' : ''} ${active === e.id ? 'on' : ''}`}
                 style={{ top: e.y - e.h / 2, left: e.side > 0 ? e.x + 30 : e.x - 30 - 210 }}
                 title={e.link ? 'Read this in the book' : undefined}
                 onMouseEnter={() => setActive(e.id)}

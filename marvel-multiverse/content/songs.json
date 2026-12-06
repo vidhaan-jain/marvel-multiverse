@@ -1,0 +1,487 @@
+{
+ "chapter-01-before-time": {
+  "song": "TVA",
+  "artist": "Natalie Holt",
+  "why": "The theme of the Time Variance Authority, from Loki."
+ },
+ "chapter-02-the-first-heroes-of-earth": {
+  "song": "Eternals",
+  "artist": "Ramin Djawadi",
+  "why": "The main theme of Eternals, for the first heroes to arrive on Earth."
+ },
+ "chapter-03-gods-kings-and-hidden-wars": {
+  "song": "Wakanda",
+  "artist": "Ludwig Göransson",
+  "why": "From Black Panther, for the birth of Wakanda."
+ },
+ "what-if-hela-found-the-ten-rings": {
+  "song": "What If…? Main Title",
+  "artist": "Laura Karpman",
+  "why": "The theme of the What If…? series."
+ },
+ "chapter-04-farewell-beginning-and-revenge": {
+  "song": "Con La Brisa",
+  "artist": "Foudeqush & Ludwig Göransson",
+  "why": "From Black Panther: Wakanda Forever, for Namor and his people."
+ },
+ "chapter-05-families": {
+  "song": "Sons of Odin",
+  "artist": "Patrick Doyle",
+  "why": "From Thor, for two brothers growing up in Asgard."
+ },
+ "what-if-kahhori-reshaped-the-world": {
+  "song": "What If…? Main Title",
+  "artist": "Laura Karpman",
+  "why": "The theme of the What If…? series."
+ },
+ "chapter-06-multiverse-and-time-travel": {
+  "song": "Loki Green Theme",
+  "artist": "Natalie Holt",
+  "why": "From Loki season 2, for the Temporal Loom."
+ },
+ "chapter-07-the-great-war": {
+  "song": "Logan Through Time",
+  "artist": "Harry Gregson-Williams",
+  "why": "From X-Men Origins: Wolverine, where James and Victor fight through every war."
+ },
+ "chapter-08-brooklyn-brothers": {
+  "song": "Star Spangled Man",
+  "artist": "Alan Menken",
+  "why": "The song from Captain America: The First Avenger."
+ },
+ "chapter-09-shadows-of-hydra": {
+  "song": "Captain America",
+  "artist": "Alan Silvestri",
+  "why": "The march from Captain America: The First Avenger."
+ },
+ "chapter-10-the-final-flight": {
+  "song": "I'll Be Seeing You",
+  "artist": "Billie Holiday",
+  "why": "The song of Steve and Peggy's promised dance."
+ },
+ "what-if-captain-carter-were-the-first-avenger": {
+  "song": "What If…? Main Title",
+  "artist": "Laura Karpman",
+  "why": "The theme of the What If…? series."
+ },
+ "chapter-11-desperate-times": {
+  "song": "Agent Carter Main Title",
+  "artist": "Christopher Lennertz",
+  "why": "The theme of Agent Carter."
+ },
+ "chapter-12-the-mutant-divide": {
+  "song": "X-Men: First Class",
+  "artist": "Henry Jackman",
+  "why": "The main theme of X-Men: First Class."
+ },
+ "chapter-13-a-fantastic-family": {
+  "song": "Fantastic Four",
+  "artist": "Michael Giacchino",
+  "why": "The main theme of The Fantastic Four: First Steps."
+ },
+ "chapter-14-the-cold-war-ghost": {
+  "song": "The Winter Soldier",
+  "artist": "Henry Jackman",
+  "why": "The theme of the Winter Soldier."
+ },
+ "what-if-agatha-went-to-hollywood": {
+  "song": "What If…? Main Title",
+  "artist": "Laura Karpman",
+  "why": "The theme of the What If…? series."
+ },
+ "chapter-15-the-1973-fracture": {
+  "song": "Time in a Bottle",
+  "artist": "Jim Croce",
+  "why": "Plays in Days of Future Past, 1973, when Quicksilver slows down time."
+ },
+ "chapter-16-weapon-x": {
+  "song": "Logan Through Time",
+  "artist": "Harry Gregson-Williams",
+  "why": "From X-Men Origins: Wolverine."
+ },
+ "chapter-17-the-living-planet": {
+  "song": "Brandy (You're a Fine Girl)",
+  "artist": "Looking Glass",
+  "why": "Ego's favourite song, from Guardians of the Galaxy Vol. 2."
+ },
+ "chapter-18-apocalypse": {
+  "song": "Sweet Dreams (Are Made of This)",
+  "artist": "Eurythmics",
+  "why": "Plays in X-Men: Apocalypse while Quicksilver saves the mansion."
+ },
+ "chapter-19-into-the-unknown": {
+  "song": "I'm Not in Love",
+  "artist": "10cc",
+  "why": "The song on Peter Quill's Walkman in 1988."
+ },
+ "chapter-20-project-pegasus": {
+  "song": "Just a Girl",
+  "artist": "No Doubt",
+  "why": "Plays in Captain Marvel when Carol finally fights back."
+ },
+ "what-if-peter-quill-attacked-earth-s-mightiest-heroes": {
+  "song": "What If…? Main Title",
+  "artist": "Laura Karpman",
+  "why": "The theme of the What If…? series."
+ },
+ "chapter-21-blood-on-the-road": {
+  "song": "Pray for Me",
+  "artist": "The Weeknd & Kendrick Lamar",
+  "why": "From the Black Panther album."
+ },
+ "chapter-22-the-dark-phoenix": {
+  "song": "Dark Phoenix",
+  "artist": "Hans Zimmer",
+  "why": "The theme of Dark Phoenix."
+ },
+ "chapter-23-the-blind-and-the-widow": {
+  "song": "Daredevil Main Title",
+  "artist": "John Paesano",
+  "why": "The theme of Daredevil."
+ },
+ "what-if-the-red-guardian-stopped-the-winter-soldier": {
+  "song": "What If…? Main Title",
+  "artist": "Laura Karpman",
+  "why": "The theme of the What If…? series."
+ },
+ "chapter-24-a-star-falls-to-earth": {
+  "song": "Come as You Are",
+  "artist": "Nirvana",
+  "why": "Plays in Captain Marvel, 1995."
+ },
+ "chapter-25-broken-childhood": {
+  "song": "Confusion",
+  "artist": "New Order",
+  "why": "The blood rave song from Blade, 1998."
+ },
+ "chapter-26-the-x-men-rise": {
+  "song": "X2 Main Title",
+  "artist": "John Ottman",
+  "why": "The theme of the X-Men films."
+ },
+ "chapter-27-great-power": {
+  "song": "Hero",
+  "artist": "Chad Kroeger feat. Josey Scott",
+  "why": "The song of Spider-Man (2002)."
+ },
+ "chapter-28-the-accuser-s-fury": {
+  "song": "Silver Surfer",
+  "artist": "John Ottman",
+  "why": "From Fantastic Four: Rise of the Silver Surfer."
+ },
+ "what-if-nebula-joined-the-nova-corps": {
+  "song": "What If…? Main Title",
+  "artist": "Laura Karpman",
+  "why": "The theme of the What If…? series."
+ },
+ "chapter-29-redemptions": {
+  "song": "Ghost Riders in the Sky",
+  "artist": "Spiderbait",
+  "why": "From Ghost Rider (2007)."
+ },
+ "chapter-30-man-in-a-cave": {
+  "song": "Back in Black",
+  "artist": "AC/DC",
+  "why": "Tony Stark's song in Iron Man."
+ },
+ "what-if-killmonger-saved-tony-stark": {
+  "song": "Killmonger",
+  "artist": "Ludwig Göransson",
+  "why": "Erik Killmonger's theme from Black Panther."
+ },
+ "chapter-31-the-monster": {
+  "song": "The Incredible Hulk",
+  "artist": "Craig Armstrong",
+  "why": "The theme of The Incredible Hulk."
+ },
+ "what-if-thor-were-an-only-child": {
+  "song": "What If…? Main Title",
+  "artist": "Laura Karpman",
+  "why": "The theme of the What If…? series."
+ },
+ "chapter-32-a-test-for-the-worthy": {
+  "song": "Thor Kills the Destroyer",
+  "artist": "Patrick Doyle",
+  "why": "From Thor, when he proves he is worthy."
+ },
+ "what-if-the-world-lost-its-mightiest-heroes": {
+  "song": "What If…? Main Title",
+  "artist": "Laura Karpman",
+  "why": "The theme of the What If…? series."
+ },
+ "chapter-33-earth-s-mightiest-heroes": {
+  "song": "The Avengers",
+  "artist": "Alan Silvestri",
+  "why": "The Avengers theme."
+ },
+ "what-if-iron-man-crashed-into-the-grandmaster": {
+  "song": "What If…? Main Title",
+  "artist": "Laura Karpman",
+  "why": "The theme of the What If…? series."
+ },
+ "chapter-34-the-mandarin": {
+  "song": "Iron Man 3",
+  "artist": "Brian Tyler",
+  "why": "The main theme of Iron Man 3."
+ },
+ "what-if-happy-hogan-saved-christmas": {
+  "song": "What If…? Main Title",
+  "artist": "Laura Karpman",
+  "why": "The theme of the What If…? series."
+ },
+ "chapter-35-the-convergence": {
+  "song": "Thor: The Dark World",
+  "artist": "Brian Tyler",
+  "why": "The main theme of Thor: The Dark World."
+ },
+ "what-if-howard-the-duck-got-hitched": {
+  "song": "What If…? Main Title",
+  "artist": "Laura Karpman",
+  "why": "The theme of the What If…? series."
+ },
+ "chapter-36-project-insight": {
+  "song": "Trouble Man",
+  "artist": "Marvin Gaye",
+  "why": "On Steve's list of things to catch up on, from The Winter Soldier."
+ },
+ "chapter-37-guardians-of-the-galaxy": {
+  "song": "Come and Get Your Love",
+  "artist": "Redbone",
+  "why": "Peter Quill dances to it in the opening of Guardians of the Galaxy."
+ },
+ "what-if-t-challa-became-a-star-lord": {
+  "song": "What If…? Main Title",
+  "artist": "Laura Karpman",
+  "why": "The theme of the What If…? series."
+ },
+ "chapter-38-vigilantes": {
+  "song": "Jessica Jones Main Title",
+  "artist": "Sean Callery",
+  "why": "The theme of Jessica Jones."
+ },
+ "chapter-39-age-of-ultron": {
+  "song": "I've Got No Strings",
+  "artist": "The King's Men",
+  "why": "The song Ultron sings in Age of Ultron."
+ },
+ "what-if-ultron-won": {
+  "song": "What If…? Main Title",
+  "artist": "Laura Karpman",
+  "why": "The theme of the What If…? series."
+ },
+ "chapter-40-size-doesn-t-matter": {
+  "song": "Ant-Man",
+  "artist": "Christophe Beck",
+  "why": "The main theme of Ant-Man."
+ },
+ "chapter-41-the-defenders": {
+  "song": "The Defenders Main Title",
+  "artist": "John Paesano",
+  "why": "The theme of The Defenders."
+ },
+ "chapter-42-civil-war": {
+  "song": "Civil War",
+  "artist": "Henry Jackman",
+  "why": "From Captain America: Civil War."
+ },
+ "chapter-43-after-the-war": {
+  "song": "Smells Like Teen Spirit",
+  "artist": "Think Up Anger feat. Malia J",
+  "why": "The opening song of Black Widow."
+ },
+ "chapter-44-the-little-guys": {
+  "song": "Blitzkrieg Bop",
+  "artist": "Ramones",
+  "why": "Plays in Spider-Man: Homecoming."
+ },
+ "chapter-45-the-sorcerer-supreme": {
+  "song": "Master of the Mystic End Credits",
+  "artist": "Michael Giacchino",
+  "why": "The theme of Doctor Strange."
+ },
+ "what-if-doctor-strange-lost-his-heart-instead-of-his-hands": {
+  "song": "What If…? Main Title",
+  "artist": "Laura Karpman",
+  "why": "The theme of the What If…? series."
+ },
+ "what-if-the-watcher-broke-his-oath": {
+  "song": "What If…? Main Title",
+  "artist": "Laura Karpman",
+  "why": "The theme of the What If…? series."
+ },
+ "chapter-46-a-second-earth": {
+  "song": "Runaways Main Title",
+  "artist": "Siddhartha Khosla",
+  "why": "The theme of Runaways."
+ },
+ "chapter-47-ragnarok": {
+  "song": "Immigrant Song",
+  "artist": "Led Zeppelin",
+  "why": "Thor's song in Thor: Ragnarok."
+ },
+ "chapter-48-trouble-before-a-storm": {
+  "song": "Venom",
+  "artist": "Eminem",
+  "why": "The song of Venom (2018)."
+ },
+ "chapter-49-infinity-war": {
+  "song": "The Rubberband Man",
+  "artist": "The Spinners",
+  "why": "The Guardians' song in Avengers: Infinity War."
+ },
+ "chapter-50-the-agents": {
+  "song": "Arrival",
+  "artist": "Alan Silvestri",
+  "why": "From Avengers: Endgame, after the Snap."
+ },
+ "what-if-the-avengers-assembled-in-1602": {
+  "song": "What If…? Main Title",
+  "artist": "Laura Karpman",
+  "why": "The theme of the What If…? series."
+ },
+ "chapter-51-messing-with-the-timeline": {
+  "song": "Sunflower",
+  "artist": "Post Malone & Swae Lee",
+  "why": "Miles sings along to it in Into the Spider-Verse."
+ },
+ "what-if-zombies": {
+  "song": "What If…? Main Title",
+  "artist": "Laura Karpman",
+  "why": "The theme of the What If…? series."
+ },
+ "chapter-52-endgame": {
+  "song": "Portals",
+  "artist": "Alan Silvestri",
+  "why": "From Avengers: Endgame."
+ },
+ "chapter-53-west-view": {
+  "song": "Agatha All Along",
+  "artist": "Kristen Anderson-Lopez & Robert Lopez",
+  "why": "The song from WandaVision."
+ },
+ "chapter-54-soldiers": {
+  "song": "Run It",
+  "artist": "DJ Snake, Rick Ross & Rich Brian",
+  "why": "Plays during Shang-Chi's bus fight."
+ },
+ "what-if-the-hulk-fought-the-mech-avengers": {
+  "song": "What If…? Main Title",
+  "artist": "Laura Karpman",
+  "why": "The theme of the What If…? series."
+ },
+ "chapter-55-vibranium-war": {
+  "song": "Lift Me Up",
+  "artist": "Rihanna",
+  "why": "From Black Panther: Wakanda Forever."
+ },
+ "chapter-56-the-god-butcher": {
+  "song": "Sweet Child O' Mine",
+  "artist": "Guns N' Roses",
+  "why": "The song of Thor: Love and Thunder."
+ },
+ "chapter-57-the-emergence": {
+  "song": "Time",
+  "artist": "Pink Floyd",
+  "why": "The song from the Eternals trailer."
+ },
+ "what-if-the-emergence-destroyed-the-earth": {
+  "song": "What If…? Main Title",
+  "artist": "Laura Karpman",
+  "why": "The theme of the What If…? series."
+ },
+ "chapter-58-streets": {
+  "song": "Save the City",
+  "artist": "Rogers: The Musical cast",
+  "why": "The song from Rogers: The Musical, in Hawkeye."
+ },
+ "what-if-1872": {
+  "song": "What If…? Main Title",
+  "artist": "Laura Karpman",
+  "why": "The theme of the What If…? series."
+ },
+ "chapter-59-god-of-time": {
+  "song": "Glorious Purpose",
+  "artist": "Natalie Holt",
+  "why": "From the end of Loki season 2."
+ },
+ "chapter-60-the-time-variance-authority": {
+  "song": "Bye Bye Bye",
+  "artist": "NSYNC",
+  "why": "Deadpool dances to it in Deadpool & Wolverine."
+ },
+ "chapter-61-spider-men": {
+  "song": "Calling",
+  "artist": "Metro Boomin, Swae Lee, NAV & A Boogie wit da Hoodie",
+  "why": "From Across the Spider-Verse."
+ },
+ "chapter-62-marvels": {
+  "song": "Intergalactic",
+  "artist": "Beastie Boys",
+  "why": "Plays in The Marvels."
+ },
+ "chapter-63-the-guardians": {
+  "song": "Dog Days Are Over",
+  "artist": "Florence + The Machine",
+  "why": "The Guardians walk out to it in Vol. 3."
+ },
+ "chapter-64-incursions": {
+  "song": "The Ballad of the Witches' Road",
+  "artist": "Agatha All Along cast",
+  "why": "The song of Agatha All Along."
+ },
+ "what-if-strange-supreme-intervened": {
+  "song": "What If…? Main Title",
+  "artist": "Laura Karpman",
+  "why": "The theme of the What If…? series."
+ },
+ "chapter-65-monsters-and-misfits": {
+  "song": "Who's That Girl?",
+  "artist": "Eve",
+  "why": "Closes the first episode of She-Hulk."
+ },
+ "chapter-66-the-quantum-realm": {
+  "song": "Welcome Back",
+  "artist": "John Sebastian",
+  "why": "Plays as Scott enjoys life in Quantumania."
+ },
+ "chapter-67-secret-invasion": {
+  "song": "Secret Invasion Main Title",
+  "artist": "Kris Bowers",
+  "why": "The theme of Secret Invasion."
+ },
+ "chapter-68-the-avengers": {
+  "song": "Thunderbolts*",
+  "artist": "Son Lux",
+  "why": "The title track of Thunderbolts*."
+ },
+ "chapter-69-new-york": {
+  "song": "Pyramid Song",
+  "artist": "Radiohead",
+  "why": "Closes season 2 of Daredevil: Born Again."
+ },
+ "what-if-the-watcher-disappeared": {
+  "song": "What If…? Main Title",
+  "artist": "Laura Karpman",
+  "why": "The theme of the What If…? series."
+ },
+ "what-if-what-if": {
+  "song": "What If…? Main Title",
+  "artist": "Laura Karpman",
+  "why": "The theme of the What If…? series."
+ },
+ "chapter-70-brand-new-day": {
+  "song": "Wolf Like Me",
+  "artist": "TV On The Radio",
+  "why": "Plays in Spider-Man: Brand New Day."
+ },
+ "chapter-71-the-ghost-of-ultron": {
+  "song": "VisionQuest",
+  "artist": "Mick Giacchino",
+  "why": "The score of VisionQuest."
+ },
+ "chapter-72-doomsday": {
+  "song": "The Avengers",
+  "artist": "Alan Silvestri",
+  "why": "The Avengers theme, for what is coming."
+ }
+}

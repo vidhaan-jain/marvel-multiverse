@@ -45,8 +45,8 @@ export const ACHIEVEMENTS = [
   { id: 'reset', icon: '↺', name: 'Time Heist', text: 'Reset the multiverse after Doomsday.' },
   // exploring
   { id: 'ygg', icon: '🌳', name: 'World Tree', text: 'Visit Yggdrasil.' },
-  { id: 'journey', icon: '🧭', name: 'Follow the Thread', text: 'Trace a character journey on Yggdrasil.' },
-  { id: 'object-journey', icon: '💠', name: 'Chain of Custody', text: 'Trace an object journey on Yggdrasil.' },
+  { id: 'journey', icon: '🧭', name: 'Follow the Thread', text: 'Follow a character through the book timeline.' },
+  { id: 'object-journey', icon: '💠', name: 'Chain of Custody', text: 'Follow an object through the book timeline.' },
   { id: 'tour', icon: '🧭', name: 'Know Your Way Around', text: 'Finish the tour of the site.' },
   { id: 'feedback', icon: '✉️', name: 'Word from the Reader', text: 'Open the feedback form.' },
   { id: 'timeline', icon: '📜', name: 'Sacred Timeline', text: 'Open the book timeline.' },

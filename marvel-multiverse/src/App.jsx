@@ -20,6 +20,7 @@ import Feedback from './pages/Feedback.jsx';
 import EasterEggs from './components/EasterEggs.jsx';
 import Toasts from './components/Toasts.jsx';
 import SiteTour from './components/SiteTour.jsx';
+import SecretBox from './components/SecretBox.jsx';
 import { useAnalytics } from './lib/analytics.js';
 
 // Pages of the site:
@@ -44,6 +45,7 @@ export default function App() {
       <DoomReset />
       <EasterEggs />
       <Toasts />
+      <SecretBox />
       <SiteTour />
     </>
   );

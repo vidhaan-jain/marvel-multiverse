@@ -13,6 +13,7 @@ import { href } from '../lib/router.js';
 import Figure from '../components/Figure.jsx';
 import LayoutPanel from '../components/LayoutPanel.jsx';
 import ChapterTimeline from '../components/ChapterTimeline.jsx';
+import ChapterSong from '../components/ChapterSong.jsx';
 import { parseLayout, toLayout } from '../lib/figure.js';
 import { useArtMode, showPicture } from '../lib/artMode.js';
 import { storyPic } from '../lib/book.js';
@@ -328,6 +329,7 @@ export default function Reader({ slug, query }) {
       )}
 
       <main className="read-main">
+        {!editing && <ChapterSong slug={slug} />}
         <nav className="crumbs">
           {isRivals ? <a href={href(side.page)}>{side.name}</a> : <a href={href('read')}>Contents</a>}
           {saga && <span>{saga.title}</span>}

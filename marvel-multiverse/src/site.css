@@ -1251,7 +1251,7 @@ html.doomsday .page-head h1, html.doomsday .hero-title, html.doomsday .saga-titl
 
 /* the reset button, on every page */
 .doom-reset {
-  position: fixed; left: 20px; bottom: 20px; z-index: 80;
+  position: fixed; left: 78px; bottom: 20px; z-index: 80;
   padding: 11px 18px; border-radius: 999px; cursor: pointer;
   border: 1px solid #7dff9a; background: rgba(6, 30, 16, 0.92); color: #eafff0;
   font: 700 14px var(--ui, system-ui); letter-spacing: 0.02em;
@@ -1676,3 +1676,56 @@ html.egg-ironman .brand-mark { color: #d4a017 !important; -webkit-text-fill-colo
 .help-btn:hover { background: rgba(255,255,255,.1); }
 @media (max-width: 640px) { .stour-list div { grid-template-columns: 1fr; gap: 0; } }
 .stour-block { position: fixed; inset: 0; }
+/* ---------- journeys on the book timeline */
+.rj-pick { position: relative; width: 290px; }
+.rj-pick input { width: 100%; box-sizing: border-box; padding: 8px 14px; border-radius: 999px; border: 1px solid rgba(255, 210, 120, .55); background: rgba(10, 14, 22, .9); color: #fff; font: 600 13.5px var(--ui, system-ui); }
+.rj-list { position: absolute; z-index: 30; left: 0; right: 0; top: 40px; display: flex; flex-direction: column; gap: 3px; padding: 8px; border-radius: 14px; background: rgba(10, 14, 22, .97); border: 1px solid rgba(255,255,255,.12); max-height: 360px; overflow: auto; box-shadow: 0 16px 40px rgba(0,0,0,.5); }
+.rj-list button { text-align: left; border: 1px solid transparent; background: rgba(255,255,255,.04); color: #eee; border-radius: 10px; padding: 7px 10px; cursor: pointer; display: flex; flex-direction: column; }
+.rj-list button:hover { border-color: #ffd27a; }
+.rj-list span { font-size: 11.5px; color: #aaa; }
+.rj-on { display: flex; align-items: center; gap: 6px; padding: 7px 12px; border-radius: 999px; background: rgba(40, 28, 6, .95); border: 1px solid #ffd27a; color: #fff3d6; font-size: 13px; }
+.rj-on span { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.rj-on a { color: #ffd27a; font-weight: 700; font-size: 12.5px; }
+.rj-on button { border: none; background: none; color: #ffd27a; cursor: pointer; font-size: 12px; padding: 2px 3px; }
+.rj-path .journey-glow { stroke-width: 18; }
+.rj-stop { position: absolute; z-index: 6; width: 24px; height: 24px; border-radius: 50%; border: 2.5px solid #ffd27a; background: #2a1d05; color: #ffe9b8; font: 800 10.5px var(--ui, system-ui); display: flex; align-items: center; justify-content: center; padding: 0; cursor: pointer; box-shadow: 0 0 12px rgba(255, 210, 120, .6); }
+.rj-stop.on, .rj-stop:hover { background: #ffd27a; color: #2a1d05; transform: scale(1.15); }
+.rift-label.rj-hit { outline: 1.5px solid rgba(255, 210, 120, .7); outline-offset: 3px; border-radius: 6px; }
+@media (max-width: 640px) { .rj-pick { width: 100%; } }
+/* ---------- secret lines (Easter eggs) */
+.secret { position: fixed; left: 18px; bottom: 18px; z-index: 120; }
+.secret-btn { width: 46px; height: 46px; border-radius: 50%; border: 1px solid rgba(190, 150, 255, .55); background: radial-gradient(circle at 35% 30%, #3b2a66, #120c22); font-size: 22px; cursor: pointer; box-shadow: 0 0 18px rgba(160, 110, 255, .45); animation: secret-pulse 3.2s ease-in-out infinite; }
+.secret-btn:hover { transform: scale(1.08); }
+.secret.open .secret-btn { animation: none; }
+@keyframes secret-pulse { 50% { box-shadow: 0 0 28px rgba(160, 110, 255, .8); } }
+.secret-panel { position: absolute; left: 0; bottom: 58px; width: min(330px, calc(100vw - 36px)); padding: 16px 16px 14px; border-radius: 16px; background: #15111f; border: 1px solid rgba(190, 150, 255, .4); color: #e9e4f5; box-shadow: 0 20px 50px rgba(0,0,0,.6); font-family: var(--read); }
+.secret-panel b { font-size: 16px; }
+.secret-panel p { font-size: 13.5px; line-height: 1.5; color: #c9c2da; margin: 6px 0 10px; }
+.secret-panel a { display: inline-block; margin-top: 10px; font-size: 13px; color: #c9a8ff; font-weight: 700; }
+.secret-x { position: absolute; right: 10px; top: 8px; border: none; background: none; color: #aaa; cursor: pointer; font-size: 14px; }
+.secret-form { display: flex; flex-wrap: wrap; gap: 8px; max-width: 520px; margin: 0 0 16px; }
+.secret-form input { flex: 1; min-width: 0; padding: 9px 14px; border-radius: 999px; border: 1px solid rgba(190, 150, 255, .5); background: rgba(255,255,255,.04); color: #fff; font: 600 14px var(--read); }
+.secret-form button { padding: 9px 16px; border-radius: 999px; border: none; background: #b48cff; color: #1a0f30; font: 800 14px var(--read); cursor: pointer; }
+.secret-msg { flex-basis: 100%; margin: 0 !important; font-size: 13px; color: #d9a7a7 !important; }
+.secret-msg.ok { color: #9be39b !important; }
+.secret-panel .secret-form { margin: 0; }
+/* ---------- the song for a chapter (top left) */
+.csong { position: fixed; left: 18px; top: calc(var(--top, 64px) + 24px); width: 220px; z-index: 20; display: flex; flex-direction: column; gap: 2px; padding: 12px 14px; border-radius: 14px; background: rgba(22, 23, 30, 0.92); border: 1px solid var(--hair, rgba(255,255,255,.1)); backdrop-filter: blur(10px); color: var(--text, #eee); font-family: var(--ui, system-ui); }
+.csong-head { font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--soft, #aaa); margin-bottom: 4px; }
+.csong-title { font-size: 15px; line-height: 1.25; color: #fff; }
+.csong-artist { font-size: 13px; color: var(--soft, #bbb); }
+.csong-why { font-size: 12px; line-height: 1.4; color: #9a9aa8; margin-top: 6px; }
+.csong-links { display: flex; gap: 6px; margin-top: 10px; }
+.csong-links a { flex: 1; text-align: center; padding: 6px 8px; border-radius: 999px; font-size: 12.5px; font-weight: 700; text-decoration: none; }
+.csong-links a:first-child { background: #ff3b3b; color: #fff; }
+.csong-links a:last-child { background: #1ed760; color: #062b12; }
+.csong-links a:hover { filter: brightness(1.1); }
+/* not enough room beside the story: sit above it instead */
+@media (max-width: 1400px) {
+  .csong { position: static; width: auto; max-width: 720px; margin: 0 auto 14px; flex-direction: row; flex-wrap: wrap; align-items: baseline; column-gap: 8px; padding: 10px 14px; }
+  .csong-head { flex-basis: 100%; margin-bottom: 0; }
+  .csong-why { display: none; }
+  .csong-links { margin: 6px 0 0 auto; flex-basis: auto; }
+  .csong-links a { flex: none; padding: 5px 12px; }
+}
+.stour-card.above .stour-arrow { top: auto; bottom: -8px; transform: rotate(225deg); }

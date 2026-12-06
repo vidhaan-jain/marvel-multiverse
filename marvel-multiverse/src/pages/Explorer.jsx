@@ -1,6 +1,4 @@
 import { unlock } from '../lib/fun.js';
-import { entries as glEntries, byId as glById } from '../lib/glossary.js';
-import bookForJourney from '../data/book.json';
 import { useEffect, useMemo, useState } from 'react';
 import events from '../data/events.json';
 import meta from '../data/meta.json';
@@ -25,38 +23,6 @@ const tree = buildTree(events, yggConfig, bookData, links); // the tree's shape 
 export default function Explorer({ view, focus = null }) {
   const [order, setOrder] = useState('timeline'); // 'timeline' | 'release'
   useEffect(() => unlock(view === 'tree' ? 'ygg' : 'timeline'), [view]);
-  // ---------- journeys: a character's (or object's) whole life as a glowing path across the tree
-  const [journeyId, setJourneyId] = useState(null);
-  const [journeyQ, setJourneyQ] = useState('');
-  const storyEvents = useMemo(() => storyEventMap(events), []); // eslint-disable-line react-hooks/exhaustive-deps
-  const journeyPool = useMemo(() => glEntries.filter((e) => (e.cat === 'characters' || e.cat === 'objects') && e.appearances?.length >= 2), []);
-  const stopsFor = useMemo(() => {
-    const cache = {};
-    return (e) => (cache[e.id] ??= journeyStops(e, storyEvents));
-  }, [storyEvents]);
-  const journeyOptions = useMemo(() => {
-    const q = journeyQ.trim().toLowerCase();
-    if (q.length < 2) return [];
-    return journeyPool
-      .filter((e) => [e.name, ...e.aliases].some((n) => n.toLowerCase().includes(q)))
-      .slice(0, 30)
-      .map((e) => ({ e, ids: stopsFor(e) }))
-      .filter((o) => o.ids.length >= 2)
-      .sort((a, b) => b.ids.length - a.ids.length)
-      .slice(0, 10);
-  }, [journeyQ, journeyPool, stopsFor]);
-  const journey = useMemo(() => {
-    const e = glById[journeyId];
-    if (!e) return null;
-    const set = new Set(stopsFor(e));
-    const points = tree.dots.filter((d) => set.has(d.id)).sort((a, b) => a.order - b.order);
-    return { entry: e, ids: set, points };
-  }, [journeyId, stopsFor]);
-  useEffect(() => {
-    if (!journey) return;
-    setTreeFocus({ type: 'journey', ids: journey.ids, n: Math.random() });
-    unlock(journey.entry.cat === 'objects' ? 'object-journey' : 'journey');
-  }, [journey]);
   const [treeFocus, setTreeFocus] = useState(null);
   const [colourMode, setColourMode] = useState('book'); // 'book' | 'franchise'
   const [listMode, setListModeState] = useState(() => {
@@ -234,42 +200,6 @@ export default function Explorer({ view, focus = null }) {
       />
 
       <main className="main">
-        {view === 'tree' && (
-          <div className="journey-pick">
-            {journey ? (
-              <div className="journey-on">
-                <span>
-                  🧭 <b>{journey.entry.name}</b> · {journey.points.length} stops
-                </span>
-                <a href={'#/glossary/' + journey.entry.id}>About</a>
-                <button onClick={() => setJourneyId(null)}>✕</button>
-              </div>
-            ) : (
-              <>
-                <input placeholder="🧭 Follow a character or object…" value={journeyQ} onChange={(e) => setJourneyQ(e.target.value)} />
-                {journeyQ.trim().length > 1 && (
-                  <div className="journey-list">
-                    {journeyOptions.length === 0 && <span className="dim">Nobody by that name has a journey yet.</span>}
-                    {journeyOptions.map((o) => (
-                        <button
-                          key={o.e.id}
-                          onClick={() => {
-                            setJourneyId(o.e.id);
-                            setJourneyQ('');
-                          }}
-                        >
-                          <b>{o.e.name}</b>
-                          <span>
-                            {o.e.cat === 'objects' ? 'Object' : 'Character'} · {o.ids.length} stops
-                          </span>
-                        </button>
-                      ))}
-                  </div>
-                )}
-              </>
-            )}
-          </div>
-        )}
         {view === 'tree' && query.trim().length > 1 && (
           <div className="tree-results">
             <p className="dim">
@@ -294,7 +224,6 @@ export default function Explorer({ view, focus = null }) {
             onSelect={setSelectedId}
             focus={treeFocus}
             colourMode={colourMode}
-            journey={journey}
           />
         ) : (
           listMode === 'book' ? (
@@ -337,50 +266,3 @@ export default function Explorer({ view, focus = null }) {
 }
 
 
-// which Yggdrasil events each story of the book retells (from the story's list of sources)
-function storyEventMap(events) {
-  const norm = (t) => t.toLowerCase().replace(/\(.*?\)/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
-  const out = {};
-  for (const st of bookForJourney.stories) {
-    const ids = [];
-    for (const src of st.sources || []) {
-      const p = norm(src);
-      const season = (p.match(/ season (\d+)/) || [])[1];
-      for (const e of events) {
-        const t = norm(e.title);
-        const se = norm(e.series);
-        const es = (t.match(/(?:^| )(?:s|season )(\d+)(?: |$)/) || [])[1];
-        if (t === p || (!season && se === p) || (season && p.startsWith(se + ' season') && (!es || es === season))) ids.push(e.id);
-      }
-    }
-    if (ids.length) out[st.slug] = ids;
-  }
-  return out;
-}
-
-// the stops of a journey: Yggdrasil events whose linked paragraph (or nearby ones) mention the character or object,
-// plus every event of a story that retells only one film or show and has them in it
-const escRe = (t) => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-function journeyStops(e, storyEvents) {
-  const names = [e.name.replace(/\s*\(.*\)$/, ''), ...e.aliases].filter((n) => n.length > 2);
-  const re = new RegExp(`(?<![\\w-])(${names.map(escRe).join('|')})(?![\\w-])`);
-  const ids = new Set();
-  const stories = Object.fromEntries(bookForJourney.stories.map((s) => [s.slug, s]));
-  for (const [id, l] of Object.entries(links.events || {})) {
-    if (!l.p) continue;
-    const st = stories[l.slug];
-    if (!st) continue;
-    const [si, bi] = l.p.split('-').map(Number);
-    const blocks = st.sections[si]?.blocks || [];
-    for (let k = Math.max(0, bi - 2); k <= Math.min(blocks.length - 1, bi + 2); k++)
-      if (blocks[k].text && re.test(blocks[k].text)) {
-        ids.add(id);
-        break;
-      }
-  }
-  for (const a of e.appearances) {
-    const st = stories[a.slug];
-    if (st && (st.sources || []).length === 1) for (const id of storyEvents[a.slug] || []) ids.add(id);
-  }
-  return [...ids];
-}

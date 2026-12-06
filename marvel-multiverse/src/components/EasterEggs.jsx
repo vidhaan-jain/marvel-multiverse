@@ -4,19 +4,19 @@ import { bySlug } from '../lib/book.js';
 
 // Secret words: type one anywhere on the site (not inside a search box) and something happens.
 export const EGGS = [
-  { id: 'dormammu', words: ['dormammu', 'ivecometobargain'], hint: 'A sorcerer comes to bargain' },
-  { id: 'snap', words: ['snap'], hint: 'Half of everything' },
-  { id: 'chimichanga', words: ['chimichanga', 'chimichangas'], hint: "Wade's favourite food" },
-  { id: 'groot', words: ['iamgroot'], hint: 'Three words, one vocabulary' },
-  { id: 'luis', words: ['luis', 'checkitout'], hint: "Scott's friend tells a story" },
-  { id: 'allday', words: ['icandothisallday'], hint: 'A kid from Brooklyn' },
-  { id: 'ironman', words: ['iamironman'], hint: 'The last words of a genius' },
-  { id: 'inevitable', words: ['iaminevitable'], hint: 'A Titan snaps… or tries to' },
-  { id: 'assemble', words: ['avengersassemble'], hint: 'A captain calls everyone' },
-  { id: 'wakanda', words: ['wakandaforever'], hint: 'A salute from a hidden kingdom' },
-  { id: 'smash', words: ['hulksmash', 'smash'], hint: 'A big green opinion' },
-  { id: '3000', words: ['iloveyou3000', 'loveyou3000'], hint: 'A daughter’s goodnight' },
-  { id: 'excelsior', words: ['excelsior'], hint: 'A man who was in everything' },
+  { id: 'dormammu', say: "Dormammu, I've come to bargain", words: ['dormammu', 'ivecometobargain'], hint: 'A sorcerer comes to bargain' },
+  { id: 'snap', say: "Snap", words: ['snap'], hint: 'Half of everything' },
+  { id: 'chimichanga', say: "Chimichanga", words: ['chimichanga', 'chimichangas'], hint: "Wade's favourite food" },
+  { id: 'groot', say: "I am Groot", words: ['iamgroot'], hint: 'Three words, one vocabulary' },
+  { id: 'luis', say: "Luis / Check it out", words: ['luis', 'checkitout'], hint: "Scott's friend tells a story" },
+  { id: 'allday', say: "I can do this all day", words: ['icandothisallday'], hint: 'A kid from Brooklyn' },
+  { id: 'ironman', say: "I am Iron Man", words: ['iamironman'], hint: 'The last words of a genius' },
+  { id: 'inevitable', say: "I am inevitable", words: ['iaminevitable'], hint: 'A Titan snaps… or tries to' },
+  { id: 'assemble', say: "Avengers assemble", words: ['avengersassemble'], hint: 'A captain calls everyone' },
+  { id: 'wakanda', say: "Wakanda forever", words: ['wakandaforever'], hint: 'A salute from a hidden kingdom' },
+  { id: 'smash', say: "Hulk smash", words: ['hulksmash', 'smash'], hint: 'A big green opinion' },
+  { id: '3000', say: "I love you 3000", words: ['iloveyou3000', 'loveyou3000'], hint: 'A daughter’s goodnight' },
+  { id: 'excelsior', say: "Excelsior", words: ['excelsior'], hint: 'A man who was in everything' },
 ];
 
 const RANTS = [
@@ -65,8 +65,19 @@ export default function EasterEggs() {
           break;
         }
     };
+    // a line typed into the 🔮 box
+    const onTry = (ev) => {
+      const said = (ev.detail?.text || '').toLowerCase().replace(/[^a-z0-9]/g, '');
+      const egg = said.length > 2 && EGGS.find((g) => g.words.some((w) => said === w || (w.length > 5 && said.includes(w))));
+      ev.detail?.reply?.(egg ? egg.id : null);
+      if (egg) trigger(egg.id);
+    };
     window.addEventListener('keydown', onKey);
-    return () => window.removeEventListener('keydown', onKey);
+    window.addEventListener('try-egg', onTry);
+    return () => {
+      window.removeEventListener('keydown', onKey);
+      window.removeEventListener('try-egg', onTry);
+    };
   }, []);
 
   const done = (ms) => setTimeout(() => setShow(null), ms);

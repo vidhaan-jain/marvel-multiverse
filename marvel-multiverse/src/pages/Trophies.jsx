@@ -1,6 +1,7 @@
 import SiteHeader from '../components/SiteHeader.jsx';
 import { ACHIEVEMENTS, achieved, eggsFound, readSet, unlockedCards, cardEntries, useFun } from '../lib/fun.js';
 import { EGGS } from '../components/EasterEggs.jsx';
+import { SecretInput } from '../components/SecretBox.jsx';
 import { stories } from '../lib/book.js';
 import { href } from '../lib/router.js';
 
@@ -57,12 +58,15 @@ export default function Trophies() {
           ))}
         </div>
         <h2 className="eggs-h">Easter eggs</h2>
-        <p className="dim">Secret words. Type one anywhere on the site (not in a search box) and see what happens. Here are the clues.</p>
+        <p className="dim">
+          Hidden surprises, each set off by a famous word or line from the films. Type one in the box below, or in the 🔮 box in the bottom corner of any page, and see what happens. (You can also just type it on the page, without any box.) Each egg has a clue.
+        </p>
+        <SecretInput />
         <div className="egg-grid">
           {EGGS.map((e) => (
             <div key={e.id} className={`egg-card ${eggs.has(e.id) ? 'got' : ''}`}>
               <span>{eggs.has(e.id) ? '🐣' : '🥚'}</span>
-              <b>{eggs.has(e.id) ? e.words[0] : '? ? ?'}</b>
+              <b>{eggs.has(e.id) ? e.say || e.words[0] : '? ? ?'}</b>
               <small>{e.hint}</small>
             </div>
           ))}
