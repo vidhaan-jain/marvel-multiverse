@@ -1,5 +1,5 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
-import data from '../data/book-timeline.json';
+import bookTimeline from '../data/book-timeline.json';
 import bookData from '../data/book.json';
 import { layoutRift, styleOf } from '../lib/riftLayout.js';
 import { journeyStops, journeyPool } from '../lib/journey.js';
@@ -63,12 +63,15 @@ function filterData(d, keep) {
   return { ...d, lanes: d.lanes.filter((l) => K.has(l.id)), events, pages, links };
 }
 
-export default function RiftTimeline({ query = '', focusId = null }) {
+// `data` and `stories` let the same drawing show another timeline (X-Men '97, Marvel Rivals);
+// `side` names it, so its settings are saved apart and the book-only extras (Doomsday, journeys) stay off.
+export default function RiftTimeline({ query = '', focusId = null, data = bookTimeline, stories = bookData.stories, side = null, print = false }) {
+  const store = (k) => (side ? `${side}-${k}` : k);
   const scrollRef = useRef(null);
   const anchor = useRef(null);
   const [gap, setGap] = useState(() => {
     try {
-      return Number(localStorage.getItem('rift-gap')) || 54;
+      return Number(localStorage.getItem(store('rift-gap'))) || 54;
     } catch {
       return 54;
     }
@@ -76,7 +79,7 @@ export default function RiftTimeline({ query = '', focusId = null }) {
   // which universes to show (saved in this browser); null = all of them
   const [keep, setKeepState] = useState(() => {
     try {
-      const v = JSON.parse(localStorage.getItem('rift-lanes') || 'null');
+      const v = JSON.parse(localStorage.getItem(store('rift-lanes')) || 'null');
       return Array.isArray(v) && v.length ? v : null;
     } catch {
       return null;
@@ -85,12 +88,13 @@ export default function RiftTimeline({ query = '', focusId = null }) {
   const setKeep = (v) => {
     setKeepState(v);
     try {
-      localStorage.setItem('rift-lanes', JSON.stringify(v));
+      localStorage.setItem(store('rift-lanes'), JSON.stringify(v));
     } catch {}
   };
   const shown = useMemo(() => filterData(data, focusId ? null : keep), [keep, focusId]);
   const base = useMemo(() => layoutRift(shown, gap), [gap, shown]);
-  const doom = useDoom();
+  const bookDoom = useDoom();
+  const doom = side || print ? null : bookDoom;
   // ---------- Doomsday: every lane but three crashes into its neighbours and breaks apart
   const L = useMemo(() => {
     if (!doom) return { ...base, doom: null };
@@ -137,7 +141,7 @@ export default function RiftTimeline({ query = '', focusId = null }) {
   const [active, setActive] = useState(focusId);
   const [scrollY, setScrollY] = useState(0);
   // a lane's name shows in the pinned row once its lane has started on screen
-  const showHeads = (h) => scrollY + 40 > h.y0 - 200;
+  const showHeads = (h) => print || scrollY + 40 > h.y0 - 200;
 
   // ---------- semantic zoom: keep the event in the middle of the screen in place
   const zoomTo = (next) => {
@@ -151,7 +155,7 @@ export default function RiftTimeline({ query = '', focusId = null }) {
     }
     setGap(g);
     try {
-      localStorage.setItem('rift-gap', String(Math.round(g)));
+      localStorage.setItem(store('rift-gap'), String(Math.round(g)));
     } catch {}
   };
   useLayoutEffect(() => {
@@ -236,9 +240,9 @@ export default function RiftTimeline({ query = '', focusId = null }) {
   // ---------- jump to a chapter
   const chapters = useMemo(
     () =>
-      bookData.stories
+      stories
         .filter((st) => (data.byStory[st.slug] || []).length)
-        .map((st) => ({ slug: st.slug, name: (st.type === 'chapter' ? `Ch. ${st.number}: ` : '') + st.title, ids: data.byStory[st.slug] })),
+        .map((st) => ({ slug: st.slug, name: (st.type === 'chapter' ? `Ch. ${st.number}: ` : side ? `Ep. ${st.number}: ` : '') + st.title, ids: data.byStory[st.slug] })),
     []
   );
   const goChapter = (slug) => {
@@ -297,7 +301,7 @@ export default function RiftTimeline({ query = '', focusId = null }) {
         </div>
       </div>
       <div className="rift-tools">
-        <div className="rj-pick">
+        {!side && <div className="rj-pick">
           {journey ? (
             <div className="rj-on">
               <span>
@@ -332,9 +336,9 @@ export default function RiftTimeline({ query = '', focusId = null }) {
               )}
             </>
           )}
-        </div>
+        </div>}
         <select className="rift-chapter" value="" onChange={(e) => goChapter(e.target.value)} aria-label="Go to a chapter">
-          <option value="">Go to a chapter…</option>
+          <option value="">{side ? 'Go to an episode…' : 'Go to a chapter…'}</option>
           {chapters.map((c) => (
             <option key={c.slug} value={c.slug}>
               {c.name}
@@ -342,7 +346,7 @@ export default function RiftTimeline({ query = '', focusId = null }) {
           ))}
         </select>
         <button className={`rift-lanes-btn ${keep ? 'on' : ''}`} onClick={() => setLanesOpen((o) => !o)}>
-          Universes{keep ? ` · ${keep.filter((k) => laneChoices.some((l) => l.id === k)).length} shown` : ': all'} ▾
+          {side ? 'Places' : 'Universes'}{keep ? ` · ${keep.filter((k) => laneChoices.some((l) => l.id === k)).length} shown` : ': all'} ▾
         </button>
         {keep && (
           <button className="link" onClick={() => setKeep(null)}>

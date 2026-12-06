@@ -1,6 +1,8 @@
 import SiteHeader from '../components/SiteHeader.jsx';
 import { rivals } from '../lib/book.js';
 import { href } from '../lib/router.js';
+import RiftTimeline from '../components/RiftTimeline.jsx';
+import rivalsTimeline from '../data/rivals-timeline.json';
 import Emblem from '../components/Emblem.jsx';
 import { castOf } from '../components/Cast.jsx';
 
@@ -87,6 +89,14 @@ export default function Rivals() {
             </li>
           ))}
         </ol>
+
+        <h2 className="rivals-h2" style={{ marginTop: 44 }} id="timeline">
+          The timeline
+        </h2>
+        <p className="dim" style={{ marginTop: -8 }}>Every realm of the Chronoverse side by side, in the order the story happens. Click any event to read that part.</p>
+        <div className="side-timeline">
+          <RiftTimeline data={rivalsTimeline} stories={rivals} side="rivals" />
+        </div>
 
         <h2 className="rivals-h2" style={{ marginTop: 44 }}>The roster</h2>
         <p className="dim" style={{ marginTop: -8 }}>Everyone pulled into the Chronoverse, and the episodes they show up in.</p>

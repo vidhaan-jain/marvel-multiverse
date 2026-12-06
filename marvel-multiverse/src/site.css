@@ -1729,3 +1729,10 @@ html.egg-ironman .brand-mark { color: #d4a017 !important; -webkit-text-fill-colo
   .csong-links a { flex: none; padding: 5px 12px; }
 }
 .stour-card.above .stour-arrow { top: auto; bottom: -8px; transform: rotate(225deg); }
+/* the timelines inside the X-Men '97 and Marvel Rivals pages */
+.side-timeline { height: min(82vh, 900px); border-radius: 16px; overflow: hidden; border: 1px solid rgba(255,255,255,.12); margin-bottom: 20px; }
+/* the printable timeline (#/print-timeline/…), photographed for the books */
+.print-tl { background: #f6f4f1; }
+.print-tl .rift-wrap { height: auto; }
+.print-tl .rift-bar, .print-tl .rift-tools, .print-tl .rift-map, .print-tl .rift-head { display: none !important; }
+.print-tl .rift-scroll { overflow: visible; }

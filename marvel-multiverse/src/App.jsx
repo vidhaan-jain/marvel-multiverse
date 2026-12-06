@@ -20,6 +20,7 @@ import Feedback from './pages/Feedback.jsx';
 import EasterEggs from './components/EasterEggs.jsx';
 import Toasts from './components/Toasts.jsx';
 import SiteTour from './components/SiteTour.jsx';
+import PrintTimeline from './pages/PrintTimeline.jsx';
 import SecretBox from './components/SecretBox.jsx';
 import { useAnalytics } from './lib/analytics.js';
 
@@ -62,6 +63,7 @@ function Page() {
   if (page === 'read' && arg) return <Reader slug={arg} query={query} />;
   if (page === 'read') return <Contents query={query} />;
   if (page === 'threads') return <Threads />;
+  if (page === 'print-timeline') return <PrintTimeline which={arg} />;
   if (page === 'stats') return <Stats />;
   if (page === 'play') return <Play game={path[1]} />;
   if (page === 'trophies') return <Trophies />;

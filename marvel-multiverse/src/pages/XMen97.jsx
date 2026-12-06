@@ -1,6 +1,8 @@
 import SiteHeader from '../components/SiteHeader.jsx';
 import { xmen97 } from '../lib/book.js';
 import { href } from '../lib/router.js';
+import RiftTimeline from '../components/RiftTimeline.jsx';
+import xmen97Timeline from '../data/xmen97-timeline.json';
 import Emblem from '../components/Emblem.jsx';
 import { castOf } from '../components/Cast.jsx';
 
@@ -98,6 +100,14 @@ export default function XMen97() {
             </ol>
           </section>
         ))}
+
+        <h2 className="rivals-h2" style={{ marginTop: 44 }} id="timeline">
+          The timeline
+        </h2>
+        <p className="dim" style={{ marginTop: -8 }}>Every episode laid out in time, from 3000 BC to the year 3960. Click any event to read that part of the story.</p>
+        <div className="side-timeline">
+          <RiftTimeline data={xmen97Timeline} stories={xmen97} side="xmen97" />
+        </div>
 
         <h2 className="rivals-h2" style={{ marginTop: 44 }}>The roster</h2>
         <p className="dim" style={{ marginTop: -8 }}>Everyone in the story, and the episodes they show up in.</p>

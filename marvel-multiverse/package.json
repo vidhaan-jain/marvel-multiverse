@@ -4,7 +4,7 @@
   "version": "0.1.0",
   "type": "module",
   "scripts": {
-    "book": "node scripts/build-book.mjs && node scripts/build-glossary.mjs && node scripts/link-events.mjs && node scripts/build-timeline.mjs && node scripts/checklist.mjs",
+    "book": "node scripts/build-book.mjs && node scripts/build-glossary.mjs && node scripts/link-events.mjs && node scripts/build-timeline.mjs && node scripts/build-side-timelines.mjs && node scripts/checklist.mjs",
     "convert": "node scripts/convert.mjs",
     "predev": "npm run book",
     "dev": "vite",

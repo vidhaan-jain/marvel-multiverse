@@ -26,6 +26,23 @@ export const STYLES = {
   'earth-65': { stops: ['#0a0912', '#3a2a5a', '#f2a7d0', '#1d1a2e'], core: '#fff0f8', arrow: '#333333' },
   'earth-1610': { stops: ['#14060e', '#7a0f2a', '#ff2d55', '#2a0a18'], core: '#ffe0ea', arrow: '#333333' },
   'earth-trn1832': { stops: ['#0a0a0a', '#3a3a3a', '#bdbdbd', '#1a1a1a'], core: '#ffffff', arrow: '#333333' },
+  // X-Men '97 (Earth-92131)
+  x97: { stops: ['#0b1c4a', '#1f4fd1', '#f6c21a', '#14307a'], core: '#fff6cc', arrow: '#f6c21a' },
+  'x97-future': { stops: ['#2a0606', '#8a1414', '#ff5a3a', '#4a0a0a'], core: '#ffd8cc', arrow: '#ff5a3a' },
+  'x97-past': { stops: ['#2a1a06', '#8a5a14', '#f2c46a', '#4a300a'], core: '#fff0cc', arrow: '#d9a03a' },
+  'x97-space': { stops: ['#160a33', '#5a2ab0', '#c8a0ff', '#2a1460'], core: '#f0e6ff', arrow: '#a070ff' },
+  'x97-mind': { stops: ['#06222a', '#147a8a', '#6ae6f2', '#0a3a44'], core: '#dcfbff', arrow: '#3ac8d8' },
+  // Marvel Rivals
+  rivals: { stops: ['#1a0a2a', '#6a1a8a', '#ff4ad0', '#2a0a3a'], core: '#ffe0f6', arrow: '#ff4ad0' },
+  'rv-ygg': { stops: ['#0a1a10', '#1a6a3a', '#8ae0a0', '#0e3a20'], core: '#e6ffec', arrow: '#4ac070' },
+  'rv-klyntar': { stops: ['#050505', '#2a2a2a', '#9a9a9a', '#121212'], core: '#ffffff', arrow: '#888888' },
+  'rv-wakanda': { stops: ['#14061e', '#4a1a7a', '#b47aff', '#24103a'], core: '#f0e2ff', arrow: '#9a5aff' },
+  'rv-kunlun': { stops: ['#2a1606', '#9a4a0a', '#ffb43a', '#4a2408'], core: '#fff0d6', arrow: '#ff9a2a' },
+  'rv-2099': { stops: ['#04121e', '#0a5a8a', '#3ae0ff', '#082a44'], core: '#dcf8ff', arrow: '#3ac8ff' },
+  'rv-krakoa': { stops: ['#06200e', '#0e7a3a', '#7aff9a', '#0a3a1c'], core: '#e2ffe8', arrow: '#3ae070' },
+  'rv-ny': { stops: ['#200608', '#8a0e1a', '#ff3a4a', '#3a0a10'], core: '#ffdce0', arrow: '#ff3a4a' },
+  'rv-elders': { stops: ['#1e1606', '#7a5a0e', '#ffd84a', '#3a2c08'], core: '#fff8d6', arrow: '#e0b02a' },
+  'rv-thebes': { stops: ['#241606', '#8a5a1a', '#f2c88a', '#44300e'], core: '#fff4e0', arrow: '#d09a4a' },
 };
 export const styleOf = (s) => STYLES[s] || STYLES['earth-616'];
 
