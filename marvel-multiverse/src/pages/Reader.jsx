@@ -264,7 +264,7 @@ export default function Reader({ slug, query }) {
   if (!story) {
     return (
       <div className="page">
-        <SiteHeader active="read" />
+        <SiteHeader active="read" noTabs />
         <main className="narrow">
           <h1>Story not found</h1>
           <a href={href('read')}>Back to contents</a>
@@ -295,7 +295,7 @@ export default function Reader({ slug, query }) {
   return (
     <div className={`page reader ${editing ? 'editing' : ''} ${isRivals ? 'rivals-reader ' + story.type + '-reader' : ''}`} style={{ '--page': frame, '--size': size + 'px' }} onClick={() => editing && setPicked(null)}>
       <div className="read-progress" style={{ transform: `scaleX(${progress})` }} />
-      <SiteHeader active={isRivals ? 'home' : 'read'}>
+      <SiteHeader active={isRivals ? 'rivals' : 'read'} noTabs>
         {CAN_EDIT && !editing && (
           <button className="edit-btn" onClick={() => setEditing(true)}>
             ✏️ Edit layout

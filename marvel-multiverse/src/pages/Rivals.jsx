@@ -39,7 +39,7 @@ export default function Rivals() {
   const minutes = rivals.reduce((n, s) => n + s.minutes, 0);
   return (
     <div className="page rivals-page">
-      <SiteHeader active="home" />
+      <SiteHeader active="rivals" />
 
       <header className="rivals-hero" style={{ backgroundImage: 'url(images/rivals/hero.svg)' }}>
         <div className="rivals-hero-inner">
@@ -94,9 +94,7 @@ export default function Rivals() {
           The timeline
         </h2>
         <p className="dim" style={{ marginTop: -8 }}>Every realm of the Chronoverse side by side, in the order the story happens. Click any event to read that part.</p>
-        <div className="side-timeline">
-          <RiftTimeline data={rivalsTimeline} stories={rivals} side="rivals" />
-        </div>
+        <a className="btn" href={href('time', 'rivals')}>Open the timeline in Time →</a>
 
         <h2 className="rivals-h2" style={{ marginTop: 44 }}>The roster</h2>
         <p className="dim" style={{ marginTop: -8 }}>Everyone pulled into the Chronoverse, and the episodes they show up in.</p>

@@ -9,7 +9,7 @@ import YggdrasilTree from '../components/YggdrasilTree.jsx';
 import HorizontalTimeline from '../components/HorizontalTimeline.jsx';
 import RiftTimeline from '../components/RiftTimeline.jsx';
 import { slug } from '../components/Filters.jsx';
-import SiteHeader from '../components/SiteHeader.jsx';
+import SiteHeader, { StoneTabs } from '../components/SiteHeader.jsx';
 import { href } from '../lib/router.js';
 import { buildTree } from '../lib/treeLayout.js';
 import yggConfig from '../../content/yggdrasil.json';
@@ -124,15 +124,8 @@ export default function Explorer({ view, focus = null }) {
 
   return (
     <div className={`app explorer view-${view} ${view === 'list' && listMode !== 'cards' ? 'view-wide' : ''} ${view === 'list' && listMode === 'book' ? 'view-book' : ''} ${selected ? 'has-detail' : ''}`}>
-      <SiteHeader active={view === 'tree' ? 'yggdrasil' : 'timeline'}>
-        <div className="order-toggle" role="tablist" aria-label="View">
-          <a role="tab" aria-selected={view === 'tree'} className={view === 'tree' ? 'on' : ''} href={href('yggdrasil')}>
-            Tree
-          </a>
-          <a role="tab" aria-selected={view === 'list'} className={view === 'list' ? 'on' : ''} href={href('timeline')}>
-            List
-          </a>
-        </div>
+      <SiteHeader active={view === 'tree' ? 'yggdrasil' : 'timeline'} noTabs>
+        <StoneTabs page={view === 'tree' ? 'yggdrasil' : 'timeline'} inline />
 
         {view === 'list' && (
           <select className="colour-mode show" value={listMode} onChange={(e) => setListMode(e.target.value)} aria-label="Timeline view">

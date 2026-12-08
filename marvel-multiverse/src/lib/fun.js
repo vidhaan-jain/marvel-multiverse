@@ -48,6 +48,13 @@ export const ACHIEVEMENTS = [
   { id: 'journey', icon: '🧭', name: 'Follow the Thread', text: 'Follow a character through the book timeline.' },
   { id: 'object-journey', icon: '💠', name: 'Chain of Custody', text: 'Follow an object through the book timeline.' },
   { id: 'tour', icon: '🧭', name: 'Know Your Way Around', text: 'Finish the tour of the site.' },
+  { id: 'space', icon: '🔵', name: 'Space Stone', text: 'Open a place on the map of Earth or the cosmos.' },
+  { id: 'reality', icon: '🔴', name: 'Reality Stone', text: 'Step into another dimension or What If reality.' },
+  { id: 'power', icon: '🟣', name: 'Power Stone', text: 'Look up a power on the Power page.' },
+  { id: 'mind', icon: '🟡', name: 'Mind Stone', text: 'Trace someone’s connections in the Web of Minds.' },
+  { id: 'soul', icon: '🟠', name: 'Soul Stone', text: 'Follow a character from who they were to who they became.' },
+  { id: 'time-stone', icon: '🟢', name: 'Time Stone', text: 'Open the Time section.' },
+  { id: 'gauntlet', icon: '✊', name: 'All Six Stones', text: 'Visit all six Infinity Stone sections of the site.' },
   { id: 'feedback', icon: '✉️', name: 'Word from the Reader', text: 'Open the feedback form.' },
   { id: 'timeline', icon: '📜', name: 'Sacred Timeline', text: 'Open the book timeline.' },
   { id: 'glossary-10', icon: '🔎', name: 'Researcher', text: 'Open 10 glossary entries.' },
@@ -170,4 +177,14 @@ export function setSkin(id) {
     if (THEMES_FUN.filter((t) => t.id).every((t) => tried.has(t.id))) unlock('all-themes');
   }
   ping();
+}
+
+// ---------- the six stones: visiting all of them unlocks the gauntlet
+export function visitStone(id) {
+  const v = new Set(load('fun-stones', []));
+  if (v.has(id)) return;
+  v.add(id);
+  save('fun-stones', [...v]);
+  if (id === 'time') unlock('time-stone');
+  if (['time', 'space', 'reality', 'power', 'mind', 'soul'].every((k) => v.has(k))) unlock('gauntlet');
 }

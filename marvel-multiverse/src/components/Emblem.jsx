@@ -1,22 +1,10 @@
 import { themeOf } from '../lib/themes.js';
+import { powerOf, POWER_INFO } from '../lib/powers.js';
 
 // An illustrated emblem card for a character, place, object or group: colours from its universe,
 // a symbol chosen from what it is, and its initials. Never a likeness of the character.
 
-const RULES = [
-  [/\b(phoenix|fire|flames?|burn\w*)\b/i, 'flame'],
-  [/\b(thunder|lightning|storms?)\b/i, 'bolt'],
-  [/\b(vampires?|moon|night|dracula)\b/i, 'moon'],
-  [/\b(spider|webs?)\b/i, 'web'],
-  [/\b(witch\w*|sorcer\w*|magic\w*|mystic\w*|spells?|demons?|hell)\b/i, 'rune'],
-  [/\b(kings?|queens?|princes?|princess|ruler|emperor|throne|gods?|goddess)\b/i, 'crown'],
-  [/\b(mutants?|x-men|krakoa)\b/i, 'helix'],
-  [/\b(scien\w*|genius|inventor|engineer|doctor|android|robots?|ai|machines?)\b/i, 'atom'],
-  [/\b(aliens?|planets?|space|cosmic|celestials?|galaxy|kree|skrulls?)\b/i, 'planet'],
-  [/\b(soldiers?|agents?|spy|assassins?|marines?|mercenar\w*|warriors?|fighters?|hunters?|ninjas?)\b/i, 'star'],
-];
-// each symbol nudges the universe colour a little, so a row of cards isn't all one shade
-const TINT = { flame: '#ff9a3c', bolt: '#7fd4ff', moon: '#c8d2ff', web: '#ff6b6b', rune: '#c08bff', crown: '#ffd23d', helix: '#ffe14d', atom: '#5ff2ff', planet: '#8a9bff', star: '#ffffff', peak: '#9fe28a', gem: '#ff7ad9', hex: '#7affc9', orbit: '#b9a4ff', crystal: '#e6e0ff' };
+const TINT = { flame: '#ff9a3c', bolt: '#7fd4ff', moon: '#c8d2ff', web: '#ff6b6b', rune: '#c08bff', crown: '#ffd23d', helix: '#ffe14d', atom: '#5ff2ff', planet: '#8a9bff', star: '#ffffff', peak: '#9fe28a', gem: '#ff7ad9', hex: '#7affc9', orbit: '#b9a4ff', crystal: '#e6e0ff', mind: '#ffe066', hourglass: '#7dffb0', quantum: '#ff6ad5', fist: '#9dff6a', shield: '#6aa8ff', armor: '#ff7a5c' };
 const BY_CAT = { locations: 'peak', objects: 'gem', groups: 'hex', concepts: 'orbit' };
 
 const hex = (c) => {
@@ -28,47 +16,18 @@ const mix = (a, b, t) => '#' + hex(a).map((v, i) => Math.round(v + (hex(b)[i] - 
 
 const hashN = (s) => [...s].reduce((h, c) => (h * 31 + c.charCodeAt(0)) % 997, 7) / 997;
 
-// What each card symbol stands for (shown in the glossary's "Card key")
+// What each card symbol stands for (shown in the glossary's "Card key" and on the Power page)
 export const SYMBOL_INFO = {
-  crown: ['Crown', 'Rulers and gods: kings, queens, princes, emperors and the gods of Asgard, Olympus and the rest. Odin and Loki share it because both have sat on Asgard’s throne. (Thor gets the lightning bolt instead.)'],
-  bolt: ['Lightning', 'Masters of storms, thunder and lightning.'],
-  flame: ['Flame', 'Fire and the Phoenix: anyone who burns, controls fire or carries the Phoenix Force.'],
-  moon: ['Moon', 'Creatures of the night: vampires, Dracula and the servants of the moon god.'],
-  web: ['Web', 'Spider-people of every universe.'],
-  rune: ['Rune circle', 'Magic: sorcerers, witches, demons and anyone tied to Hell or the mystic arts.'],
-  helix: ['Helix', 'Mutants and Inhumans: anyone born with the X-gene or changed by Terrigen, and the X-Men.'],
-  atom: ['Atom', 'Science and machines: scientists, inventors, engineers, doctors, androids and AIs.'],
-  planet: ['Planet', 'The cosmos: aliens, Kree, Skrulls, Celestials and anyone from out in space.'],
-  star: ['Star', 'Fighters: soldiers, agents, spies, assassins, mercenaries, hunters and warriors.'],
-  crystal: ['Crystal', 'Everyone else: people whose description doesn’t point to one of the other symbols.'],
+  ...POWER_INFO,
   peak: ['Mountain', 'Places: cities, realms, planets and dimensions.'],
   gem: ['Gem', 'Objects: weapons, Stones, devices and other things.'],
   hex: ['Hexagon', 'Groups and species: teams, organisations, armies and peoples.'],
   orbit: ['Orbit', 'Ideas about the multiverse: how time, universes and branches work.'],
 };
 
-// Hand-picked symbols for the main characters, where the automatic choice would be misleading
-const OVERRIDE = {
-  crown: 'odin loki hela t-challa t-chaka thanos knull doom-2099 wilson-fisk hela-rivals frigga laufey namor',
-  bolt: 'thor storm thor-rivals',
-  flame: 'jean-grey phoenix-rivals johnny-blaze robbie-reyes surtur',
-  moon: 'blade dracula-rivals blade-rivals moon-knight-rivals khonshu-rivals',
-  web: 'peter-parker-earth-96283 peter-parker-earth-120703 spider-man-rivals peni-parker spider-zero',
-  rune: 'stephen-strange agatha-harkness mephistopheles kaecilius wanda-maximoff aisha the-hood ancient-one wong dizang doctor-strange-rivals scarlet-witch-rivals magik-rivals',
-  helix: 'logan magneto charles-xavier victor-creed apocalypse apocalypse-rivals sebastian-shaw daisy-johnson hive mystique',
-  atom: 'tony-stark bruce-banner howard-stark hank-pym ultron leo-fitz jemma-simmons holden-radcliffe eli-morrow aida arnim-zola bill-foster curt-connors victor-timely kang rocket jane-foster william-stryker ultron-rivals rocket-raccoon-rivals iron-man-rivals',
-  planet: 'peter-quill ego yondu ronan-the-accuser mar-vell carol-danvers groot galactus-earth-828 collector grandmaster kingo collector-rivals grandmaster-rivals star-lord-rivals',
-  star: 'steve-rogers bucky-barnes phil-coulson natasha-romanoff nick-fury clint-barton peggy-carter elektra-natchios frank-castle billy-russo general-ross deadpool alexei-shostakov melinda-may dreykov sam-wilson william-rawlins gamora nebula red-skull helmut-zemo killmonger abomination iron-fist-rivals stick basha luke-cage jessica-jones matt-murdock wenwu deadpool-rivals captain-america-rivals',
-};
-const OVERRIDE_BY_ID = Object.fromEntries(Object.entries(OVERRIDE).flatMap(([k, ids]) => ids.split(' ').map((id) => [id, k])));
-
 export function emblemSymbol(e) {
-  if (OVERRIDE_BY_ID[e.id]) return OVERRIDE_BY_ID[e.id];
   if (BY_CAT[e.cat]) return BY_CAT[e.cat];
-  // only the opening of the description, so a passing mention doesn't decide the symbol
-  const text = `${e.name} ${(e.description || []).join(' ').split(/(?<=\.)\s/).slice(0, 2).join(' ')}`;
-  for (const [re, s] of RULES) if (re.test(text)) return s;
-  return 'crystal';
+  return powerOf(e);
 }
 
 const initials = (name) =>
@@ -155,8 +114,63 @@ export function Symbol({ kind, c }) {
           <circle cx="50" cy="50" r="36" />
         </g>
       );
+    case 'mind':
+      return (
+        <g {...s}>
+          <path d="M14 50c10-16 22-24 36-24s26 8 36 24c-10 16-22 24-36 24s-26-8-36-24z" fill={c} fillOpacity=".18" />
+          <circle cx="50" cy="50" r="11" fill={c} fillOpacity=".45" />
+          <path d="M50 12v8M50 80v8M24 20l5 6M76 20l-5 6M24 80l5-6M76 80l-5-6" strokeWidth="2.2" />
+        </g>
+      );
+    case 'hourglass':
+      return (
+        <g {...s}>
+          <path d="M28 16h44M28 84h44M32 16c0 22 36 22 36 34s-36 12-36 34M68 16c0 22-36 22-36 34s36 12 36 34" />
+          <path d="M40 74c4-6 16-6 20 0z" fill={c} fillOpacity=".5" stroke="none" />
+          <path d="M50 52v14" strokeWidth="1.6" strokeDasharray="2 3" />
+        </g>
+      );
+    case 'quantum':
+      return (
+        <g {...s}>
+          <rect x="18" y="18" width="64" height="64" rx="4" fill={c} fillOpacity=".12" />
+          <rect x="32" y="32" width="36" height="36" rx="3" />
+          <rect x="43" y="43" width="14" height="14" rx="2" fill={c} fillOpacity=".5" />
+          <path d="M18 18l14 14M82 18L68 32M18 82l14-14M82 82L68 68" strokeWidth="2" />
+        </g>
+      );
+    case 'fist':
+      return (
+        <g {...s}>
+          <path d="M30 44c0-6 4-9 8-9h28c5 0 8 4 8 9v14c0 12-8 22-22 22h-6c-10 0-16-8-16-18z" fill={c} fillOpacity=".22" />
+          <path d="M38 35v-6c0-4 3-6 6-6s6 2 6 6v6M50 35v-8c0-4 3-6 6-6s6 2 6 6v8M62 35v-4c0-4 3-6 6-6s6 2 6 6v14" />
+          <path d="M30 52h18c4 0 6 3 6 6s-2 6-6 6h-8" />
+          <path d="M18 30l6 4M14 46h8M20 62l6-3" strokeWidth="2" />
+        </g>
+      );
+    case 'shield':
+      return (
+        <g {...s}>
+          <path d="M50 14l30 10v22c0 20-14 34-30 40c-16-6-30-20-30-40V24z" fill={c} fillOpacity=".22" />
+          <path d="M50 26l18 6v14c0 12-8 21-18 26c-10-5-18-14-18-26V32z" />
+          <path d="M50 38v22M40 49h20" strokeWidth="2.6" />
+        </g>
+      );
+    case 'armor':
+      return (
+        <g {...s}>
+          <path d="M26 30c0-10 10-16 24-16s24 6 24 16v24c0 14-10 26-24 30c-14-4-24-16-24-30z" fill={c} fillOpacity=".22" />
+          <path d="M34 42h12l2 6M66 42H54l-2 6" strokeWidth="3.4" />
+          <path d="M40 66h20M44 72h12M50 14v12" strokeWidth="2" />
+        </g>
+      );
     default:
-      return <path {...s} fill={c} fillOpacity=".25" d="M50 14l16 24l-6 44h-20l-6-44z M34 38h32" />;
+      return (
+        <g {...s}>
+          <circle cx="50" cy="32" r="12" fill={c} fillOpacity=".25" />
+          <path d="M26 82c0-16 10-28 24-28s24 12 24 28" fill={c} fillOpacity=".18" />
+        </g>
+      );
   }
 }
 

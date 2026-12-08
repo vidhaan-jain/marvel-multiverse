@@ -22,6 +22,12 @@ import Toasts from './components/Toasts.jsx';
 import SiteTour from './components/SiteTour.jsx';
 import PrintTimeline from './pages/PrintTimeline.jsx';
 import SecretBox from './components/SecretBox.jsx';
+import TimeSide from './pages/TimeSide.jsx';
+import Space from './pages/Space.jsx';
+import Reality from './pages/Reality.jsx';
+import Power from './pages/Power.jsx';
+import Mind from './pages/Mind.jsx';
+import Soul from './pages/Soul.jsx';
 import { useAnalytics } from './lib/analytics.js';
 
 // Pages of the site:
@@ -38,6 +44,13 @@ import { useAnalytics } from './lib/analytics.js';
 //   #/rivals              The Marvel Rivals story, told separately from the book
 //   #/xmen97              X-Men: The Animated Series and X-Men '97, another side story
 //   #/read/<story>?only=earth-10005   read only the parts of the book set in one universe
+// The six Infinity Stones (the main menu):
+//   #/yggdrasil, #/timeline, #/time/xmen97, #/time/rivals    TIME
+//   #/space, #/space/cosmos                                  SPACE
+//   #/reality, #/reality/whatifs, #/universes                REALITY
+//   #/power[?p=bolt]                                         POWER
+//   #/mind[?c=tony-stark]                                    MIND
+//   #/soul[?c=loki]                                          SOUL
 export default function App() {
   useAnalytics();
   return (
@@ -69,6 +82,13 @@ function Page() {
   if (page === 'trophies') return <Trophies />;
   if (page === 'collection') return <Collection />;
   if (page === 'feedback') return <Feedback />;
+  if (page === 'time' && arg) return <TimeSide which={arg} key={arg} />;
+  if (page === 'time') return <Explorer view="tree" />;
+  if (page === 'space') return <Space view={arg} key={arg || 'earth'} />;
+  if (page === 'reality') return <Reality view={arg} key={arg || 'dims'} />;
+  if (page === 'power') return <Power query={query} />;
+  if (page === 'mind') return <Mind query={query} />;
+  if (page === 'soul') return <Soul query={query} />;
   if (page === 'rivals') return <Rivals />;
   if (page === 'xmen97') return <XMen97 />;
   if (page === 'follow' && arg) return <Follow id={arg} query={query} key={arg + (query.src || '')} />;

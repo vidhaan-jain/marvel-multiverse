@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react';
 import { Symbol, SYMBOL_INFO, emblemSymbol } from './Emblem.jsx';
 import { THEMES } from '../lib/themes.js';
+import { POWERS } from '../lib/powers.js';
 
 // The "Card key": what each symbol on the character cards means, how many entries use it,
 // and what the card colours mean. Clicking a symbol filters the glossary to it.
@@ -14,7 +15,7 @@ export default function CardKey({ pool, picked, onPick }) {
     }
     return out;
   }, [pool]);
-  const order = ['crown', 'bolt', 'flame', 'moon', 'web', 'rune', 'helix', 'atom', 'planet', 'star', 'crystal', 'peak', 'gem', 'hex', 'orbit'];
+  const order = [...POWERS.map(([k]) => k), 'peak', 'gem', 'hex', 'orbit'];
   return (
     <section className={`card-key ${open ? 'open' : ''}`}>
       <button className="ck-toggle" onClick={() => setOpen((o) => !o)} aria-expanded={open}>
@@ -24,7 +25,7 @@ export default function CardKey({ pool, picked, onPick }) {
       {open && (
         <div className="ck-body">
           <p className="ck-intro">
-            The cards never show what a character looks like. Instead, the <b>symbol</b> says what kind of character they are, and the <b>colour</b> says which universe they come from. Characters who share a symbol are the same kind (Odin and Loki both get the crown because both are gods who have ruled Asgard), not the same person. Click a symbol to show only the entries that use it.
+            The cards never show what a character looks like. Instead, the <b>symbol</b> shows a character’s power (lightning for Thor, a crown for Odin, a star for a trained fighter like Yelena), and the <b>colour</b> says which universe they come from. The Power page has every character sorted by symbol. Click a symbol to show only the entries that use it.
           </p>
           <div className="ck-grid">
             {order.map((k) => {

@@ -184,7 +184,15 @@ export default function Entry({ id }) {
           ))}
           {!e.art && (
             <p className="card-meaning">
-              Card symbol: <b>{SYMBOL_INFO[emblemSymbol(e)][0]}</b> ({SYMBOL_INFO[emblemSymbol(e)][1].split(':')[0].replace(/\.$/, '')})
+              {e.cat === 'characters' ? (
+                <>
+                  Power: <a href={'#/power?p=' + emblemSymbol(e)}><b>{SYMBOL_INFO[emblemSymbol(e)][0]}</b></a> ({SYMBOL_INFO[emblemSymbol(e)][1].replace(/\.$/, '')})
+                </>
+              ) : (
+                <>
+                  Card symbol: <b>{SYMBOL_INFO[emblemSymbol(e)][0]}</b> ({SYMBOL_INFO[emblemSymbol(e)][1].split(':')[0].replace(/\.$/, '')})
+                </>
+              )}
             </p>
           )}
           {e.appearances.length > 0 && (

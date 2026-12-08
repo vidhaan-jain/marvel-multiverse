@@ -44,7 +44,7 @@ export default function XMen97() {
 
   return (
     <div className="page rivals-page xmen-page">
-      <SiteHeader active="home" />
+      <SiteHeader active="xmen97" />
 
       <header className="rivals-hero" style={{ backgroundImage: 'url(images/xmen97/hero.svg)' }}>
         <div className="rivals-hero-inner">
@@ -105,9 +105,7 @@ export default function XMen97() {
           The timeline
         </h2>
         <p className="dim" style={{ marginTop: -8 }}>Every episode laid out in time, from 3000 BC to the year 3960. Click any event to read that part of the story.</p>
-        <div className="side-timeline">
-          <RiftTimeline data={xmen97Timeline} stories={xmen97} side="xmen97" />
-        </div>
+        <a className="btn" href={href('time', 'xmen97')}>Open the timeline in Time →</a>
 
         <h2 className="rivals-h2" style={{ marginTop: 44 }}>The roster</h2>
         <p className="dim" style={{ marginTop: -8 }}>Everyone in the story, and the episodes they show up in.</p>

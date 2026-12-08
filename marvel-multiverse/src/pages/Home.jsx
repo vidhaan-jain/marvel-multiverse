@@ -4,6 +4,8 @@ import book, { stories, bySlug, storiesInPart, lastRead, label, sagaPic, rivals,
 import { useArtMode } from '../lib/artMode.js';
 import { href } from '../lib/router.js';
 import { Daily } from './Play.jsx';
+import { STONES } from '../lib/stones.js';
+import { Gem } from '../components/SiteHeader.jsx';
 
 export default function Home() {
   const [mode] = useArtMode();
@@ -36,6 +38,20 @@ export default function Home() {
           <a className="btn" href={href('yggdrasil')}>
             Explore Yggdrasil
           </a>
+        </div>
+      </section>
+
+      <section className="wide home-stones">
+        <h2 className="side-h">The six Stones</h2>
+        <p className="dim">Six ways to explore the whole story, one for each Infinity Stone.</p>
+        <div className="hs-grid">
+          {STONES.filter((st) => st.gem).map((st) => (
+            <a key={st.id} className="hs-card" href={st.tabs[0][2]} style={{ '--stone': st.colour }}>
+              <Gem c={st.colour} size={34} />
+              <b>{st.name}</b>
+              <span>{st.blurb}</span>
+            </a>
+          ))}
         </div>
       </section>
 
