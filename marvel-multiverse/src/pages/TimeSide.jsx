@@ -1,4 +1,4 @@
-import SiteHeader from '../components/SiteHeader.jsx';
+import SiteHeader, { StoneTabs } from '../components/SiteHeader.jsx';
 import RiftTimeline from '../components/RiftTimeline.jsx';
 import { xmen97, rivals } from '../lib/book.js';
 import { href } from '../lib/router.js';
@@ -28,7 +28,9 @@ export default function TimeSide({ which }) {
   const key = SIDES[which] ? which : 'xmen97';
   return (
     <div className="page time-side">
-      <SiteHeader active={'time-' + key} />
+      <SiteHeader active={'time-' + key} noTabs className="time-head">
+        <StoneTabs page={'time-' + key} inline />
+      </SiteHeader>
       <main className="wide-xl">
         <header className="page-head slim">
           <h1>{side.title}</h1>

@@ -56,6 +56,10 @@ export const earth = [
     ['Westview vanishes from the map', 'chapter-53-west-view', 'Westview'],
     ['Kamala Khan’s home in Jersey City', 'chapter-62-marvels', 'Jersey City'],
   ] },
+  { id: 'upstate-new-york', name: 'Upstate New York', at: [-74.5, 43.6], ev: [
+    ['The Avengers open a new base upstate', 'chapter-39-age-of-ultron', 'new Avengers facility upstate'],
+    ['Thanos’s warship flattens the Compound', 'chapter-52-endgame', 'opened fire on the building'],
+  ] },
   { id: 'washington', name: 'Washington, D.C.', at: [-77, 38.9], ev: [
     ['The fall of S.H.I.E.L.D. and Project Insight', 'chapter-36-project-insight', 'Insight'],
     ['Washington, and a red giant in the streets', 'chapter-68-the-avengers', 'Washington'],
@@ -182,5 +186,6 @@ export const cosmos = [
   ] },
   { id: 'garden', name: 'The Garden', at: [300, 530], ev: [['Thanos rests, and Thor ends it', 'chapter-52-endgame', 'Garden|garden']] },
   { id: 'maveth', name: 'Maveth', at: [110, 450], ev: [['A dark planet that sees daylight every twenty years', 'chapter-41-the-defenders', 'Maveth']] },
+  { id: 'tva', name: 'The TVA (outside of time)', at: [920, 560], ev: [['Loki is arrested by the TVA', 'chapter-59-god-of-time', 'headquarters of the Time Variance Authority']] },
   { id: 'klyntar', name: 'Klyntar', at: [80, 300], ev: [['Knull, the god of the symbiotes', 'chapter-61-spider-men', 'Knull|Klyntar']] },
 ];

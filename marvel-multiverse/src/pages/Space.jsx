@@ -4,6 +4,7 @@ import stones from '../data/stones.json';
 import { bySlug, label } from '../lib/book.js';
 import { href } from '../lib/router.js';
 import { unlock } from '../lib/fun.js';
+import { StepInside } from './Headquarters.jsx';
 
 // SPACE: where things happened, on Earth and out in the cosmos.
 const { dots, earth, cosmos } = stones.space;
@@ -34,6 +35,7 @@ function Events({ place, onClose, extra }) {
         ×
       </button>
       <h2>{place.name}</h2>
+      <StepInside place={place.id} />
       {place.earth ? (
         <p>
           Home. Almost everything in the book happens here. <a href={href('space')}>Open the map of Earth →</a>

@@ -24,6 +24,7 @@ import PrintTimeline from './pages/PrintTimeline.jsx';
 import SecretBox from './components/SecretBox.jsx';
 import TimeSide from './pages/TimeSide.jsx';
 import Space from './pages/Space.jsx';
+import Headquarters from './pages/Headquarters.jsx';
 import Reality from './pages/Reality.jsx';
 import Power from './pages/Power.jsx';
 import Mind from './pages/Mind.jsx';
@@ -84,6 +85,7 @@ function Page() {
   if (page === 'feedback') return <Feedback />;
   if (page === 'time' && arg) return <TimeSide which={arg} key={arg} />;
   if (page === 'time') return <Explorer view="tree" />;
+  if (page === 'space' && arg === 'hq') return <Headquarters query={query} />;
   if (page === 'space') return <Space view={arg} key={arg || 'earth'} />;
   if (page === 'reality') return <Reality view={arg} key={arg || 'dims'} />;
   if (page === 'power') return <Power query={query} />;

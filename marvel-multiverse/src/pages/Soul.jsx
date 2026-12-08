@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import SiteHeader, { Gem } from '../components/SiteHeader.jsx';
 import Emblem from '../components/Emblem.jsx';
 import stones from '../data/stones.json';
@@ -95,6 +95,15 @@ function Path({ arc }) {
 
 export default function Soul({ query }) {
   const arc = arcs.find((a) => a.id === query.c) || arcs[0];
+  const main = useRef(null);
+  const first = useRef(true);
+  useEffect(() => {
+    if (first.current) {
+      first.current = false;
+      return;
+    }
+    main.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }, [arc.id]);
   return (
     <div className="page soul-page">
       <SiteHeader active="soul" />
@@ -112,13 +121,16 @@ export default function Soul({ query }) {
             return (
               <button key={a.id} className={a.id === arc.id ? 'on' : ''} onClick={() => go(href('soul') + '?c=' + a.id)}>
                 {e && <Emblem entry={e} size="sm" />}
-                <span>{a.name.replace(/\s*\(.*\)$/, '')}</span>
+                <span>
+                  {a.name.replace(/\s*\(.*\)$/, '')}
+                  {/\(/.test(a.name) && <small>{a.name.match(/\((.*)\)/)[1]}</small>}
+                </span>
               </button>
             );
           })}
         </div>
-        <section className="so-main">
-          <h2 className="so-name">{arc.name.replace(/\s*\(.*\)$/, '')}</h2>
+        <section className="so-main" ref={main}>
+          <h2 className="so-name">{arc.name}</h2>
           <Path arc={arc} />
         </section>
       </main>

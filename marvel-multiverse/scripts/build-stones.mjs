@@ -65,6 +65,7 @@ for (const [key, file] of [
   ['reality', 'reality.mjs'],
   ['mind', 'mind.mjs'],
   ['soul', 'soul.mjs'],
+  ['hq', 'hq.mjs'],
 ]) {
   if (!fs.existsSync(path.join(root, 'content/stones', file))) continue;
   const mod = await load(file);

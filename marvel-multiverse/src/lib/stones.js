@@ -9,12 +9,12 @@ export const STONES = [
     colour: '#f6e8c0',
     tabs: [
       ['read', 'Chapters', href('read')],
-      ['glossary', 'Glossary', href('glossary')],
       ['threads', 'Loose ends', href('threads')],
       ['xmen97', 'X-Men ’97', href('xmen97')],
       ['rivals', 'Marvel Rivals', href('rivals')],
     ],
   },
+  { id: 'glossary', name: 'Glossary', colour: '#f6e8c0', tabs: [['glossary', 'Glossary', href('glossary')]] },
   {
     id: 'time',
     name: 'Time',
@@ -37,6 +37,7 @@ export const STONES = [
     tabs: [
       ['space-earth', 'Earth', href('space')],
       ['space-cosmos', 'The cosmos', href('space', 'cosmos')],
+      ['space-hq', 'Headquarters', href('space', 'hq')],
     ],
   },
   {
