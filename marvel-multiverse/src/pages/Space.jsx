@@ -227,16 +227,16 @@ function CosmosMap() {
         <svg viewBox="0 0 1000 620" role="img" aria-label="Map of the cosmos">
           <defs>
             <radialGradient id="cz-core">
-              <stop offset="0" stopColor="#fff3d6" stopOpacity=".9" />
-              <stop offset=".25" stopColor="#ffb86b" stopOpacity=".35" />
-              <stop offset="1" stopColor="#3d1d6b" stopOpacity="0" />
+              <stop offset="0" stopColor="#c9a24a" stopOpacity=".55" />
+              <stop offset=".25" stopColor="#d9b877" stopOpacity=".3" />
+              <stop offset="1" stopColor="#efe4cc" stopOpacity="0" />
             </radialGradient>
             <radialGradient id="cz-neb1">
-              <stop offset="0" stopColor="#3d8bff" stopOpacity=".28" />
+              <stop offset="0" stopColor="#3d8bff" stopOpacity=".14" />
               <stop offset="1" stopColor="#3d8bff" stopOpacity="0" />
             </radialGradient>
             <radialGradient id="cz-neb2">
-              <stop offset="0" stopColor="#ff4fa3" stopOpacity=".22" />
+              <stop offset="0" stopColor="#ff4fa3" stopOpacity=".12" />
               <stop offset="1" stopColor="#ff4fa3" stopOpacity="0" />
             </radialGradient>
             <radialGradient id="cz-planet">
@@ -244,14 +244,14 @@ function CosmosMap() {
               <stop offset=".35" stopColor="#fff" stopOpacity=".0" />
             </radialGradient>
           </defs>
-          <rect width="1000" height="620" fill="#05040c" />
+          <rect width="1000" height="620" style={{ fill: 'var(--chart)' }} />
           <ellipse cx="170" cy="160" rx="260" ry="170" fill="url(#cz-neb1)" />
           <ellipse cx="840" cy="470" rx="280" ry="180" fill="url(#cz-neb2)" />
           {STARS.map(([x, y, b], i) => (
-            <circle key={i} cx={x} cy={y} r={0.4 + b * 1.1} fill="#fff" opacity={0.25 + b * 0.6} />
+            <circle key={i} cx={x} cy={y} r={0.4 + b * 1.1} style={{ fill: 'var(--star)' }} opacity={0.15 + b * 0.45} />
           ))}
           {ARMS.map(([x, y, b], i) => (
-            <circle key={'a' + i} cx={x} cy={y} r={0.6 + b} fill="#cfc4ff" opacity={b * 0.35} />
+            <circle key={'a' + i} cx={x} cy={y} r={0.6 + b} fill="#6b4a2a" opacity={b * 0.3} />
           ))}
           <ellipse cx="500" cy="310" rx="120" ry="60" fill="url(#cz-core)" />
           {/* the branches of Yggdrasil joining the realms */}

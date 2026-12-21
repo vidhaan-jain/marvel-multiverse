@@ -2,6 +2,7 @@ import { useEffect } from 'react';
 import { href } from '../lib/router.js';
 import { visitStone } from '../lib/fun.js';
 import { STONES, stoneOf } from '../lib/stones.js';
+import { useColourMode } from '../lib/colourMode.js';
 
 // A small faceted gem, coloured like its Infinity Stone
 export function Gem({ c, size = 12 }) {
@@ -34,6 +35,22 @@ export function StoneTabs({ page, inline = false }) {
   );
 }
 
+// Light / dark switch: a sun on paper, a moon by candlelight
+function ModeSwitch() {
+  const [mode, setMode] = useColourMode();
+  const dark = mode === 'dark';
+  return (
+    <button
+      className="trophy-link mode-switch"
+      onClick={() => setMode(dark ? 'light' : 'dark')}
+      title={dark ? 'Switch to light mode' : 'Switch to dark mode'}
+      aria-label={dark ? 'Switch to light mode' : 'Switch to dark mode'}
+    >
+      {dark ? '☀' : '☾'}
+    </button>
+  );
+}
+
 export default function SiteHeader({ active, children, className = '', noTabs = false }) {
   const stone = stoneOf(active);
   useEffect(() => {
@@ -59,6 +76,7 @@ export default function SiteHeader({ active, children, className = '', noTabs = 
         </nav>
         <div className="header-extra">
           {children}
+          <ModeSwitch />
           <a data-tour="play" className={`trophy-link ${active === 'play' ? 'on' : ''}`} href={href('play')} title="Games">
             🎮
           </a>

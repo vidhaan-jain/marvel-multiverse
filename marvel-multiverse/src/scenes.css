@@ -1,6 +1,6 @@
 /* ---------- Scene view: the chapter as cards with round pictures ---------- */
-.view-btn { display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 999px; border: 1px solid rgba(255,255,255,.25); background: rgba(255,255,255,.06); color: inherit; font: 700 13px var(--head, inherit); cursor: pointer; }
-.view-btn.on { background: #fff; color: #111; }
+.view-btn { display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 999px; border: 1px solid rgba(42, 33, 24, 0.25); background: rgba(42, 33, 24, 0.06); color: inherit; font: 700 13px var(--head, inherit); cursor: pointer; }
+.view-btn.on { background: #2a2118; color: #e1d8c7; }
 .scenes { position: relative; }
 .scene-top { margin-bottom: 56px !important; }
 .scene { position: relative; margin: 0 0 64px; }
@@ -25,11 +25,11 @@
 .scene-orb:hover { transform: scale(1.04) rotate(-2deg); box-shadow: 0 0 0 14px color-mix(in srgb, var(--frame) 60%, transparent), 0 28px 60px rgba(0,0,0,.5); }
 .scene-orb img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .scene-orb.medal { cursor: pointer; }
-.orb-medal { position: absolute; inset: 0; display: grid; place-content: center; text-align: center; color: #fff; }
+.orb-medal { position: absolute; inset: 0; display: grid; place-content: center; text-align: center; color: #2a2118; }
 .orb-medal svg { position: absolute; inset: 6%; width: 88%; height: 88%; transition: transform 1.2s ease; }
 .scene-orb:hover .orb-medal svg { transform: rotate(60deg); }
 .m-ring { fill: none; stroke: var(--border); stroke-width: 1.2; opacity: .8; }
-.m-ring2 { fill: none; stroke: rgba(255,255,255,.25); stroke-width: .6; stroke-dasharray: 2 3; }
+.m-ring2 { fill: none; stroke: rgba(42, 33, 24, 0.25); stroke-width: .6; stroke-dasharray: 2 3; }
 .m-dot { fill: var(--border); }
 .orb-medal small { position: relative; font: 700 11px var(--head, inherit); letter-spacing: .3em; text-transform: uppercase; opacity: .75; }
 .orb-medal b { position: relative; font: 800 clamp(44px, 7vw, 72px)/1 var(--head, inherit); }

@@ -7,17 +7,26 @@ import { themeIdFor } from '../lib/treeLayout.js';
 const MIN_K = 0.06;
 const MAX_K = 6;
 const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+// Pale colours vanish on paper, so they are drawn in a darker ink of the same hue.
+const inkify = (c) => {
+  if (typeof c !== 'string' || !/^#[0-9a-f]{6}$/i.test(c)) return c;
+  const n = [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16));
+  const lum = (0.299 * n[0] + 0.587 * n[1] + 0.114 * n[2]) / 255;
+  if (lum < 0.55) return c;
+  const k = 0.55 / lum;
+  return '#' + n.map((v) => Math.round(v * k).toString(16).padStart(2, '0')).join('');
+};
 const when = (e) => [e.timelineMonth, e.timelineYear].filter((v) => v && v !== '?').join(' ') || 'Date unknown';
 
 // Soft clouds of colour behind the tree, like the mist around Yggdrasil in Loki
 function makeMist(b) {
-  const cols = ['#0f5c4a', '#123d6b', '#1d6b6b', '#2a1f5e', '#0e4d3b', '#3b2a6b', '#0d3b5c'];
+  const cols = ['#d9c49a', '#c9b28a', '#e3d2ae', '#bfa77c', '#d6c29c', '#cbb48e', '#e0cba4']; // parchment stains
   const out = [];
   for (let i = 0; i < 16; i++) {
     const r1 = Math.abs(Math.sin(i * 4.1) * 1000) % 1;
     const r2 = Math.abs(Math.sin(i * 7.7) * 1000) % 1;
     const r3 = Math.abs(Math.sin(i * 2.3) * 1000) % 1;
-    out.push({ x: b.minX + r1 * (b.maxX - b.minX), y: b.minY + r2 * (b.maxY - b.minY), rx: 500 + r3 * 900, ry: 300 + r1 * 600, c: cols[i % cols.length], o: 0.22 + r2 * 0.25 });
+    out.push({ x: b.minX + r1 * (b.maxX - b.minX), y: b.minY + r2 * (b.maxY - b.minY), rx: 500 + r3 * 900, ry: 300 + r1 * 600, c: cols[i % cols.length], o: 0.18 + r2 * 0.2 });
   }
   return out;
 }
@@ -345,12 +354,12 @@ export default function YggdrasilTree({ layout, matchSet, selectedId, onSelect, 
     if (d.line === 'roots') return '#d9a066';
     if (d.line === 'tva') return '#f0a830';
     if (colourMode === 'franchise') return colorFor(d.event?.universe);
-    if (!themeIdFor(d.event?.designation)) return '#b9f5d8';
+    if (!themeIdFor(d.event?.designation)) return '#3f7f62';
     const sub = layout.lines.find((l) => l.id === d.line && l.kind === 'timeline');
     const t = THEMES[sub?.theme || themeIdFor(d.event.designation)];
-    return t.border === '#000000' || t.border === '#ffffff' ? t.frame : t.border;
+    return inkify(t.border === '#000000' || t.border === '#ffffff' ? t.frame : t.border);
   };
-  const lineColour = (l) => (colourMode === 'franchise' && l.kind !== 'whatif' ? colorFor(l.universe) : l.color);
+  const lineColour = (l) => inkify(colourMode === 'franchise' && l.kind !== 'whatif' ? colorFor(l.universe) : l.color);
 
   const scene = useMemo(() => {
     const vis = (from) => from <= shownUntil;
@@ -577,14 +586,14 @@ export default function YggdrasilTree({ layout, matchSet, selectedId, onSelect, 
             <stop offset="100%" stopColor="#f6e8c0" />
           </linearGradient>
           <radialGradient id="startGlow">
-            <stop offset="0%" stopColor="#5dffb0" stopOpacity="0.38" />
-            <stop offset="35%" stopColor="#2fb7a0" stopOpacity="0.16" />
-            <stop offset="100%" stopColor="#123d6b" stopOpacity="0" />
+            <stop offset="0%" stopColor="#e9c98c" stopOpacity="0.55" />
+            <stop offset="35%" stopColor="#d9b877" stopOpacity="0.2" />
+            <stop offset="100%" stopColor="#f3ead8" stopOpacity="0" />
           </radialGradient>
           <radialGradient id="startCore">
-            <stop offset="0%" stopColor="#eafff4" stopOpacity="1" />
-            <stop offset="30%" stopColor="#7dffbf" stopOpacity="0.85" />
-            <stop offset="100%" stopColor="#2fb7a0" stopOpacity="0" />
+            <stop offset="0%" stopColor="#fffaf0" stopOpacity="1" />
+            <stop offset="30%" stopColor="#c9a24a" stopOpacity="0.85" />
+            <stop offset="100%" stopColor="#a8822e" stopOpacity="0" />
           </radialGradient>
           <filter id="mistBlur" x="-50%" y="-50%" width="200%" height="200%">
             <feGaussianBlur stdDeviation="120" />

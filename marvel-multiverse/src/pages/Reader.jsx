@@ -245,17 +245,18 @@ export default function Reader({ slug, query }) {
     } catch {}
   }, [heads]);
 
-  // "scenes" (cards and round pictures) or "book" (one long page)
+  // "web" (a map of the chapter, read the scenes in any order), "scenes" (cards and round pictures)
+  // or "book" (one long page)
   const [view, setView] = useState(() => {
     try {
-      return localStorage.getItem('mcu-view') || 'scenes';
+      return localStorage.getItem('mcu-view-2') || 'web';
     } catch {
-      return 'scenes';
+      return 'web';
     }
   });
   useEffect(() => {
     try {
-      localStorage.setItem('mcu-view', view);
+      localStorage.setItem('mcu-view-2', view);
     } catch {}
     sectionRefs.current = [];
   }, [view]);
@@ -359,7 +360,7 @@ export default function Reader({ slug, query }) {
                   {(artMode === 'art' || isRivals) && <Cast story={story} />}
                 </header>
   );
-  const sceneMode = view === 'scenes' && !editing;
+  const sceneMode = (view === 'scenes' || view === 'web') && !editing;
   // one paragraph, picture or line of dialogue, used by both views
   const blockEl = (si, bi, withSub) => {
     const sec = sections[si];
@@ -392,7 +393,7 @@ export default function Reader({ slug, query }) {
   };
 
   return (
-    <div className={`page reader ${editing ? 'editing' : ''} ${isRivals ? 'rivals-reader ' + story.type + '-reader' : ''}`} style={{ '--page': frame, '--size': size + 'px' }} onClick={() => editing && setPicked(null)}>
+    <div className={`page reader ${view === 'web' && !editing ? 'web-view' : ''} ${editing ? 'editing' : ''} ${isRivals ? 'rivals-reader ' + story.type + '-reader' : ''}`} style={{ '--page': frame, '--size': size + 'px' }} onClick={() => editing && setPicked(null)}>
       <div className="read-progress" style={{ transform: `scaleX(${progress})` }} />
       <SiteHeader active={isRivals ? 'rivals' : 'read'} noTabs>
         {CAN_EDIT && !editing && (
@@ -401,9 +402,17 @@ export default function Reader({ slug, query }) {
           </button>
         )}
         {!editing && (
-          <button className={`view-btn ${view === 'scenes' ? 'on' : ''}`} onClick={() => setView((v) => (v === 'scenes' ? 'book' : 'scenes'))} aria-pressed={view === 'scenes'} title="Switch between scene cards and the classic book page">
-            <span aria-hidden="true">{view === 'scenes' ? '◐' : '☰'}</span> {view === 'scenes' ? 'Scenes' : 'Book'}
-          </button>
+          <div className="view-switch" role="group" aria-label="How to read">
+            {[
+              ['web', '🕸', 'Web', 'A map of the chapter: read the scenes in any order'],
+              ['scenes', '◐', 'Scenes', 'Scene cards with round pictures, in order'],
+              ['book', '☰', 'Book', 'The classic book page'],
+            ].map(([v, icon, name, tip]) => (
+              <button key={v} className={view === v ? 'on' : ''} onClick={() => setView(v)} aria-pressed={view === v} title={tip}>
+                <span aria-hidden="true">{icon}</span> {name}
+              </button>
+            ))}
+          </div>
         )}
         {!editing && view === 'book' && subheadings[slug]?.length > 0 && (
           <button className={`heads-btn ${heads ? 'on' : ''}`} onClick={() => setHeads((h) => !h)} aria-pressed={heads} title="Show headings between scenes">
@@ -432,7 +441,7 @@ export default function Reader({ slug, query }) {
         </div>
       )}
 
-      <main className={`read-main ${view === 'scenes' && !editing ? 'scene-main' : ''}`}>
+      <main className={`read-main ${sceneMode ? 'scene-main' : ''} ${view === 'web' && !editing ? 'web-main' : ''}`}>
         {!editing && <ChapterSong slug={slug} />}
         <nav className="crumbs">
           {isRivals ? <a href={href(side.page)}>{side.name}</a> : <a href={href('read')}>Contents</a>}
@@ -466,6 +475,7 @@ export default function Reader({ slug, query }) {
             register={(i, el) => (sectionRefs.current[i] = el)}
             onOpen={setZoom}
             head={storyHead}
+            web={view === 'web'}
           />
         )}
         {!sceneMode && sections.map((sec, si) => {
