@@ -542,3 +542,18 @@ html.dark .rift-label .rl-title, html.dark .rift-label .rl-date { text-shadow: 0
 html.dark .rift-label .rl-date { color: #b9a988; }
 html.dark .rift-label.linked:hover .rl-title, html.dark .rift-label.on .rl-title { color: #f0b37a; }
 html.dark .rift-branch text, html.dark .rift-connector text, html.dark .rift-page text, html.dark .rift-lane-name { fill: #cdbb98; }
+.gt-pick { margin: 4px 8px 6px; font: italic 14px 'EB Garamond', Georgia, serif; color: #8fb3a6; }
+.gt-world { width: 290px; padding: 10px 12px; }
+.gt-world h4 { margin: 6px 0 0; font: italic 600 24px 'Cormorant Garamond', Georgia, serif; color: var(--c); }
+.gt-world > .dim { margin: 0 0 8px; color: #8fb3a6; font-size: 13.5px; }
+.gt-back { padding: 3px 6px !important; color: #a9cfc0 !important; font-size: 13.5px !important; }
+.gt-ch { margin-bottom: 10px; }
+.gt-ch > b { display: block; font: 600 12px var(--ui, system-ui); letter-spacing: .05em; text-transform: uppercase; color: #8fb3a6; margin: 6px 6px 3px; }
+.gt-ch button img { width: 34px; height: 34px; border-radius: 50%; object-fit: cover; flex: none; box-shadow: 0 0 0 2px var(--c); }
+.gt-ch button span { white-space: normal; line-height: 1.2; }
+.gt-ch button.on { background: rgba(160, 240, 210, .18); }
+.gt-step { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin: 0 0 10px; font-size: 13.5px; color: #a9cfc0; }
+.gt-step button { background: rgba(160, 240, 210, .1); border: 1px solid rgba(160, 240, 210, .3); color: #e6f2ea; border-radius: 16px; padding: 4px 12px; cursor: pointer; font: 14px 'EB Garamond', Georgia, serif; }
+.gt-step button:disabled { opacity: .35; cursor: default; }
+@media (max-width: 760px) { .gt-world { display: block; top: auto; bottom: 64px; left: 12px; right: 12px; width: auto; max-height: 40%; } }
+.gt-card { bottom: 84px; }

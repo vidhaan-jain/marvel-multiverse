@@ -50,7 +50,7 @@ const FAMILY = {
   'earth-10005-b1': 'earth-10005',
   'earth-10005-b2': 'earth-10005',
 };
-const worldOf = (s) => (s.universe === 'what-if' || /^wi-/.test(s.lane) ? 'what-if' : FAMILY[s.lane] || s.lane);
+const worldOf = (s) => (s.universe === 'what-if' || /^wi-/.test(s.lane) ? 'what-if' : s.lane);
 export const worldName = (id) => (id === 'what-if' ? 'What If…?' : id === 'other' ? 'Other earths' : THEMES[id]?.name || laneName[id] || id);
 
 function rng(seed) {
@@ -172,91 +172,117 @@ export function buildGlowTree() {
   }
 
   // ---------- grow a branch for a list of scenes
-  function grow(list, x, y, ang, len, w, c, limb, depth, keyOf) {
+  // Every universe's branch has exactly the same shape: one limb, the same length and thickness,
+  // with four twigs and a tip. A universe's scenes are shared out along them in time order
+  // (earliest on the twig nearest the trunk, latest at the tip), so no world looks bigger or smaller.
+  function grow(list, x, y, ang, len, c, limb, w0 = 13) {
+    const up = Math.cos(ang) < 0 ? 1 : -1;
+    const s = stem(x, y, ang, len, w0, 4, c, 0, 0.05 * up);
     const n = list.length;
-    const leaf = n <= 7 || depth >= 4 || len < 40;
-    // branches bend upwards and outwards, like a real crown
-    const up = Math.cos(ang) < 0 ? 1 : -1; // which way of turning points the branch upwards
-    const curl = (rand() - 0.5) * 0.45 + (depth ? -0.3 : 0.28) * up;
-    const s = stem(x, y, ang, len, w, Math.max(1.8, w * (leaf ? 0.3 : 0.6)), c, depth, curl);
-    if (leaf) {
-      bloom(list, s.pts, c, limb, 10 + Math.sqrt(n) * 7);
-      return;
-    }
-    const k = Math.max(2, Math.min(6, Math.round(Math.sqrt(n) / 1.7)));
-    const groups = chunk(list, k, depth === 0 ? keyOf : (q) => q.slug);
-    groups.forEach((g, j) => {
-      const last = j === groups.length - 1;
-      const t = last ? 1 : 0.3 + (0.62 * (j + 0.5)) / groups.length;
+    const parts = Math.min(5, n);
+    const groups = [];
+    for (let k = 0; k < parts; k++) groups.push(list.slice(Math.floor((k * n) / parts), Math.floor(((k + 1) * n) / parts)));
+    // twigs at fixed places, so every branch looks the same
+    const spots = [0.36, 0.52, 0.68, 0.84, 1];
+    const use = parts === 5 ? spots : spots.slice(5 - parts);
+    for (let k = 0; k < 4; k++) {
+      // the twigs are drawn on every branch, even when a universe has fewer scenes than twigs
+      const t = spots[k];
       const [bx, by] = at(s.pts, t);
-      const base = dirAt(s.pts, t);
-      const side = j % 2 ? 1 : -1;
-      const off = last ? (rand() - 0.5) * 0.3 : side * (0.42 + rand() * 0.35);
-      const share = Math.pow(g.length / n, 0.45);
-      const cl = last ? len * 0.55 : len * (0.38 + 0.4 * share);
-      const cw = Math.max(2.2, w * (0.4 + 0.45 * share));
-      const sub = g[0].lane !== list[0].lane && depth === 0 ? glowColour(g[0].lane) : c;
-      grow(g, bx, by, base + off, cl, cw, sub, limb, depth + 1, keyOf);
+      const side = k % 2 ? 1 : -1;
+      stem(bx, by, dirAt(s.pts, t) + side * 0.42, Math.min(150, len * 0.32), 4.5, 1.6, c, 1, side * -0.25);
+    }
+    groups.forEach((g, k) => {
+      const t = use[k];
+      const twig = t === 1 ? null : branches[branches.length - 4 + spots.indexOf(t)];
+      const pts = twig ? twig.pts : s.pts;
+      bloom(g, pts, c, limb, Math.min(52, 8 + Math.sqrt(g.length) * 6));
     });
+    return s;
   }
 
-  // ---------- limbs: one per universe (families together), as equals around the crown
-  // small universes share one limb, "Other earths", where each gets its own branch
-  const size = {};
-  for (const s of rest) size[worldOf(s)] = (size[worldOf(s)] || 0) + 1;
-  const limbOf = (s) => (size[worldOf(s)] < 25 ? 'other' : worldOf(s));
+  // ---------- one equal branch for every universe, in the order they first appear in time.
+  // A universe that splits off another (Earth-616 S from Earth-616; 10005 A and B from 10005; B.1 from B)
+  // forks out of its parent's branch at the moment it splits, then grows on as a branch of its own.
+  // Every branch tip ends the same distance out, so each world still gets the same room.
   const byLimb = {};
-  for (const s of rest) (byLimb[limbOf(s)] ||= []).push(s);
-  const ids = Object.keys(byLimb).sort((a, b) => byLimb[b].length - byLimb[a].length);
-  // biggest limbs sit either side of the middle, smaller ones further out, so nothing grows straight up the centre
-  const left = [];
-  const right = [];
-  ids.forEach((id, i) => (i % 2 ? right : left).push(id));
-  const weight = (id) => Math.pow(byLimb[id].length, 0.42) + 1.2;
-  const SPAN = Math.PI * 0.8; // from upper-left to upper-right
-  const GAP = 0.2; // nothing grows straight up out of the middle
-  const total = ids.reduce((a, id) => a + weight(id), 0);
+  for (const s of rest) (byLimb[worldOf(s)] ||= []).push(s);
+  const first = (id) => byLimb[id][0]._t;
+  const has = new Set(Object.keys(byLimb));
+  const parentOf = {};
+  for (const l of bookTimeline.lanes) if (has.has(l.id) && has.has(l.from) && l.style !== 'what-if') parentOf[l.id] = l.from;
+  const kids = (id) => [...has].filter((k) => parentOf[k] === id).sort((a, b) => first(a) - first(b));
+  const tops = [...has].filter((id) => !parentOf[id]).sort((a, b) => first(a) - first(b));
+  const ids = []; // each universe followed by the ones that split off it, so families sit side by side
+  const visit = (id) => {
+    ids.push(id);
+    kids(id).forEach(visit);
+  };
+  tops.forEach(visit);
+  const A0 = -Math.PI - 0.12;
+  const A1 = 0.12;
   const placed = {};
-  let acc = 0;
-  for (const id of left) {
-    placed[id] = -Math.PI / 2 - GAP - (SPAN * (acc + weight(id) / 2)) / total;
-    acc += weight(id);
-  }
-  acc = 0;
-  for (const id of right) {
-    placed[id] = -Math.PI / 2 + GAP + (SPAN * (acc + weight(id) / 2)) / total;
-    acc += weight(id);
-  }
+  ids.forEach((id, i) => (placed[id] = A0 + ((A1 - A0) * i) / Math.max(1, ids.length - 1)));
+  const LEN = 600;
+  const startOf = (ang) => [FORK.x + Math.cos(ang) * 46, FORK.y + 20 + Math.sin(ang) * 40];
+  const stemOf = {};
+  const forks = [];
 
-  const strands = []; // colours of the strands twisted into the trunk
+  const strands = []; // the trunk strands: one for each universe that grows straight out of the trunk
   ids.forEach((id, i) => {
     const list = byLimb[id];
-    const n = list.length;
     const ang = placed[id];
     const c = glowColour(id);
-    strands.push(c);
-    const h = FORK.y + 40 - Math.min(110, Math.sqrt(n) * 4.5) + (i % 3) * 14;
-    const sx = FORK.x + Math.cos(ang) * 26;
-    const len = Math.min(560, 200 + Math.sqrt(n) * 15);
-    const w = Math.min(30, 7 + Math.sqrt(n) * 1.05);
     const start = branches.length;
     const startB = blossoms.length;
-    grow(list, sx, h, ang, len, w, c, id, 0, id === 'what-if' || id === 'other' ? (q) => q.lane : (q) => (q.lane !== id ? q.lane : q.slug));
+    const [sx, sy] = startOf(ang);
+    let S;
+    const par = parentOf[id];
+    if (par && stemOf[par]) {
+      // where on the parent it splits: how far through the parent's story it happens
+      const pl = byLimb[par];
+      const before = pl.filter((q) => q._t < first(id)).length / pl.length;
+      const t = 0.22 + 0.5 * before;
+      const P = at(stemOf[par], t);
+      const tx = sx + Math.cos(ang) * LEN;
+      const ty = sy + Math.sin(ang) * LEN;
+      const a = Math.atan2(ty - P[1], tx - P[0]);
+      const len = Math.hypot(tx - P[0], ty - P[1]);
+      S = grow(list, P[0], P[1], a, len, c, id, 10);
+      forks.push({ x: P[0], y: P[1], c, from: glowColour(par), name: worldName(id), parent: worldName(par) });
+    } else {
+      S = grow(list, sx, sy, ang, LEN, c, id);
+      strands.push({ c, i: limbs.length });
+    }
+    stemOf[id] = S.pts;
     const bl = blossoms.slice(startB);
     const xs = bl.map((b) => b.x);
     const ys = bl.map((b) => b.y);
     const P = branches[start].pts;
-    const mid = P[Math.floor(P.length * 0.7)];
+    const tip = P[P.length - 1];
+    const d = Math.atan2(tip[1] - P[P.length - 3][1], tip[0] - P[P.length - 3][0]);
     limbs.push({
       id,
       name: worldName(id),
       c,
-      n,
-      label: { x: mid[0], y: mid[1] },
-      root0: branches[start].pts[0],
-      box: [Math.min(...xs) - 40, Math.min(...ys) - 40, Math.max(...xs) + 40, Math.max(...ys) + 40],
+      n: list.length,
+      parent: par || null,
+      label: { x: tip[0] + Math.cos(d) * (i % 2 ? 150 : 95), y: tip[1] + Math.sin(d) * (i % 2 ? 150 : 95) + 5 },
+      root0: P[0],
+      box: [Math.min(...xs, P[0][0]) - 40, Math.min(...ys) - 60, Math.max(...xs, P[0][0]) + 40, Math.max(...ys, P[0][1]) + 40],
     });
   });
+  // two worlds splitting at the same moment (10005 A and B) share one knot and one label
+  for (let k = forks.length - 1; k > 0; k--) {
+    const o = forks.find((f, j) => j < k && Math.hypot(f.x - forks[k].x, f.y - forks[k].y) < 4);
+    if (o) {
+      o.name = `${o.name} and ${forks[k].name.replace(/^Earth-\d+ /, '')}`;
+      o.many = true;
+      forks.splice(k, 1);
+    }
+  }
+  // a bright knot where one universe splits from another
+  for (const f of forks) for (let k = 0; k < 10; k++) sparks.push({ x: f.x + (rand() - 0.5) * 26, y: f.y + (rand() - 0.5) * 26, r: 1.5 + rand() * 2.5, c: k % 2 ? f.c : '#ffffff', a: 0.8 });
 
   // ---------- trunk: the strands twist round each other from the roots up to the fork
   const trunk = { strands: [], body: [] };
@@ -267,7 +293,7 @@ export function buildGlowTree() {
     const flare = Math.pow(1 - Math.min(1, t * 2.2), 2) * 70;
     trunk.body.push([BASE.x + Math.sin(t * 5.2) * 10, y, TW0 + (TW1 - TW0) * t + flare]);
   }
-  strands.forEach((c, k) => {
+  strands.forEach(({ c, i: li }, k) => {
     const pts = [];
     const ph = (k / strands.length) * Math.PI * 2;
     trunk.body.forEach(([x, y, w], j) => {
@@ -275,8 +301,7 @@ export function buildGlowTree() {
       pts.push([x + Math.sin(ph + t * 3.4) * w * 0.34, y]);
     });
     // the strand runs on into its limb
-    const L = limbs[k];
-    pts.push(L.root0);
+    pts.push(limbs[li].root0);
     trunk.strands.push({ pts, c });
   });
   // The Beginning climbs the trunk
@@ -322,7 +347,7 @@ export function buildGlowTree() {
   }
 
   // move everything so the drawing sits inside its canvas with room for the mist around it
-  const all = [...branches.flatMap((b) => b.pts), ...blossoms.map((b) => [b.x, b.y])];
+  const all = [...branches.flatMap((b) => b.pts), ...blossoms.map((b) => [b.x, b.y]), ...limbs.map((L) => [L.label.x, L.label.y])];
   const bx0 = Math.min(...all.map((p) => p[0]));
   const by0 = Math.min(...all.map((p) => p[1]));
   const bx1 = Math.max(...all.map((p) => p[0]));
@@ -346,6 +371,7 @@ export function buildGlowTree() {
   trunk.body.forEach(mv);
   blossoms.forEach(mvo);
   sparks.forEach(mvo);
+  forks.forEach(mvo);
   limbs.forEach((L) => {
     mvo(L.label);
     L.box = [L.box[0] + dx, L.box[1] + dy, L.box[2] + dx, L.box[3] + dy];
@@ -366,7 +392,7 @@ export function buildGlowTree() {
   const worldList = Object.values(worlds).map(({ xs, ys, ...w }) => ({ ...w, box: [Math.min(...xs) - 50, Math.min(...ys) - 50, Math.max(...xs) + 50, Math.max(...ys) + 50] }));
   worldList.find((w) => w.id === 'beginning').name = 'The Beginning (trunk)';
   worldList.find((w) => w.id === 'outside').name = 'Outside space and time (roots)';
-  return { W: Wd, H: Hd, BASE: base, FORK: fork, branches, blossoms, sparks, limbs, trunk, box, worlds: worldList.sort((a, b) => b.n - a.n) };
+  return { W: Wd, H: Hd, BASE: base, FORK: fork, forks, branches, blossoms, sparks, limbs, trunk, box, worlds: worldList.sort((a, b) => b.n - a.n) };
 }
 
 export const GLOW_TREE = buildGlowTree();

@@ -34,6 +34,8 @@ function paintLayers() {
     g.fill();
   };
   const { FORK, BASE } = T;
+  const per = {}; // scenes in each universe
+  for (const b of T.blossoms) per[b.world] = (per[b.world] || 0) + 1;
 
   // ---- mist: the sky, the glow behind the tree, drifting smoke
   const [mist, m] = make(0.1);
@@ -95,7 +97,7 @@ function paintLayers() {
   trunkShape(g, 1.25);
   // soft clouds of light around the blossoms, like leaves in a mist
   T.blossoms.forEach((b, i) => {
-    if (i % 4 === 0) blob(g, b.x, b.y, 80, hexA(b.c, 'A'), 0.2);
+    if (i % 4 === 0) blob(g, b.x, b.y, 80, hexA(b.c, 'A'), 0.2 * Math.min(1, 4 / Math.sqrt(per[b.world])));
   });
 
   // ---- branches: crisp bark with a bright core
@@ -163,7 +165,12 @@ function paintLayers() {
   }
   // the blossoms go into the same picture
   k.globalCompositeOperation = 'lighter';
-  for (const b of T.blossoms) k.drawImage(sprites[b.c], b.x - 11, b.y - 11, 22, 22);
+  // busy universes get softer blossoms, so a world with many scenes doesn't outshine the rest
+  for (const b of T.blossoms) {
+    k.globalAlpha = Math.max(0.14, Math.min(1, 6 / Math.sqrt(per[b.world])));
+    k.drawImage(sprites[b.c], b.x - 11, b.y - 11, 22, 22);
+  }
+  k.globalAlpha = 1;
   k.globalCompositeOperation = 'source-over';
   LAYERS = { bark, sprites, dots };
   return LAYERS;
@@ -234,6 +241,8 @@ export default function GlowTree({ query = '', mini = false }) {
   const [hover, setHover] = useState(null);
   const [sel, setSel] = useState(null);
   const [limb, setLimb] = useState(null);
+  const pickRef = useRef(() => {});
+  const stepRef = useRef({ on: false, go: () => {} });
   const [era, setEra] = useState(SCENE_PAGES.length - 1);
   const [keyOpen, setKeyOpen] = useState(() => {
     try {
@@ -355,16 +364,36 @@ export default function GlowTree({ query = '', mini = false }) {
     if (!mini) {
       g.textAlign = 'center';
       const taken = [];
-      for (const L of [...T.limbs].sort((a, b) => b.n - a.n)) {
-        if (L.n < 8 && v.s < 0.9 && !L.trunk && !L.root) continue;
-        const sx = L.label.x * v.s + v.x;
+      // where one universe splits off another
+      g.font = `italic 500 13px 'Cormorant Garamond', Georgia, serif`;
+      g.textAlign = 'left';
+      for (const f of T.forks) {
+        const sx = f.x * v.s + v.x;
+        const sy = f.y * v.s + v.y;
+        g.strokeStyle = 'rgba(4,14,18,0.85)';
+        g.lineWidth = 2;
+        g.beginPath();
+        g.arc(sx, sy, 5, 0, Math.PI * 2);
+        g.fillStyle = '#ffffff';
+        g.fill();
+        g.stroke();
+        const txt = `${f.name} ${f.many ? 'split' : 'splits'} off`;
+        g.lineWidth = 4;
+        g.strokeText(txt, sx + 9, sy + 4);
+        g.fillStyle = hexA(f.c, 1);
+        g.fillText(txt, sx + 9, sy + 4);
+        taken.push([sx + 50, sy]);
+      }
+      g.textAlign = 'center';
+      for (const L of T.limbs) {
+                const sx = L.label.x * v.s + v.x;
         const sy = L.label.y * v.s + v.y;
         if (sx < -100 || sx > w + 100 || sy < -40 || sy > h + 40) continue;
         const dim = limb && limb !== L.id;
         const bw = L.name.length * 8 + 10;
         if (taken.some(([x, y]) => Math.abs(x - sx) < bw && Math.abs(y - sy) < 22)) continue;
         taken.push([sx, sy]);
-        g.font = `italic ${L.n > 60 || L.trunk || L.root ? 600 : 500} ${L.n > 60 ? 17 : 14}px 'Cormorant Garamond', Georgia, serif`;
+        g.font = `italic 600 15px 'Cormorant Garamond', Georgia, serif`; // every universe's name the same size
         g.lineWidth = 4;
         g.strokeStyle = 'rgba(4,14,18,0.85)';
         g.strokeText(L.name, sx, sy);
@@ -455,7 +484,11 @@ export default function GlowTree({ query = '', mini = false }) {
       el.style.cursor = 'grab';
       if (was && moved < 6 && pts.size === 0) {
         const b = near(p[0], p[1]);
-        setSel(b);
+        if (b) return setSel(b);
+        const v = view.current;
+        const L = T.limbs.find((l) => Math.abs(l.label.x * v.s + v.x - p[0]) < l.name.length * 4 + 8 && Math.abs(l.label.y * v.s + v.y - 5 - p[1]) < 12);
+        if (L) pickRef.current(L.id);
+        else setSel(null);
       }
     };
     const wheel = (e) => {
@@ -501,6 +534,7 @@ export default function GlowTree({ query = '', mini = false }) {
       if (e.key === '+' || e.key === '=') zoom(1.5);
       else if (e.key === '-') zoom(1 / 1.5);
       else if (e.key === '0') fly(fit(WHOLE));
+      else if (stepRef.current.on && (e.key === 'ArrowLeft' || e.key === 'ArrowRight')) stepRef.current.go(e.key === 'ArrowLeft' ? -1 : 1);
       else if (e.key.startsWith('Arrow')) {
         const d = 80;
         const dx = e.key === 'ArrowLeft' ? d : e.key === 'ArrowRight' ? -d : 0;
@@ -530,9 +564,40 @@ export default function GlowTree({ query = '', mini = false }) {
   const pickLimb = (id) => {
     const next = limb === id ? null : id;
     setLimb(next);
+    setSel(null);
     const L = T.worlds.find((l) => l.id === id);
-    fly(fit(next && L ? L.box : WHOLE));
+    fly(fit(next && L ? L.box : WHOLE, 60));
   };
+  pickRef.current = pickLimb;
+  // a universe's scenes, earliest first, for the list and for stepping with the arrows
+  const worldScenes = useMemo(() => {
+    const w = sel ? sel.world : limb;
+    if (!w) return [];
+    return T.blossoms.filter((b) => b.world === w).sort((a, b) => a.scene._t - b.scene._t);
+  }, [limb, sel]);
+  const pickScene = (b) => {
+    setSel(b);
+    const el = cv.current;
+    const s = Math.max(view.current.s, 1.6);
+    // keep the scene clear of the card in the corner
+    fly({ s, x: el.clientWidth * 0.55 - b.x * s, y: el.clientHeight * 0.45 - b.y * s }, 500);
+  };
+  const step = (d) => {
+    const i = worldScenes.indexOf(sel);
+    const nx = worldScenes[i + d];
+    if (nx) pickScene(nx);
+  };
+  stepRef.current = { on: !!sel, go: step };
+  const chapters = useMemo(() => {
+    if (!limb) return [];
+    const out = [];
+    for (const b of T.blossoms.filter((x) => x.world === limb).sort((a, c) => a.scene._t - c.scene._t)) {
+      const last = out[out.length - 1];
+      if (last && last.slug === b.scene.slug) last.list.push(b);
+      else out.push({ slug: b.scene.slug, name: b.scene.type === 'chapter' ? `Chapter ${b.scene.number}: ${b.scene.story}` : b.scene.story, list: [b] });
+    }
+    return out;
+  }, [limb]);
   const zoomBtn = (f) => {
     const v = view.current;
     const el = cv.current;
@@ -556,7 +621,10 @@ export default function GlowTree({ query = '', mini = false }) {
 
   const tip = hover && hover !== sel ? hover : null;
   const v = view.current;
-  const limbsShown = T.worlds;
+  // the list goes in the same order as the branches (when each universe first appears), not by size
+  const order = Object.fromEntries(T.limbs.map((l, i) => [l.id, i]));
+  const limbsShown = [...T.worlds].sort((a, b) => (order[a.id] ?? -1) - (order[b.id] ?? -1));
+  const curL = limb && T.worlds.find((w) => w.id === limb);
   const count = lit ? lit.size : T.blossoms.length;
   return (
     <div className="glow-tree" ref={wrap}>
@@ -596,15 +664,37 @@ export default function GlowTree({ query = '', mini = false }) {
         </button>
       )}
 
-      <div className="gt-limbs" aria-label="Branches">
-        {limbsShown.map((L) => (
-          <button key={L.id} className={limb === L.id ? 'on' : ''} style={{ '--c': L.c }} onClick={() => pickLimb(L.id)}>
-            <i />
-            <span>{L.name}</span>
-            <small>{L.n}</small>
+      {curL ? (
+        <div className="gt-limbs gt-world" style={{ '--c': curL.c }} aria-label={curL.name}>
+          <button className="gt-back" onClick={() => pickLimb(limb)}>
+            ← Every world
           </button>
-        ))}
-      </div>
+          <h4>{curL.name}</h4>
+          <p className="dim">{curL.n === 1 ? 'One scene' : `${curL.n} scenes, earliest first`}</p>
+          {chapters.map((c) => (
+            <div key={c.slug} className="gt-ch">
+              <b>{c.name}</b>
+              {c.list.map((b) => (
+                <button key={b.scene.id} className={sel === b ? 'on' : ''} onClick={() => pickScene(b)} onMouseEnter={() => setHover(b)} onMouseLeave={() => setHover(null)}>
+                  {b.scene.src && <img src={b.scene.src} alt="" loading="lazy" />}
+                  <span>{b.scene.title}</span>
+                </button>
+              ))}
+            </div>
+          ))}
+        </div>
+      ) : (
+        <div className="gt-limbs" aria-label="Branches">
+          <p className="gt-pick">Pick a world to walk its branch</p>
+          {limbsShown.map((L) => (
+            <button key={L.id} style={{ '--c': L.c }} onClick={() => pickLimb(L.id)}>
+              <i />
+              <span>{L.name}</span>
+              <small>{L.n}</small>
+            </button>
+          ))}
+        </div>
+      )}
 
       <div className="gt-zoom">
         <button onClick={() => zoomBtn(1.6)} aria-label="Zoom in">
@@ -658,6 +748,17 @@ export default function GlowTree({ query = '', mini = false }) {
             {sel.scene.type === 'chapter' ? `Chapter ${sel.scene.number}: ` : ''}
             {sel.scene.story} · scene {sel.scene.i + 1} of {sel.scene.n}
           </p>
+          <div className="gt-step">
+            <button onClick={() => step(-1)} disabled={worldScenes.indexOf(sel) <= 0} aria-label="Earlier scene in this world">
+              ‹ Earlier
+            </button>
+            <span>
+              {worldScenes.indexOf(sel) + 1} / {worldScenes.length}
+            </span>
+            <button onClick={() => step(1)} disabled={worldScenes.indexOf(sel) >= worldScenes.length - 1} aria-label="Later scene in this world">
+              Later ›
+            </button>
+          </div>
           <a className="btn primary" href={sceneHref(sel.scene)}>
             Read this scene →
           </a>
