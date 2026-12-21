@@ -43,6 +43,15 @@ export function glowColour(u) {
   return c;
 }
 
+// a universe's colour exactly as the book has it, for the ink drawing on parchment
+export function inkColour(u) {
+  if (u === 'outside') return '#4f6f8f';
+  if (u === 'beginning') return '#6f8a3a';
+  const id = u === 'what-if' || /^wi-/.test(u) ? 'what-if' : u;
+  const c = THEMES[id] ? uColour(id) : null;
+  return hex(c) ? c : '#6f8a3a';
+}
+
 // families: a universe and the worlds that split off it grow on the same limb
 const FAMILY = {
   'earth-10005-a': 'earth-10005',
@@ -131,6 +140,26 @@ export function buildGlowTree() {
     branches.push({ pts, w0, w1, c, d });
     return { pts, end: [px, py], endAng: a };
   }
+  // a limb that rises first and then leans out, like a branch reaching for the light
+  function bstem(p0, p3, w0, w1, c, d) {
+    const dx = p3[0] - p0[0];
+    const dy = p3[1] - p0[1];
+    const p1 = [p0[0] + dx * 0.06, p0[1] + dy * 0.6 - 60];
+    const p2 = [p0[0] + dx * 0.55, p0[1] + dy * 1.02];
+    const len = Math.hypot(dx, dy);
+    const n = Math.max(10, Math.round(len / 16));
+    const pts = [];
+    for (let i = 0; i <= n; i++) {
+      const t = i / n;
+      const u = 1 - t;
+      pts.push([
+        u * u * u * p0[0] + 3 * u * u * t * p1[0] + 3 * u * t * t * p2[0] + t * t * t * p3[0],
+        u * u * u * p0[1] + 3 * u * u * t * p1[1] + 3 * u * t * t * p2[1] + t * t * t * p3[1],
+      ]);
+    }
+    branches.push({ pts, w0, w1, c, d });
+    return { pts, end: p3 };
+  }
   const at = (pts, t) => {
     const f = Math.max(0, Math.min(1, t)) * (pts.length - 1);
     const i = Math.min(pts.length - 2, Math.floor(f));
@@ -175,9 +204,9 @@ export function buildGlowTree() {
   // Every universe's branch has exactly the same shape: one limb, the same length and thickness,
   // with four twigs and a tip. A universe's scenes are shared out along them in time order
   // (earliest on the twig nearest the trunk, latest at the tip), so no world looks bigger or smaller.
-  function grow(list, x, y, ang, len, c, limb, w0 = 13) {
-    const up = Math.cos(ang) < 0 ? 1 : -1;
-    const s = stem(x, y, ang, len, w0, 4, c, 0, 0.05 * up);
+  function grow(list, x, y, tx, ty, c, limb, w0 = 13) {
+    const len = Math.hypot(tx - x, ty - y);
+    const s = bstem([x, y], [tx, ty], w0, 4, c, 0);
     const n = list.length;
     const parts = Math.min(5, n);
     const groups = [];
@@ -196,7 +225,7 @@ export function buildGlowTree() {
       const t = use[k];
       const twig = t === 1 ? null : branches[branches.length - 4 + spots.indexOf(t)];
       const pts = twig ? twig.pts : s.pts;
-      bloom(g, pts, c, limb, Math.min(52, 8 + Math.sqrt(g.length) * 6));
+      bloom(g, pts, c, limb, Math.min(95, 10 + Math.sqrt(g.length) * 8.5));
     });
     return s;
   }
@@ -219,11 +248,12 @@ export function buildGlowTree() {
     kids(id).forEach(visit);
   };
   tops.forEach(visit);
-  const A0 = -Math.PI - 0.12;
-  const A1 = 0.12;
+  const A0 = -Math.PI + 0.3;
+  const A1 = -0.3;
   const placed = {};
   ids.forEach((id, i) => (placed[id] = A0 + ((A1 - A0) * i) / Math.max(1, ids.length - 1)));
-  const LEN = 600;
+  // every branch tip sits on the same arch, so the crown is a rounded dome
+  const tipOf = (ang) => [FORK.x + Math.cos(ang) * 1150, FORK.y - 170 + Math.sin(ang) * 860];
   const startOf = (ang) => [FORK.x + Math.cos(ang) * 46, FORK.y + 20 + Math.sin(ang) * 40];
   const stemOf = {};
   const forks = [];
@@ -244,17 +274,18 @@ export function buildGlowTree() {
       const before = pl.filter((q) => q._t < first(id)).length / pl.length;
       const t = 0.22 + 0.5 * before;
       const P = at(stemOf[par], t);
-      const tx = sx + Math.cos(ang) * LEN;
-      const ty = sy + Math.sin(ang) * LEN;
-      const a = Math.atan2(ty - P[1], tx - P[0]);
-      const len = Math.hypot(tx - P[0], ty - P[1]);
-      S = grow(list, P[0], P[1], a, len, c, id, 10);
-      forks.push({ x: P[0], y: P[1], c, from: glowColour(par), name: worldName(id), parent: worldName(par) });
+      const [tx, ty] = tipOf(ang);
+      S = grow(list, P[0], P[1], tx, ty, c, id, 10);
+      forks.push({ x: P[0], y: P[1], c, ink: inkColour(id), from: glowColour(par), name: worldName(id), parent: worldName(par) });
     } else {
-      S = grow(list, sx, sy, ang, LEN, c, id);
-      strands.push({ c, i: limbs.length });
+      const [tx, ty] = tipOf(ang);
+      S = grow(list, sx, sy, tx, ty, c, id);
+      strands.push({ c, ink: inkColour(id), i: limbs.length });
     }
     stemOf[id] = S.pts;
+    const ink = inkColour(id);
+    branches.slice(start).forEach((b) => (b.ink = ink));
+    blossoms.slice(startB).forEach((b) => (b.ink = inkColour(b.scene.lane === id || !THEMES[b.scene.lane] ? id : b.scene.lane)));
     const bl = blossoms.slice(startB);
     const xs = bl.map((b) => b.x);
     const ys = bl.map((b) => b.y);
@@ -265,6 +296,7 @@ export function buildGlowTree() {
       id,
       name: worldName(id),
       c,
+      ink,
       n: list.length,
       parent: par || null,
       label: { x: tip[0] + Math.cos(d) * (i % 2 ? 150 : 95), y: tip[1] + Math.sin(d) * (i % 2 ? 150 : 95) + 5 },
@@ -281,6 +313,37 @@ export function buildGlowTree() {
       forks.splice(k, 1);
     }
   }
+  // ---------- crossings and incursions, from the links in the book's timeline.
+  // A crossing (a portal, a time jump, someone pulled through) is a gold thread between two branches,
+  // tied on at the moment it happens. An incursion is two universes crashing together: a branch
+  // that has no scenes of its own (like Earth-1127) is drawn as a ghost branch striking the other.
+  const crossings = [];
+  const wOf = (lane) => (/^wi-/.test(lane) || lane === 'what-if' ? 'what-if' : lane);
+  const spotOn = (id, atPos) => {
+    const pl = byLimb[id];
+    const frac = pl.filter((q) => q.pos < atPos).length / pl.length;
+    return at(stemOf[id], 0.25 + 0.5 * frac);
+  };
+  for (const l of bookTimeline.links) {
+    const a = wOf(l.from);
+    const b = wOf(l.to);
+    if (a === b) continue; // the What Ifs meeting each other stay inside their own branch
+    const incursion = /incursion/i.test(l.label);
+    if (stemOf[a] && stemOf[b]) {
+      const A = spotOn(a, l.at);
+      const B = spotOn(b, l.at);
+      crossings.push({ x1: A[0], y1: A[1], x2: B[0], y2: B[1], label: l.label, from: worldName(a), to: worldName(b), incursion });
+    } else if (incursion && (stemOf[a] || stemOf[b])) {
+      const real = stemOf[a] ? a : b;
+      const ghost = stemOf[a] ? b : a;
+      const B = spotOn(real, l.at);
+      // the ghost world comes in from outside the crown, aimed straight at the point of impact
+      const ang = Math.atan2(B[1] - FORK.y, B[0] - FORK.x);
+      const G = [B[0] + Math.cos(ang - 0.5) * 420, B[1] + Math.sin(ang - 0.5) * 420];
+      crossings.push({ x1: G[0], y1: G[1], x2: B[0], y2: B[1], label: 'Incursion', from: laneName[ghost] || ghost, to: worldName(real), incursion: true, ghost: true });
+    }
+  }
+
   // a bright knot where one universe splits from another
   for (const f of forks) for (let k = 0; k < 10; k++) sparks.push({ x: f.x + (rand() - 0.5) * 26, y: f.y + (rand() - 0.5) * 26, r: 1.5 + rand() * 2.5, c: k % 2 ? f.c : '#ffffff', a: 0.8 });
 
@@ -293,7 +356,7 @@ export function buildGlowTree() {
     const flare = Math.pow(1 - Math.min(1, t * 2.2), 2) * 70;
     trunk.body.push([BASE.x + Math.sin(t * 5.2) * 10, y, TW0 + (TW1 - TW0) * t + flare]);
   }
-  strands.forEach(({ c, i: li }, k) => {
+  strands.forEach(({ c, ink, i: li }, k) => {
     const pts = [];
     const ph = (k / strands.length) * Math.PI * 2;
     trunk.body.forEach(([x, y, w], j) => {
@@ -302,14 +365,14 @@ export function buildGlowTree() {
     });
     // the strand runs on into its limb
     pts.push(limbs[li].root0);
-    trunk.strands.push({ pts, c });
+    trunk.strands.push({ pts, c, ink });
   });
   // The Beginning climbs the trunk
   trunkScenes.forEach((s, j) => {
     const t = 0.12 + (0.8 * j) / Math.max(1, trunkScenes.length - 1);
     const row = trunk.body[Math.round(t * (trunk.body.length - 1))];
     const side = j % 2 ? 1 : -1;
-    blossoms.push({ x: row[0] + side * row[2] * (0.22 + 0.12 * (j % 3)), y: row[1], scene: s, c: '#eaffd8', limb: 'beginning', world: 'beginning' });
+    blossoms.push({ x: row[0] + side * row[2] * (0.22 + 0.12 * (j % 3)), y: row[1], scene: s, c: '#eaffd8', ink: inkColour('beginning'), limb: 'beginning', world: 'beginning' });
   });
 
   // ---------- roots: outside space and time
@@ -334,10 +397,10 @@ export function buildGlowTree() {
     const r = roots[j % R];
     const t = 0.35 + 0.6 * ((Math.floor(j / R) + 0.5) / Math.ceil(rootScenes.length / R));
     const [x, y] = at(r.pts, t);
-    blossoms.push({ x, y, scene: s, c: '#cfe6ff', limb: 'outside', world: 'outside' });
+    blossoms.push({ x, y, scene: s, c: '#cfe6ff', ink: inkColour('outside'), limb: 'outside', world: 'outside' });
   });
-  limbs.push({ id: 'beginning', name: 'The Beginning', c: '#eaffd8', n: trunkScenes.length, label: { x: BASE.x + 90, y: (BASE.y + FORK.y) / 2 }, box: [BASE.x - 200, FORK.y - 40, BASE.x + 200, BASE.y + 60], trunk: true });
-  limbs.push({ id: 'outside', name: 'Outside space and time', c: '#cfe6ff', n: rootScenes.length, label: { x: BASE.x + 220, y: BASE.y + 200 }, box: [BASE.x - 520, BASE.y - 20, BASE.x + 520, BASE.y + 480], root: true });
+  limbs.push({ id: 'beginning', name: 'The Beginning', c: '#eaffd8', ink: inkColour('beginning'), n: trunkScenes.length, label: { x: BASE.x + 90, y: (BASE.y + FORK.y) / 2 }, box: [BASE.x - 200, FORK.y - 40, BASE.x + 200, BASE.y + 60], trunk: true });
+  limbs.push({ id: 'outside', name: 'Outside space and time', c: '#cfe6ff', ink: inkColour('outside'), n: rootScenes.length, label: { x: BASE.x + 220, y: BASE.y + 200 }, box: [BASE.x - 520, BASE.y - 20, BASE.x + 520, BASE.y + 480], root: true });
 
   // ---------- floating petals in the crown
   for (let k = 0; k < 160; k++) {
@@ -347,7 +410,7 @@ export function buildGlowTree() {
   }
 
   // move everything so the drawing sits inside its canvas with room for the mist around it
-  const all = [...branches.flatMap((b) => b.pts), ...blossoms.map((b) => [b.x, b.y]), ...limbs.map((L) => [L.label.x, L.label.y])];
+  const all = [...crossings.flatMap((k) => [[k.x1, k.y1]]), ...branches.flatMap((b) => b.pts), ...blossoms.map((b) => [b.x, b.y]), ...limbs.map((L) => [L.label.x, L.label.y])];
   const bx0 = Math.min(...all.map((p) => p[0]));
   const by0 = Math.min(...all.map((p) => p[1]));
   const bx1 = Math.max(...all.map((p) => p[0]));
@@ -372,6 +435,12 @@ export function buildGlowTree() {
   blossoms.forEach(mvo);
   sparks.forEach(mvo);
   forks.forEach(mvo);
+  crossings.forEach((k) => {
+    k.x1 += dx;
+    k.y1 += dy;
+    k.x2 += dx;
+    k.y2 += dy;
+  });
   limbs.forEach((L) => {
     mvo(L.label);
     L.box = [L.box[0] + dx, L.box[1] + dy, L.box[2] + dx, L.box[3] + dy];
@@ -384,7 +453,7 @@ export function buildGlowTree() {
   // one entry per universe, for the list beside the tree
   const worlds = {};
   blossoms.forEach((b) => {
-    const w = (worlds[b.world] ||= { id: b.world, name: worldName(b.world), c: b.world === 'beginning' ? '#eaffd8' : b.world === 'outside' ? '#cfe6ff' : glowColour(b.world), n: 0, xs: [], ys: [] });
+    const w = (worlds[b.world] ||= { id: b.world, name: worldName(b.world), c: b.world === 'beginning' ? '#eaffd8' : b.world === 'outside' ? '#cfe6ff' : glowColour(b.world), ink: inkColour(b.world), n: 0, xs: [], ys: [] });
     w.n++;
     w.xs.push(b.x);
     w.ys.push(b.y);
@@ -392,7 +461,7 @@ export function buildGlowTree() {
   const worldList = Object.values(worlds).map(({ xs, ys, ...w }) => ({ ...w, box: [Math.min(...xs) - 50, Math.min(...ys) - 50, Math.max(...xs) + 50, Math.max(...ys) + 50] }));
   worldList.find((w) => w.id === 'beginning').name = 'The Beginning (trunk)';
   worldList.find((w) => w.id === 'outside').name = 'Outside space and time (roots)';
-  return { W: Wd, H: Hd, BASE: base, FORK: fork, forks, branches, blossoms, sparks, limbs, trunk, box, worlds: worldList.sort((a, b) => b.n - a.n) };
+  return { W: Wd, H: Hd, BASE: base, FORK: fork, forks, crossings, branches, blossoms, sparks, limbs, trunk, box, worlds: worldList.sort((a, b) => b.n - a.n) };
 }
 
 export const GLOW_TREE = buildGlowTree();

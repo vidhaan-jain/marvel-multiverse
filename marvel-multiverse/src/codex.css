@@ -557,3 +557,39 @@ html.dark .rift-branch text, html.dark .rift-connector text, html.dark .rift-pag
 .gt-step button:disabled { opacity: .35; cursor: default; }
 @media (max-width: 760px) { .gt-world { display: block; top: auto; bottom: 64px; left: 12px; right: 12px; width: auto; max-height: 40%; } }
 .gt-card { bottom: 84px; }
+
+/* ---- Yggdrasil as an illuminated page: ink and gold on parchment ---- */
+.glow-tree { background: #f3ead6; color: #3a2a18; }
+.gt-top { text-shadow: none; }
+.gt-top b { color: #3a2a18; }
+.gt-top span { color: #7a5a2a; }
+.gt-key, .gt-card, .gt-limbs, .gt-era, .gt-zoom button, .gt-key-btn { background: rgba(251, 245, 230, .94); border: 1px solid #c9a24a; box-shadow: 0 1px 0 #fff inset, 0 10px 28px rgba(80, 55, 20, .18); }
+.gt-key h4 { color: #7a4f1a; }
+.gt-key p b, .gt-card h3, .gt-tip b { color: #3a2a18; }
+.gt-key .dim, .gt-pick, .gt-world > .dim, .gt-ch > b, .gt-limbs button small, .gt-card p, .gt-tip span, .gt-x, .gt-back { color: #8a6a3a !important; }
+.gt-key .k-root { background: linear-gradient(90deg, transparent, #8a6a40); }
+.gt-key .k-trunk { background: linear-gradient(90deg, #6b4a2a, #c56060, #9966ff, #6b4a2a); }
+.gt-key .k-limb { background: linear-gradient(90deg, #c56060, #9966ff); }
+.gt-key .k-bloom { width: 14px; height: 7px; border-radius: 0 100% 0 100%; background: #18c572; box-shadow: none; border: 1px solid #3a2a18; }
+.gt-key-btn, .gt-zoom button, .gt-limbs button, .gt-era { color: #3a2a18; }
+.gt-limbs button i { box-shadow: 0 0 0 1px #3a2a18; }
+.gt-limbs button:hover { background: rgba(176, 138, 58, .12); }
+.gt-limbs button.on { background: rgba(176, 138, 58, .22); color: #3a2a18; }
+.gt-era b { color: #3a2a18; }
+.gt-era input { accent-color: #b08a3a; }
+.gt-tip { background: rgba(251, 245, 230, .97); border: 1px solid #c9a24a; box-shadow: 0 6px 20px rgba(80, 55, 20, .2); }
+.gt-card h3 { color: #3a2a18; }
+html.dark .glow-tree { background: #17120b; color: #f1e3bf; }
+html.dark .gt-top b, html.dark .gt-key p b, html.dark .gt-card h3, html.dark .gt-tip b, html.dark .gt-era b,
+html.dark .gt-key-btn, html.dark .gt-zoom button, html.dark .gt-limbs button, html.dark .gt-era { color: #f1e3bf; }
+html.dark .gt-top span { color: #c9a24a; }
+html.dark .gt-key, html.dark .gt-card, html.dark .gt-limbs, html.dark .gt-era, html.dark .gt-zoom button, html.dark .gt-key-btn, html.dark .gt-tip { background: rgba(36, 27, 16, .94); border-color: #8a6a30; box-shadow: 0 10px 28px rgba(0, 0, 0, .5); }
+html.dark .gt-key h4 { color: #e0b860; }
+html.dark .gt-key .dim, html.dark .gt-pick, html.dark .gt-world > .dim, html.dark .gt-ch > b, html.dark .gt-limbs button small, html.dark .gt-card p, html.dark .gt-tip span, html.dark .gt-x, html.dark .gt-back { color: #b8a070 !important; }
+html.dark .gt-limbs button.on { color: #fff; }
+.gt-step { color: #8a6a3a; }
+.gt-step button { background: #fbf5e6; border-color: #c9a24a; color: #3a2a18; }
+html.dark .gt-step { color: #b8a070; }
+html.dark .gt-step button { background: #241b10; border-color: #8a6a30; color: #f1e3bf; }
+.gt-key .k-cross { height: 0; border-top: 3px dotted #b08a3a; border-radius: 0; margin-top: 6px; }
+.gt-key .k-burst { width: 12px; height: 12px; border-radius: 50%; background: radial-gradient(#f6dc8a 30%, #b3261e 34%); box-shadow: 0 0 0 1.5px #b08a3a; }
