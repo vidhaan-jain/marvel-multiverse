@@ -20,6 +20,7 @@ import { storyPic } from '../lib/book.js';
 import Cast from '../components/Cast.jsx';
 import subheadings from '../../content/subheadings.json';
 import { platesFor, Plate } from '../components/Plates.jsx';
+import SceneView from '../components/SceneView.jsx';
 
 // "Edit layout" only exists while running the site on your own computer (npm run dev)
 const CAN_EDIT = !!(import.meta.env && import.meta.env.DEV);
@@ -244,6 +245,21 @@ export default function Reader({ slug, query }) {
     } catch {}
   }, [heads]);
 
+  // "scenes" (cards and round pictures) or "book" (one long page)
+  const [view, setView] = useState(() => {
+    try {
+      return localStorage.getItem('mcu-view') || 'scenes';
+    } catch {
+      return 'scenes';
+    }
+  });
+  useEffect(() => {
+    try {
+      localStorage.setItem('mcu-view', view);
+    } catch {}
+    sectionRefs.current = [];
+  }, [view]);
+
   // The page colour follows the universe you are reading, like the book's coloured pages
   useEffect(() => {
     const onScroll = () => {
@@ -259,7 +275,7 @@ export default function Reader({ slug, query }) {
     window.addEventListener('scroll', onScroll, { passive: true });
     onScroll();
     return () => window.removeEventListener('scroll', onScroll);
-  }, [slug]);
+  }, [slug, view]);
 
   if (!story) {
     return (
@@ -291,106 +307,7 @@ export default function Reader({ slug, query }) {
   const sections = editing && draft ? draft : story.sections;
   const headAt = Object.fromEntries((subheadings[slug] || []).map((x) => [x.p, x.h]));
   const pickedBlock = picked && draft ? draft[picked.si]?.blocks[picked.bi] : null;
-
-  return (
-    <div className={`page reader ${editing ? 'editing' : ''} ${isRivals ? 'rivals-reader ' + story.type + '-reader' : ''}`} style={{ '--page': frame, '--size': size + 'px' }} onClick={() => editing && setPicked(null)}>
-      <div className="read-progress" style={{ transform: `scaleX(${progress})` }} />
-      <SiteHeader active={isRivals ? 'rivals' : 'read'} noTabs>
-        {CAN_EDIT && !editing && (
-          <button className="edit-btn" onClick={() => setEditing(true)}>
-            ✏️ Edit layout
-          </button>
-        )}
-        {!editing && subheadings[slug]?.length > 0 && (
-          <button className={`heads-btn ${heads ? 'on' : ''}`} onClick={() => setHeads((h) => !h)} aria-pressed={heads} title="Show headings between scenes">
-            <span aria-hidden="true">¶</span> Headings
-          </button>
-        )}
-        <div className="size-ctl" aria-label="Text size">
-          <button onClick={() => setSize(SIZES[Math.max(0, SIZES.indexOf(size) - 1)])} aria-label="Smaller text">
-            A−
-          </button>
-          <button onClick={() => setSize(SIZES[Math.min(SIZES.length - 1, SIZES.indexOf(size) + 1)])} aria-label="Larger text">
-            A+
-          </button>
-        </div>
-      </SiteHeader>
-
-      {editing && (
-        <div className="edit-bar" onClick={(e) => e.stopPropagation()}>
-          <b>Editing the layout</b>
-          <span className="dim">Click a picture to change it · drag its corner to resize · "+ picture" adds a new one</span>
-          <span className="edit-status">{status || (dirty ? 'Unsaved changes' : 'No changes yet')}</span>
-          <button className="primary" disabled={!dirty} onClick={save}>
-            Save
-          </button>
-          <button onClick={stopEditing}>Close</button>
-        </div>
-      )}
-
-      <main className="read-main">
-        {!editing && <ChapterSong slug={slug} />}
-        <nav className="crumbs">
-          {isRivals ? <a href={href(side.page)}>{side.name}</a> : <a href={href('read')}>Contents</a>}
-          {saga && <span>{saga.title}</span>}
-          {part && (
-            <a href={href('read') + '?part=' + part.number}>
-              Part {part.number}: {part.title}
-            </a>
-          )}
-        </nav>
-
-        {only && (
-          <div className="only-bar" style={themeVars(only)}>
-            <span>
-              Reading only <UniversePill id={only} small />
-            </span>
-            <a href={href('read', slug)}>Show the whole {story.type === 'chapter' ? 'chapter' : 'story'}</a>
-            <a href={href('universes') + '?u=' + only}>About this universe</a>
-          </div>
-        )}
-
-        {sections.map((sec, si) => {
-          if (!keep(sec)) return null;
-          const u = sec.universe;
-          const showPill = u && u !== lastUniverse && !(isWhatIf && si > 0);
-          lastUniverse = u;
-          const renderBlock = (bi) => {
-            const b = sec.blocks[bi];
-            const sub = heads && !editing ? headAt[`${si}-${bi}`] : null;
-            return (
-              <Fragment key={bi}>
-                    {sub && <h2 className="sub-head">{sub}</h2>}
-                    <Block
-                      b={b}
-                      mode={editing ? 'all' : artMode}
-                      id={`b-${si}-${bi}`}
-                      highlight={query.p === `${si}-${bi}`}
-                      onOpen={setZoom}
-                      terms={{ universe: u, seen, onTerm, active: term?.id }}
-                      edit={
-                        editing && b.t === 'img'
-                          ? {
-                              selected: picked?.si === si && picked?.bi === bi,
-                              onSelect: () => setPicked({ si, bi }),
-                              onChange: (nb) => changeBlock(si, bi, nb),
-                            }
-                          : null
-                      }
-                    />
-                    {!editing && plates[`${si}-${bi}`] && <Plate {...plates[`${si}-${bi}`]} universe={u} onOpen={setZoom} />}
-                  </Fragment>
-            );
-          };
-          return (
-            <section
-              key={si}
-              ref={(el) => (sectionRefs.current[si] = el)}
-              data-universe={u || 'intro'}
-              className={`ucard ${u ? '' : 'plain'} ${isWhatIf ? 'whatif' : ''}`}
-              style={u ? themeVars(u) : undefined}
-            >
-              {si === firstShown && (
+  const storyHead = (
                 <header className="story-head">
                   {story.sources?.length > 0 && (
                     <aside className="based-on" aria-label="Where this story takes place">
@@ -441,7 +358,131 @@ export default function Reader({ slug, query }) {
                   {story.type !== 'intro' && <p className="mins">{story.minutes} min read</p>}
                   {(artMode === 'art' || isRivals) && <Cast story={story} />}
                 </header>
-              )}
+  );
+  const sceneMode = view === 'scenes' && !editing;
+  // one paragraph, picture or line of dialogue, used by both views
+  const blockEl = (si, bi, withSub) => {
+    const sec = sections[si];
+    const b = sec.blocks[bi];
+    const u = sec.universe;
+    const sub = withSub && heads && !editing ? headAt[`${si}-${bi}`] : null;
+    return (
+      <Fragment key={`${si}-${bi}`}>
+        {sub && <h2 className="sub-head">{sub}</h2>}
+        <Block
+          b={b}
+          mode={editing ? 'all' : artMode}
+          id={`b-${si}-${bi}`}
+          highlight={query.p === `${si}-${bi}`}
+          onOpen={setZoom}
+          terms={{ universe: u, seen, onTerm, active: term?.id }}
+          edit={
+            editing && b.t === 'img'
+              ? {
+                  selected: picked?.si === si && picked?.bi === bi,
+                  onSelect: () => setPicked({ si, bi }),
+                  onChange: (nb) => changeBlock(si, bi, nb),
+                }
+              : null
+          }
+        />
+        {!editing && plates[`${si}-${bi}`] && <Plate {...plates[`${si}-${bi}`]} universe={u} onOpen={setZoom} />}
+      </Fragment>
+    );
+  };
+
+  return (
+    <div className={`page reader ${editing ? 'editing' : ''} ${isRivals ? 'rivals-reader ' + story.type + '-reader' : ''}`} style={{ '--page': frame, '--size': size + 'px' }} onClick={() => editing && setPicked(null)}>
+      <div className="read-progress" style={{ transform: `scaleX(${progress})` }} />
+      <SiteHeader active={isRivals ? 'rivals' : 'read'} noTabs>
+        {CAN_EDIT && !editing && (
+          <button className="edit-btn" onClick={() => setEditing(true)}>
+            ✏️ Edit layout
+          </button>
+        )}
+        {!editing && (
+          <button className={`view-btn ${view === 'scenes' ? 'on' : ''}`} onClick={() => setView((v) => (v === 'scenes' ? 'book' : 'scenes'))} aria-pressed={view === 'scenes'} title="Switch between scene cards and the classic book page">
+            <span aria-hidden="true">{view === 'scenes' ? '◐' : '☰'}</span> {view === 'scenes' ? 'Scenes' : 'Book'}
+          </button>
+        )}
+        {!editing && view === 'book' && subheadings[slug]?.length > 0 && (
+          <button className={`heads-btn ${heads ? 'on' : ''}`} onClick={() => setHeads((h) => !h)} aria-pressed={heads} title="Show headings between scenes">
+            <span aria-hidden="true">¶</span> Headings
+          </button>
+        )}
+        <div className="size-ctl" aria-label="Text size">
+          <button onClick={() => setSize(SIZES[Math.max(0, SIZES.indexOf(size) - 1)])} aria-label="Smaller text">
+            A−
+          </button>
+          <button onClick={() => setSize(SIZES[Math.min(SIZES.length - 1, SIZES.indexOf(size) + 1)])} aria-label="Larger text">
+            A+
+          </button>
+        </div>
+      </SiteHeader>
+
+      {editing && (
+        <div className="edit-bar" onClick={(e) => e.stopPropagation()}>
+          <b>Editing the layout</b>
+          <span className="dim">Click a picture to change it · drag its corner to resize · "+ picture" adds a new one</span>
+          <span className="edit-status">{status || (dirty ? 'Unsaved changes' : 'No changes yet')}</span>
+          <button className="primary" disabled={!dirty} onClick={save}>
+            Save
+          </button>
+          <button onClick={stopEditing}>Close</button>
+        </div>
+      )}
+
+      <main className={`read-main ${view === 'scenes' && !editing ? 'scene-main' : ''}`}>
+        {!editing && <ChapterSong slug={slug} />}
+        <nav className="crumbs">
+          {isRivals ? <a href={href(side.page)}>{side.name}</a> : <a href={href('read')}>Contents</a>}
+          {saga && <span>{saga.title}</span>}
+          {part && (
+            <a href={href('read') + '?part=' + part.number}>
+              Part {part.number}: {part.title}
+            </a>
+          )}
+        </nav>
+
+        {only && (
+          <div className="only-bar" style={themeVars(only)}>
+            <span>
+              Reading only <UniversePill id={only} small />
+            </span>
+            <a href={href('read', slug)}>Show the whole {story.type === 'chapter' ? 'chapter' : 'story'}</a>
+            <a href={href('universes') + '?u=' + only}>About this universe</a>
+          </div>
+        )}
+
+        {sceneMode && (
+          <SceneView
+            story={story}
+            sections={sections}
+            headAt={headAt}
+            keep={keep}
+            keepKey={only || ''}
+            blockEl={(si, bi) => blockEl(si, bi, false)}
+            talkRuns={talkRuns}
+            register={(i, el) => (sectionRefs.current[i] = el)}
+            onOpen={setZoom}
+            head={storyHead}
+          />
+        )}
+        {!sceneMode && sections.map((sec, si) => {
+          if (!keep(sec)) return null;
+          const u = sec.universe;
+          const showPill = u && u !== lastUniverse && !(isWhatIf && si > 0);
+          lastUniverse = u;
+          const renderBlock = (bi) => blockEl(si, bi, true);
+          return (
+            <section
+              key={si}
+              ref={(el) => (sectionRefs.current[si] = el)}
+              data-universe={u || 'intro'}
+              className={`ucard ${u ? '' : 'plain'} ${isWhatIf ? 'whatif' : ''}`}
+              style={u ? themeVars(u) : undefined}
+            >
+              {si === firstShown && storyHead}
               {showPill && si > firstShown && (
                 <p className="switch">
                   <span>Meanwhile, in</span> <UniversePill id={u} />

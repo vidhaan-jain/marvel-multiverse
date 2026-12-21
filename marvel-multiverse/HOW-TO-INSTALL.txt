@@ -1,0 +1,20 @@
+SCENE VIEW + SCENE PICTURES — how to add this to your site
+
+1. Unzip this file.
+2. Copy everything inside it (the src, content and public folders) into your
+   marvel-multiverse project folder — the one that already has src, content and public.
+   When your computer asks, choose "Replace" / "Replace the files in the destination".
+   Only these files are replaced:
+     src/pages/Reader.jsx
+   These are new:
+     src/components/SceneView.jsx
+     src/scenes.css
+     content/scene-images.json
+     public/images/scenes/   (1,387 pictures)
+3. Open GitHub Desktop. You will see the changes listed.
+   Write a summary like "Scene view with pictures" and click "Commit to main".
+4. Click "Push origin". The site updates on GitHub Pages in a few minutes.
+
+To swap any picture for one of your own later: put your image in public/images/scenes/
+and change that scene's "src" in content/scene-images.json.
+Readers can switch back to the old one-page layout with the "Scenes / Book" button.

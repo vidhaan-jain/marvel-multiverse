@@ -1,0 +1,7139 @@
+{
+ "_help": "Pictures for the scene view. For each chapter, list pictures by scene heading (a round picture beside that scene), or add \"big\": true for a full-width picture after the scene, or \"at\": \"0-12\" with \"big\": true to place a full-width picture right after paragraph 0-12. Put the image files in public/images/scenes/. Every scene already has a drawn picture; to use your own, change its \"src\" to your image.",
+ "chapter-01-before-time": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/ch01-01-nothing-at-all.svg",
+   "alt": "A single spark in an endless dark void"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/ch01-02-six-stones.svg",
+   "alt": "Six glowing crystals spinning out of the birth of the universe"
+  },
+  {
+   "start": "0-10",
+   "src": "images/scenes/ch01-03-cosmic-entities.svg",
+   "alt": "A gate of light over an endless ocean"
+  },
+  {
+   "start": "0-17",
+   "src": "images/scenes/ch01-04-living-planet.svg",
+   "alt": "A planet being built around a single point of light"
+  },
+  {
+   "start": "0-18",
+   "src": "images/scenes/ch01-05-ego-seeds.svg",
+   "alt": "Seeds of light planted inside many worlds"
+  },
+  {
+   "start": "0-24",
+   "src": "images/scenes/ch01-06-deviants.svg",
+   "alt": "Shadowy hunters with red eyes in a dark jungle"
+  },
+  {
+   "start": "0-26",
+   "src": "images/scenes/ch01-07-asgard-seed.svg",
+   "alt": "A golden city on a floating island, light bursting from beneath"
+  },
+  {
+   "start": "1-0",
+   "src": "images/scenes/ch01-08-many-earths.svg",
+   "alt": "One Earth surrounded by its many copies"
+  },
+  {
+   "start": "1-2",
+   "src": "images/scenes/ch01-09-tva.svg",
+   "alt": "An hourglass over a single glowing timeline, its branches cut away"
+  },
+  {
+   "start": "1-7",
+   "src": "images/scenes/ch01-10-watchers.svg",
+   "alt": "A great eye watching over a field of bubble universes"
+  },
+  {
+   "start": "2-0",
+   "src": "images/scenes/ch01-11-dark-god.svg",
+   "alt": "Living shadows swirling around a frozen prison"
+  }
+ ],
+ "introduction": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/introduction-0-0.svg",
+   "alt": "Introduction"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/introduction-0-6.svg",
+   "alt": "Introduction"
+  },
+  {
+   "start": "0-13",
+   "src": "images/scenes/introduction-0-13.svg",
+   "alt": "Introduction"
+  }
+ ],
+ "chapter-02-the-first-heroes-of-earth": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/ch02-0-0.svg",
+   "alt": "Falling Stars"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/ch02-0-6.svg",
+   "alt": "The First Heroes of Earth"
+  },
+  {
+   "start": "0-9",
+   "src": "images/scenes/ch02-0-9.svg",
+   "alt": "The God of the Moon"
+  },
+  {
+   "start": "0-16",
+   "src": "images/scenes/ch02-0-16.svg",
+   "alt": "The First Heroes of Earth"
+  },
+  {
+   "start": "0-17",
+   "src": "images/scenes/ch02-0-17.svg",
+   "alt": "Shaping the Ancient World"
+  },
+  {
+   "start": "1-0",
+   "src": "images/scenes/ch02-1-0.svg",
+   "alt": "Earth-10005: The Sands of Egypt"
+  },
+  {
+   "start": "1-7",
+   "src": "images/scenes/ch02-1-7.svg",
+   "alt": "The First Heroes of Earth"
+  },
+  {
+   "start": "1-10",
+   "src": "images/scenes/ch02-1-10.svg",
+   "alt": "3600 B.C."
+  }
+ ],
+ "chapter-03-gods-kings-and-hidden-wars": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/ch03-0-0.svg",
+   "alt": "King Bor"
+  },
+  {
+   "start": "0-5",
+   "src": "images/scenes/ch03-0-5.svg",
+   "alt": "The War of the Dark Elves"
+  },
+  {
+   "start": "0-11",
+   "src": "images/scenes/ch03-0-11.svg",
+   "alt": "Gods, Kings, and Hidden Wars"
+  },
+  {
+   "start": "0-12",
+   "src": "images/scenes/ch03-0-12.svg",
+   "alt": "Father and Daughter"
+  },
+  {
+   "start": "0-16",
+   "src": "images/scenes/ch03-0-16.svg",
+   "alt": "Hela"
+  },
+  {
+   "start": "0-22",
+   "src": "images/scenes/ch03-0-22.svg",
+   "alt": "Lowak"
+  },
+  {
+   "start": "0-28",
+   "src": "images/scenes/ch03-0-28.svg",
+   "alt": "Gods, Kings, and Hidden Wars"
+  },
+  {
+   "start": "0-31",
+   "src": "images/scenes/ch03-0-31.svg",
+   "alt": "The Ten Rings"
+  },
+  {
+   "start": "0-35",
+   "src": "images/scenes/ch03-0-35.svg",
+   "alt": "Basha and Jorani"
+  },
+  {
+   "start": "0-42",
+   "src": "images/scenes/ch03-0-42.svg",
+   "alt": "Gods, Kings, and Hidden Wars"
+  },
+  {
+   "start": "0-44",
+   "src": "images/scenes/ch03-0-44.svg",
+   "alt": "The Kree and the Skrulls"
+  },
+  {
+   "start": "0-49",
+   "src": "images/scenes/ch03-0-49.svg",
+   "alt": "Winter in Norway, 1408"
+  }
+ ],
+ "what-if-hela-found-the-ten-rings": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/what-if-hela-found-the-ten-rings-0-0.svg",
+   "alt": "Another Way"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/what-if-hela-found-the-ten-rings-0-6.svg",
+   "alt": "What If... Hela Found the Ten Rings?"
+  },
+  {
+   "start": "0-8",
+   "src": "images/scenes/what-if-hela-found-the-ten-rings-0-8.svg",
+   "alt": "Dinner with Wenwu"
+  },
+  {
+   "start": "0-14",
+   "src": "images/scenes/what-if-hela-found-the-ten-rings-0-14.svg",
+   "alt": "What If... Hela Found the Ten Rings?"
+  },
+  {
+   "start": "0-17",
+   "src": "images/scenes/what-if-hela-found-the-ten-rings-0-17.svg",
+   "alt": "Morris"
+  },
+  {
+   "start": "0-23",
+   "src": "images/scenes/what-if-hela-found-the-ten-rings-0-23.svg",
+   "alt": "What If... Hela Found the Ten Rings?"
+  },
+  {
+   "start": "0-25",
+   "src": "images/scenes/what-if-hela-found-the-ten-rings-0-25.svg",
+   "alt": "Odin Looks for His Daughter"
+  },
+  {
+   "start": "0-32",
+   "src": "images/scenes/what-if-hela-found-the-ten-rings-0-32.svg",
+   "alt": "What If... Hela Found the Ten Rings?"
+  },
+  {
+   "start": "0-33",
+   "src": "images/scenes/what-if-hela-found-the-ten-rings-0-33.svg",
+   "alt": "The Golden Army"
+  },
+  {
+   "start": "0-39",
+   "src": "images/scenes/what-if-hela-found-the-ten-rings-0-39.svg",
+   "alt": "What If... Hela Found the Ten Rings?"
+  },
+  {
+   "start": "0-40",
+   "src": "images/scenes/what-if-hela-found-the-ten-rings-0-40.svg",
+   "alt": "Father and Daughter"
+  }
+ ],
+ "chapter-04-farewell-beginning-and-revenge": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/ch04-0-0.svg",
+   "alt": "The Last Meeting, 1521"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/ch04-0-6.svg",
+   "alt": "Living Among Humans"
+  },
+  {
+   "start": "0-11",
+   "src": "images/scenes/ch04-0-11.svg",
+   "alt": "The Blue People"
+  },
+  {
+   "start": "0-18",
+   "src": "images/scenes/ch04-0-18.svg",
+   "alt": "Farewell, Beginning and Revenge"
+  },
+  {
+   "start": "0-21",
+   "src": "images/scenes/ch04-0-21.svg",
+   "alt": "Salem, 1693"
+  }
+ ],
+ "chapter-05-families": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/ch05-0-0.svg",
+   "alt": "Titan"
+  },
+  {
+   "start": "0-5",
+   "src": "images/scenes/ch05-0-5.svg",
+   "alt": "Thor and Loki"
+  }
+ ],
+ "what-if-kahhori-reshaped-the-world": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/what-if-kahhori-reshaped-the-world-0-0.svg",
+   "alt": "What If... Kahhori Reshaped the World?"
+  }
+ ],
+ "chapter-06-multiverse-and-time-travel": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/ch06-0-0.svg",
+   "alt": "Other Worlds"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/ch06-0-6.svg",
+   "alt": "Multiverse and Time Travel"
+  },
+  {
+   "start": "0-7",
+   "src": "images/scenes/ch06-0-7.svg",
+   "alt": "James and Victor"
+  },
+  {
+   "start": "1-0",
+   "src": "images/scenes/ch06-1-0.svg",
+   "alt": "The Temporal Loom"
+  },
+  {
+   "start": "1-4",
+   "src": "images/scenes/ch06-1-4.svg",
+   "alt": "Ethiopia, 1896"
+  },
+  {
+   "start": "1-11",
+   "src": "images/scenes/ch06-1-11.svg",
+   "alt": "Multiverse and Time Travel"
+  },
+  {
+   "start": "2-0",
+   "src": "images/scenes/ch06-2-0.svg",
+   "alt": "A Very Different World"
+  },
+  {
+   "start": "2-6",
+   "src": "images/scenes/ch06-2-6.svg",
+   "alt": "Multiverse and Time Travel"
+  }
+ ],
+ "chapter-07-the-great-war": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/ch07-0-0.svg",
+   "alt": "The Western Front, 1917"
+  },
+  {
+   "start": "0-7",
+   "src": "images/scenes/ch07-0-7.svg",
+   "alt": "The Great War"
+  },
+  {
+   "start": "0-8",
+   "src": "images/scenes/ch07-0-8.svg",
+   "alt": "Victor"
+  },
+  {
+   "start": "0-15",
+   "src": "images/scenes/ch07-0-15.svg",
+   "alt": "The Great War"
+  }
+ ],
+ "chapter-08-brooklyn-brothers": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/ch08-0-0.svg",
+   "alt": "Brooklyn"
+  },
+  {
+   "start": "0-7",
+   "src": "images/scenes/ch08-0-7.svg",
+   "alt": "Brooklyn Brothers"
+  },
+  {
+   "start": "0-10",
+   "src": "images/scenes/ch08-0-10.svg",
+   "alt": "British India"
+  },
+  {
+   "start": "0-17",
+   "src": "images/scenes/ch08-0-17.svg",
+   "alt": "Brooklyn Brothers"
+  },
+  {
+   "start": "0-19",
+   "src": "images/scenes/ch08-0-19.svg",
+   "alt": "Phineas Horton, 1939"
+  },
+  {
+   "start": "1-0",
+   "src": "images/scenes/ch08-1-0.svg",
+   "alt": "Brooklyn Brothers"
+  },
+  {
+   "start": "1-6",
+   "src": "images/scenes/ch08-1-6.svg",
+   "alt": "Brooklyn Brothers"
+  },
+  {
+   "start": "1-7",
+   "src": "images/scenes/ch08-1-7.svg",
+   "alt": "Ben"
+  },
+  {
+   "start": "1-13",
+   "src": "images/scenes/ch08-1-13.svg",
+   "alt": "Brooklyn Brothers"
+  },
+  {
+   "start": "1-14",
+   "src": "images/scenes/ch08-1-14.svg",
+   "alt": "Silvermane"
+  },
+  {
+   "start": "1-18",
+   "src": "images/scenes/ch08-1-18.svg",
+   "alt": "The Antidote"
+  },
+  {
+   "start": "1-24",
+   "src": "images/scenes/ch08-1-24.svg",
+   "alt": "Brooklyn Brothers"
+  }
+ ],
+ "chapter-09-shadows-of-hydra": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/ch09-0-0.svg",
+   "alt": "A New Hobby"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/ch09-0-6.svg",
+   "alt": "Shadows of HYDRA"
+  },
+  {
+   "start": "0-7",
+   "src": "images/scenes/ch09-0-7.svg",
+   "alt": "An American Problem"
+  },
+  {
+   "start": "0-14",
+   "src": "images/scenes/ch09-0-14.svg",
+   "alt": "Shadows of HYDRA"
+  },
+  {
+   "start": "0-15",
+   "src": "images/scenes/ch09-0-15.svg",
+   "alt": "Abraham Erskine"
+  },
+  {
+   "start": "0-19",
+   "src": "images/scenes/ch09-0-19.svg",
+   "alt": "Project Rebirth, 1943"
+  },
+  {
+   "start": "0-26",
+   "src": "images/scenes/ch09-0-26.svg",
+   "alt": "Shadows of HYDRA"
+  },
+  {
+   "start": "0-27",
+   "src": "images/scenes/ch09-0-27.svg",
+   "alt": "Back to Base"
+  },
+  {
+   "start": "0-33",
+   "src": "images/scenes/ch09-0-33.svg",
+   "alt": "Shadows of HYDRA"
+  }
+ ],
+ "chapter-10-the-final-flight": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/ch10-0-0.svg",
+   "alt": "The Last Battle"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/ch10-0-6.svg",
+   "alt": "The Final Flight"
+  },
+  {
+   "start": "0-7",
+   "src": "images/scenes/ch10-0-7.svg",
+   "alt": "Schmidt and the Tesseract"
+  },
+  {
+   "start": "0-14",
+   "src": "images/scenes/ch10-0-14.svg",
+   "alt": "The Final Flight"
+  },
+  {
+   "start": "0-15",
+   "src": "images/scenes/ch10-0-15.svg",
+   "alt": "Peggy"
+  },
+  {
+   "start": "0-22",
+   "src": "images/scenes/ch10-0-22.svg",
+   "alt": "The Final Flight"
+  },
+  {
+   "start": "0-23",
+   "src": "images/scenes/ch10-0-23.svg",
+   "alt": "Hiroshima"
+  },
+  {
+   "start": "0-29",
+   "src": "images/scenes/ch10-0-29.svg",
+   "alt": "The Final Flight"
+  }
+ ],
+ "what-if-captain-carter-were-the-first-avenger": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/what-if-captain-carter-were-the-first-avenger-0-0.svg",
+   "alt": "New York, 1942"
+  },
+  {
+   "start": "0-7",
+   "src": "images/scenes/what-if-captain-carter-were-the-first-avenger-0-7.svg",
+   "alt": "What If... Captain Carter Were the First Avenger?"
+  },
+  {
+   "start": "0-12",
+   "src": "images/scenes/what-if-captain-carter-were-the-first-avenger-0-12.svg",
+   "alt": "The Hydra Stomper"
+  }
+ ],
+ "chapter-11-desperate-times": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/ch11-0-0.svg",
+   "alt": "Peggy's War, 1946"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/ch11-0-6.svg",
+   "alt": "Desperate Times"
+  },
+  {
+   "start": "0-7",
+   "src": "images/scenes/ch11-0-7.svg",
+   "alt": "Fennhoff"
+  },
+  {
+   "start": "0-13",
+   "src": "images/scenes/ch11-0-13.svg",
+   "alt": "Desperate Times"
+  },
+  {
+   "start": "0-14",
+   "src": "images/scenes/ch11-0-14.svg",
+   "alt": "Los Angeles, 1947"
+  },
+  {
+   "start": "0-19",
+   "src": "images/scenes/ch11-0-19.svg",
+   "alt": "Jack Thompson"
+  },
+  {
+   "start": "1-0",
+   "src": "images/scenes/ch11-1-0.svg",
+   "alt": "Earth-10005: Erik, 1944"
+  },
+  {
+   "start": "2-0",
+   "src": "images/scenes/ch11-2-0.svg",
+   "alt": "Partition"
+  },
+  {
+   "start": "2-7",
+   "src": "images/scenes/ch11-2-7.svg",
+   "alt": "Desperate Times"
+  },
+  {
+   "start": "2-8",
+   "src": "images/scenes/ch11-2-8.svg",
+   "alt": "Sana"
+  },
+  {
+   "start": "2-13",
+   "src": "images/scenes/ch11-2-13.svg",
+   "alt": "The Train"
+  },
+  {
+   "start": "2-20",
+   "src": "images/scenes/ch11-2-20.svg",
+   "alt": "Desperate Times"
+  },
+  {
+   "start": "2-21",
+   "src": "images/scenes/ch11-2-21.svg",
+   "alt": "Aisha"
+  }
+ ],
+ "chapter-12-the-mutant-divide": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/ch12-0-0.svg",
+   "alt": "Mutants in the 1960s"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/ch12-0-6.svg",
+   "alt": "The Mutant Divide"
+  },
+  {
+   "start": "0-10",
+   "src": "images/scenes/ch12-0-10.svg",
+   "alt": "The Cuban Missile Crisis"
+  },
+  {
+   "start": "0-15",
+   "src": "images/scenes/ch12-0-15.svg",
+   "alt": "Charles and Erik"
+  },
+  {
+   "start": "0-21",
+   "src": "images/scenes/ch12-0-21.svg",
+   "alt": "The Mutant Divide"
+  },
+  {
+   "start": "0-22",
+   "src": "images/scenes/ch12-0-22.svg",
+   "alt": "Shaw"
+  },
+  {
+   "start": "0-30",
+   "src": "images/scenes/ch12-0-30.svg",
+   "alt": "The Mutant Divide"
+  },
+  {
+   "start": "0-31",
+   "src": "images/scenes/ch12-0-31.svg",
+   "alt": "The Beach"
+  }
+ ],
+ "chapter-13-a-fantastic-family": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/ch13-0-0.svg",
+   "alt": "Earth-828"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/ch13-0-6.svg",
+   "alt": "The Crew"
+  },
+  {
+   "start": "0-12",
+   "src": "images/scenes/ch13-0-12.svg",
+   "alt": "A Fantastic Family"
+  },
+  {
+   "start": "0-13",
+   "src": "images/scenes/ch13-0-13.svg",
+   "alt": "Four New Bodies"
+  },
+  {
+   "start": "0-18",
+   "src": "images/scenes/ch13-0-18.svg",
+   "alt": "The Fantastic Four"
+  },
+  {
+   "start": "0-23",
+   "src": "images/scenes/ch13-0-23.svg",
+   "alt": "Galactus"
+  },
+  {
+   "start": "0-29",
+   "src": "images/scenes/ch13-0-29.svg",
+   "alt": "A Fantastic Family"
+  },
+  {
+   "start": "0-30",
+   "src": "images/scenes/ch13-0-30.svg",
+   "alt": "Franklin"
+  },
+  {
+   "start": "0-36",
+   "src": "images/scenes/ch13-0-36.svg",
+   "alt": "A Fantastic Family"
+  },
+  {
+   "start": "0-37",
+   "src": "images/scenes/ch13-0-37.svg",
+   "alt": "Reed's Plan"
+  },
+  {
+   "start": "0-44",
+   "src": "images/scenes/ch13-0-44.svg",
+   "alt": "A Fantastic Family"
+  },
+  {
+   "start": "0-45",
+   "src": "images/scenes/ch13-0-45.svg",
+   "alt": "Sue and the Silver Surfer"
+  },
+  {
+   "start": "0-52",
+   "src": "images/scenes/ch13-0-52.svg",
+   "alt": "A Fantastic Family"
+  },
+  {
+   "start": "0-53",
+   "src": "images/scenes/ch13-0-53.svg",
+   "alt": "The Portal"
+  }
+ ],
+ "chapter-14-the-cold-war-ghost": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/ch14-0-0.svg",
+   "alt": "The 1970s"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/ch14-0-6.svg",
+   "alt": "The Cold War Ghost"
+  },
+  {
+   "start": "0-8",
+   "src": "images/scenes/ch14-0-8.svg",
+   "alt": "The Winter Soldier"
+  },
+  {
+   "start": "0-13",
+   "src": "images/scenes/ch14-0-13.svg",
+   "alt": "Arnim Zola"
+  },
+  {
+   "start": "0-20",
+   "src": "images/scenes/ch14-0-20.svg",
+   "alt": "The Cold War Ghost"
+  }
+ ],
+ "what-if-agatha-went-to-hollywood": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/what-if-agatha-went-to-hollywood-0-0.svg",
+   "alt": "Something Sleeping Underground"
+  },
+  {
+   "start": "0-5",
+   "src": "images/scenes/what-if-agatha-went-to-hollywood-0-5.svg",
+   "alt": "Kingo"
+  },
+  {
+   "start": "0-11",
+   "src": "images/scenes/what-if-agatha-went-to-hollywood-0-11.svg",
+   "alt": "The Griffith Observatory"
+  },
+  {
+   "start": "0-18",
+   "src": "images/scenes/what-if-agatha-went-to-hollywood-0-18.svg",
+   "alt": "What If... Agatha Went to Hollywood?"
+  }
+ ],
+ "chapter-15-the-1973-fracture": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/ch15-0-0.svg",
+   "alt": "Earth-10005, 1973"
+  },
+  {
+   "start": "0-7",
+   "src": "images/scenes/ch15-0-7.svg",
+   "alt": "The 1973 Fracture"
+  },
+  {
+   "start": "0-8",
+   "src": "images/scenes/ch15-0-8.svg",
+   "alt": "One Chance"
+  },
+  {
+   "start": "0-15",
+   "src": "images/scenes/ch15-0-15.svg",
+   "alt": "The 1973 Fracture"
+  }
+ ],
+ "chapter-16-weapon-x": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/ch16-0-0.svg",
+   "alt": "Earth-10005 B"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/ch16-0-6.svg",
+   "alt": "Weapon X"
+  },
+  {
+   "start": "0-7",
+   "src": "images/scenes/ch16-0-7.svg",
+   "alt": "Logan Walks Away"
+  },
+  {
+   "start": "0-13",
+   "src": "images/scenes/ch16-0-13.svg",
+   "alt": "The Weapon X Procedure"
+  },
+  {
+   "start": "0-19",
+   "src": "images/scenes/ch16-0-19.svg",
+   "alt": "Stryker's Order"
+  },
+  {
+   "start": "0-26",
+   "src": "images/scenes/ch16-0-26.svg",
+   "alt": "Weapon X"
+  },
+  {
+   "start": "0-27",
+   "src": "images/scenes/ch16-0-27.svg",
+   "alt": "The Cabin"
+  },
+  {
+   "start": "0-33",
+   "src": "images/scenes/ch16-0-33.svg",
+   "alt": "Team X"
+  }
+ ],
+ "chapter-17-the-living-planet": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/ch17-0-0.svg",
+   "alt": "Missouri, 1980"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/ch17-0-6.svg",
+   "alt": "The Living Planet"
+  },
+  {
+   "start": "0-8",
+   "src": "images/scenes/ch17-0-8.svg",
+   "alt": "Seeds on Every World"
+  },
+  {
+   "start": "0-15",
+   "src": "images/scenes/ch17-0-15.svg",
+   "alt": "The Living Planet"
+  },
+  {
+   "start": "0-16",
+   "src": "images/scenes/ch17-0-16.svg",
+   "alt": "Meredith"
+  },
+  {
+   "start": "0-23",
+   "src": "images/scenes/ch17-0-23.svg",
+   "alt": "Peter Quill"
+  },
+  {
+   "start": "0-29",
+   "src": "images/scenes/ch17-0-29.svg",
+   "alt": "The Living Planet"
+  }
+ ],
+ "chapter-18-apocalypse": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/ch18-0-0.svg",
+   "alt": "Ancient History"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/ch18-0-6.svg",
+   "alt": "Apocalypse"
+  },
+  {
+   "start": "0-8",
+   "src": "images/scenes/ch18-0-8.svg",
+   "alt": "Jean's Worst Night"
+  },
+  {
+   "start": "0-14",
+   "src": "images/scenes/ch18-0-14.svg",
+   "alt": "Apocalypse"
+  },
+  {
+   "start": "0-15",
+   "src": "images/scenes/ch18-0-15.svg",
+   "alt": "The Dream"
+  },
+  {
+   "start": "0-21",
+   "src": "images/scenes/ch18-0-21.svg",
+   "alt": "Apocalypse"
+  },
+  {
+   "start": "0-23",
+   "src": "images/scenes/ch18-0-23.svg",
+   "alt": "A World of Weakness"
+  },
+  {
+   "start": "0-29",
+   "src": "images/scenes/ch18-0-29.svg",
+   "alt": "Apocalypse"
+  },
+  {
+   "start": "0-31",
+   "src": "images/scenes/ch18-0-31.svg",
+   "alt": "Psylocke"
+  },
+  {
+   "start": "0-37",
+   "src": "images/scenes/ch18-0-37.svg",
+   "alt": "Apocalypse"
+  },
+  {
+   "start": "0-38",
+   "src": "images/scenes/ch18-0-38.svg",
+   "alt": "The Four Horsemen"
+  },
+  {
+   "start": "0-45",
+   "src": "images/scenes/ch18-0-45.svg",
+   "alt": "Apocalypse"
+  },
+  {
+   "start": "0-46",
+   "src": "images/scenes/ch18-0-46.svg",
+   "alt": "The Mansion"
+  },
+  {
+   "start": "0-52",
+   "src": "images/scenes/ch18-0-52.svg",
+   "alt": "Apocalypse"
+  },
+  {
+   "start": "0-54",
+   "src": "images/scenes/ch18-0-54.svg",
+   "alt": "The Phoenix"
+  },
+  {
+   "start": "0-60",
+   "src": "images/scenes/ch18-0-60.svg",
+   "alt": "Apocalypse"
+  },
+  {
+   "start": "0-61",
+   "src": "images/scenes/ch18-0-61.svg",
+   "alt": "After Cairo"
+  }
+ ],
+ "chapter-19-into-the-unknown": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/ch19-0-0.svg",
+   "alt": "1987"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/ch19-0-6.svg",
+   "alt": "Into the Unknown"
+  },
+  {
+   "start": "0-7",
+   "src": "images/scenes/ch19-0-7.svg",
+   "alt": "Shrinking Down"
+  },
+  {
+   "start": "0-13",
+   "src": "images/scenes/ch19-0-13.svg",
+   "alt": "Into the Unknown"
+  },
+  {
+   "start": "0-14",
+   "src": "images/scenes/ch19-0-14.svg",
+   "alt": "Janet"
+  },
+  {
+   "start": "0-21",
+   "src": "images/scenes/ch19-0-21.svg",
+   "alt": "Into the Unknown"
+  },
+  {
+   "start": "0-22",
+   "src": "images/scenes/ch19-0-22.svg",
+   "alt": "Redacted"
+  },
+  {
+   "start": "0-28",
+   "src": "images/scenes/ch19-0-28.svg",
+   "alt": "Into the Unknown"
+  },
+  {
+   "start": "0-29",
+   "src": "images/scenes/ch19-0-29.svg",
+   "alt": "Eight Years Later"
+  },
+  {
+   "start": "0-36",
+   "src": "images/scenes/ch19-0-36.svg",
+   "alt": "Into the Unknown"
+  },
+  {
+   "start": "0-37",
+   "src": "images/scenes/ch19-0-37.svg",
+   "alt": "Peter and His Mother"
+  },
+  {
+   "start": "0-43",
+   "src": "images/scenes/ch19-0-43.svg",
+   "alt": "Into the Unknown"
+  },
+  {
+   "start": "0-44",
+   "src": "images/scenes/ch19-0-44.svg",
+   "alt": "A Falling Star"
+  },
+  {
+   "start": "0-50",
+   "src": "images/scenes/ch19-0-50.svg",
+   "alt": "Into the Unknown"
+  }
+ ],
+ "chapter-20-project-pegasus": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/ch20-0-0.svg",
+   "alt": "Hank Pym Leaves S.H.I.E.L.D."
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/ch20-0-6.svg",
+   "alt": "Project Pegasus"
+  },
+  {
+   "start": "0-13",
+   "src": "images/scenes/ch20-0-13.svg",
+   "alt": "Project Pegasus"
+  },
+  {
+   "start": "0-14",
+   "src": "images/scenes/ch20-0-14.svg",
+   "alt": "The Power Source"
+  },
+  {
+   "start": "0-20",
+   "src": "images/scenes/ch20-0-20.svg",
+   "alt": "Project Pegasus"
+  },
+  {
+   "start": "0-21",
+   "src": "images/scenes/ch20-0-21.svg",
+   "alt": "The Crash"
+  },
+  {
+   "start": "0-28",
+   "src": "images/scenes/ch20-0-28.svg",
+   "alt": "Project Pegasus"
+  },
+  {
+   "start": "0-29",
+   "src": "images/scenes/ch20-0-29.svg",
+   "alt": "Hala"
+  }
+ ],
+ "what-if-peter-quill-attacked-earth-s-mightiest-heroes": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/what-if-peter-quill-attacked-earth-s-mightiest-heroes-0-0.svg",
+   "alt": "1988"
+  },
+  {
+   "start": "0-7",
+   "src": "images/scenes/what-if-peter-quill-attacked-earth-s-mightiest-heroes-0-7.svg",
+   "alt": "What If... Peter Quill Attacked Earth's Mightiest Heroes?"
+  }
+ ],
+ "chapter-21-blood-on-the-road": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/ch21-0-0.svg",
+   "alt": "December 1991"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/ch21-0-6.svg",
+   "alt": "Blood on the Road"
+  },
+  {
+   "start": "0-7",
+   "src": "images/scenes/ch21-0-7.svg",
+   "alt": "The Road"
+  },
+  {
+   "start": "0-14",
+   "src": "images/scenes/ch21-0-14.svg",
+   "alt": "The Next Morning"
+  },
+  {
+   "start": "0-20",
+   "src": "images/scenes/ch21-0-20.svg",
+   "alt": "Blood on the Road"
+  },
+  {
+   "start": "0-22",
+   "src": "images/scenes/ch21-0-22.svg",
+   "alt": "Oakland"
+  },
+  {
+   "start": "0-29",
+   "src": "images/scenes/ch21-0-29.svg",
+   "alt": "Blood on the Road"
+  },
+  {
+   "start": "0-30",
+   "src": "images/scenes/ch21-0-30.svg",
+   "alt": "N'Jobu"
+  },
+  {
+   "start": "0-36",
+   "src": "images/scenes/ch21-0-36.svg",
+   "alt": "Blood on the Road"
+  }
+ ],
+ "chapter-22-the-dark-phoenix": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/ch22-0-0.svg",
+   "alt": "Heroes"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/ch22-0-6.svg",
+   "alt": "The Dark Phoenix"
+  },
+  {
+   "start": "0-8",
+   "src": "images/scenes/ch22-0-8.svg",
+   "alt": "The Celebration"
+  },
+  {
+   "start": "0-13",
+   "src": "images/scenes/ch22-0-13.svg",
+   "alt": "Cerebro"
+  },
+  {
+   "start": "0-19",
+   "src": "images/scenes/ch22-0-19.svg",
+   "alt": "The Dark Phoenix"
+  },
+  {
+   "start": "0-20",
+   "src": "images/scenes/ch22-0-20.svg",
+   "alt": "Home"
+  },
+  {
+   "start": "0-27",
+   "src": "images/scenes/ch22-0-27.svg",
+   "alt": "The Dark Phoenix"
+  },
+  {
+   "start": "0-31",
+   "src": "images/scenes/ch22-0-31.svg",
+   "alt": "Falling Apart"
+  },
+  {
+   "start": "0-37",
+   "src": "images/scenes/ch22-0-37.svg",
+   "alt": "The Dark Phoenix"
+  },
+  {
+   "start": "0-38",
+   "src": "images/scenes/ch22-0-38.svg",
+   "alt": "Another Voice"
+  },
+  {
+   "start": "0-45",
+   "src": "images/scenes/ch22-0-45.svg",
+   "alt": "The Dark Phoenix"
+  },
+  {
+   "start": "0-46",
+   "src": "images/scenes/ch22-0-46.svg",
+   "alt": "The D'Bari"
+  },
+  {
+   "start": "0-52",
+   "src": "images/scenes/ch22-0-52.svg",
+   "alt": "The Dark Phoenix"
+  },
+  {
+   "start": "0-53",
+   "src": "images/scenes/ch22-0-53.svg",
+   "alt": "The Train"
+  },
+  {
+   "start": "0-59",
+   "src": "images/scenes/ch22-0-59.svg",
+   "alt": "The Dark Phoenix"
+  }
+ ],
+ "chapter-23-the-blind-and-the-widow": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/ch23-0-0.svg",
+   "alt": "Hell's Kitchen, 1994"
+  },
+  {
+   "start": "0-5",
+   "src": "images/scenes/ch23-0-5.svg",
+   "alt": "Stick"
+  }
+ ],
+ "what-if-the-red-guardian-stopped-the-winter-soldier": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/what-if-the-red-guardian-stopped-the-winter-soldier-0-0.svg",
+   "alt": "The Red Room, 1991"
+  },
+  {
+   "start": "0-7",
+   "src": "images/scenes/what-if-the-red-guardian-stopped-the-winter-soldier-0-7.svg",
+   "alt": "What If... The Red Guardian Stopped the Winter Soldier?"
+  },
+  {
+   "start": "0-8",
+   "src": "images/scenes/what-if-the-red-guardian-stopped-the-winter-soldier-0-8.svg",
+   "alt": "The Diner"
+  },
+  {
+   "start": "0-15",
+   "src": "images/scenes/what-if-the-red-guardian-stopped-the-winter-soldier-0-15.svg",
+   "alt": "What If... The Red Guardian Stopped the Winter Soldier?"
+  },
+  {
+   "start": "0-16",
+   "src": "images/scenes/what-if-the-red-guardian-stopped-the-winter-soldier-0-16.svg",
+   "alt": "Goliath"
+  }
+ ],
+ "chapter-24-a-star-falls-to-earth": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/ch24-0-0.svg",
+   "alt": "Six Years Later"
+  },
+  {
+   "start": "0-8",
+   "src": "images/scenes/ch24-0-8.svg",
+   "alt": "A Star Falls to Earth"
+  }
+ ],
+ "chapter-25-broken-childhood": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/ch25-0-0.svg",
+   "alt": "Marc and Steven, 1996"
+  },
+  {
+   "start": "0-4",
+   "src": "images/scenes/ch25-0-4.svg",
+   "alt": "Danny Rand"
+  },
+  {
+   "start": "1-0",
+   "src": "images/scenes/ch25-1-0.svg",
+   "alt": "Broken Childhood"
+  },
+  {
+   "start": "1-2",
+   "src": "images/scenes/ch25-1-2.svg",
+   "alt": "Blade, 1998"
+  },
+  {
+   "start": "1-8",
+   "src": "images/scenes/ch25-1-8.svg",
+   "alt": "Broken Childhood"
+  },
+  {
+   "start": "1-9",
+   "src": "images/scenes/ch25-1-9.svg",
+   "alt": "Frost"
+  },
+  {
+   "start": "1-13",
+   "src": "images/scenes/ch25-1-13.svg",
+   "alt": "Moscow"
+  },
+  {
+   "start": "1-20",
+   "src": "images/scenes/ch25-1-20.svg",
+   "alt": "Broken Childhood"
+  },
+  {
+   "start": "1-21",
+   "src": "images/scenes/ch25-1-21.svg",
+   "alt": "Prague"
+  },
+  {
+   "start": "1-27",
+   "src": "images/scenes/ch25-1-27.svg",
+   "alt": "Broken Childhood"
+  },
+  {
+   "start": "2-0",
+   "src": "images/scenes/ch25-2-0.svg",
+   "alt": "Sokovia"
+  },
+  {
+   "start": "2-7",
+   "src": "images/scenes/ch25-2-7.svg",
+   "alt": "Broken Childhood"
+  },
+  {
+   "start": "2-8",
+   "src": "images/scenes/ch25-2-8.svg",
+   "alt": "Out in Deep Space"
+  }
+ ],
+ "chapter-26-the-x-men-rise": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/ch26-0-0.svg",
+   "alt": "Earth-10005 A, 2000"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/ch26-0-6.svg",
+   "alt": "The X-Men Rise"
+  },
+  {
+   "start": "0-7",
+   "src": "images/scenes/ch26-0-7.svg",
+   "alt": "Xavier's School"
+  },
+  {
+   "start": "0-13",
+   "src": "images/scenes/ch26-0-13.svg",
+   "alt": "The X-Men Rise"
+  },
+  {
+   "start": "0-14",
+   "src": "images/scenes/ch26-0-14.svg",
+   "alt": "Cerebro"
+  },
+  {
+   "start": "0-21",
+   "src": "images/scenes/ch26-0-21.svg",
+   "alt": "The X-Men Rise"
+  },
+  {
+   "start": "0-22",
+   "src": "images/scenes/ch26-0-22.svg",
+   "alt": "Nightcrawler"
+  },
+  {
+   "start": "0-27",
+   "src": "images/scenes/ch26-0-27.svg",
+   "alt": "The Night Raid"
+  },
+  {
+   "start": "0-33",
+   "src": "images/scenes/ch26-0-33.svg",
+   "alt": "The X-Men Rise"
+  },
+  {
+   "start": "0-34",
+   "src": "images/scenes/ch26-0-34.svg",
+   "alt": "Alkali Lake"
+  },
+  {
+   "start": "0-41",
+   "src": "images/scenes/ch26-0-41.svg",
+   "alt": "The X-Men Rise"
+  },
+  {
+   "start": "0-43",
+   "src": "images/scenes/ch26-0-43.svg",
+   "alt": "Washington"
+  }
+ ],
+ "chapter-27-great-power": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/ch27-0-0.svg",
+   "alt": "Queens, 2000"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/ch27-0-6.svg",
+   "alt": "Great Power"
+  },
+  {
+   "start": "0-10",
+   "src": "images/scenes/ch27-0-10.svg",
+   "alt": "The Red and Blue Suit"
+  },
+  {
+   "start": "0-16",
+   "src": "images/scenes/ch27-0-16.svg",
+   "alt": "Great Power"
+  },
+  {
+   "start": "0-20",
+   "src": "images/scenes/ch27-0-20.svg",
+   "alt": "The Funeral"
+  },
+  {
+   "start": "0-24",
+   "src": "images/scenes/ch27-0-24.svg",
+   "alt": "The Demonstration"
+  },
+  {
+   "start": "0-30",
+   "src": "images/scenes/ch27-0-30.svg",
+   "alt": "Great Power"
+  },
+  {
+   "start": "1-0",
+   "src": "images/scenes/ch27-1-0.svg",
+   "alt": "The Amazon, 1973"
+  },
+  {
+   "start": "1-6",
+   "src": "images/scenes/ch27-1-6.svg",
+   "alt": "Great Power"
+  },
+  {
+   "start": "1-7",
+   "src": "images/scenes/ch27-1-7.svg",
+   "alt": "Moments Repeating"
+  },
+  {
+   "start": "1-13",
+   "src": "images/scenes/ch27-1-13.svg",
+   "alt": "Great Power"
+  },
+  {
+   "start": "1-14",
+   "src": "images/scenes/ch27-1-14.svg",
+   "alt": "In the Woods"
+  },
+  {
+   "start": "1-20",
+   "src": "images/scenes/ch27-1-20.svg",
+   "alt": "Cassie"
+  },
+  {
+   "start": "1-26",
+   "src": "images/scenes/ch27-1-26.svg",
+   "alt": "Great Power"
+  },
+  {
+   "start": "2-0",
+   "src": "images/scenes/ch27-2-0.svg",
+   "alt": "Earth-26320"
+  },
+  {
+   "start": "2-7",
+   "src": "images/scenes/ch27-2-7.svg",
+   "alt": "Great Power"
+  },
+  {
+   "start": "2-8",
+   "src": "images/scenes/ch27-2-8.svg",
+   "alt": "The Vampires' Plan"
+  },
+  {
+   "start": "2-14",
+   "src": "images/scenes/ch27-2-14.svg",
+   "alt": "Great Power"
+  },
+  {
+   "start": "2-15",
+   "src": "images/scenes/ch27-2-15.svg",
+   "alt": "Drake's Base"
+  },
+  {
+   "start": "3-0",
+   "src": "images/scenes/ch27-3-0.svg",
+   "alt": "Elektra"
+  },
+  {
+   "start": "4-0",
+   "src": "images/scenes/ch27-4-0.svg",
+   "alt": "K'un-Lun"
+  }
+ ],
+ "chapter-28-the-accuser-s-fury": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/ch28-0-0.svg",
+   "alt": "The End of the Kree-Nova War"
+  },
+  {
+   "start": "1-0",
+   "src": "images/scenes/ch28-1-0.svg",
+   "alt": "Earth-121698"
+  },
+  {
+   "start": "1-6",
+   "src": "images/scenes/ch28-1-6.svg",
+   "alt": "The Accuser’s Fury"
+  },
+  {
+   "start": "1-9",
+   "src": "images/scenes/ch28-1-9.svg",
+   "alt": "Victor"
+  },
+  {
+   "start": "1-13",
+   "src": "images/scenes/ch28-1-13.svg",
+   "alt": "Doom"
+  },
+  {
+   "start": "1-20",
+   "src": "images/scenes/ch28-1-20.svg",
+   "alt": "The Accuser’s Fury"
+  },
+  {
+   "start": "1-23",
+   "src": "images/scenes/ch28-1-23.svg",
+   "alt": "Sue and the Surfer"
+  },
+  {
+   "start": "1-29",
+   "src": "images/scenes/ch28-1-29.svg",
+   "alt": "The Accuser’s Fury"
+  }
+ ],
+ "what-if-nebula-joined-the-nova-corps": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/what-if-nebula-joined-the-nova-corps-0-0.svg",
+   "alt": "Ronan's Betrayal"
+  },
+  {
+   "start": "0-7",
+   "src": "images/scenes/what-if-nebula-joined-the-nova-corps-0-7.svg",
+   "alt": "What If... Nebula Joined the Nova Corps?"
+  },
+  {
+   "start": "0-8",
+   "src": "images/scenes/what-if-nebula-joined-the-nova-corps-0-8.svg",
+   "alt": "The Sewers"
+  },
+  {
+   "start": "0-15",
+   "src": "images/scenes/what-if-nebula-joined-the-nova-corps-0-15.svg",
+   "alt": "What If... Nebula Joined the Nova Corps?"
+  }
+ ],
+ "chapter-29-redemptions": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/ch29-0-0.svg",
+   "alt": "Earth-10005 A: The Cure"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/ch29-0-6.svg",
+   "alt": "Redemptions"
+  },
+  {
+   "start": "0-7",
+   "src": "images/scenes/ch29-0-7.svg",
+   "alt": "Warren"
+  },
+  {
+   "start": "0-13",
+   "src": "images/scenes/ch29-0-13.svg",
+   "alt": "Redemptions"
+  },
+  {
+   "start": "0-17",
+   "src": "images/scenes/ch29-0-17.svg",
+   "alt": "Something Older Wakes"
+  },
+  {
+   "start": "0-23",
+   "src": "images/scenes/ch29-0-23.svg",
+   "alt": "Redemptions"
+  },
+  {
+   "start": "0-25",
+   "src": "images/scenes/ch29-0-25.svg",
+   "alt": "A Psychic Shockwave"
+  },
+  {
+   "start": "0-31",
+   "src": "images/scenes/ch29-0-31.svg",
+   "alt": "Redemptions"
+  },
+  {
+   "start": "0-32",
+   "src": "images/scenes/ch29-0-32.svg",
+   "alt": "The Grey House"
+  },
+  {
+   "start": "0-38",
+   "src": "images/scenes/ch29-0-38.svg",
+   "alt": "Redemptions"
+  },
+  {
+   "start": "0-39",
+   "src": "images/scenes/ch29-0-39.svg",
+   "alt": "Alcatraz"
+  },
+  {
+   "start": "0-46",
+   "src": "images/scenes/ch29-0-46.svg",
+   "alt": "Redemptions"
+  },
+  {
+   "start": "0-47",
+   "src": "images/scenes/ch29-0-47.svg",
+   "alt": "Jean"
+  },
+  {
+   "start": "0-53",
+   "src": "images/scenes/ch29-0-53.svg",
+   "alt": "Redemptions"
+  },
+  {
+   "start": "1-0",
+   "src": "images/scenes/ch29-1-0.svg",
+   "alt": "Earth-96283: Peter at Twenty-One"
+  },
+  {
+   "start": "1-6",
+   "src": "images/scenes/ch29-1-6.svg",
+   "alt": "Redemptions"
+  },
+  {
+   "start": "1-7",
+   "src": "images/scenes/ch29-1-7.svg",
+   "alt": "Flint Marko"
+  },
+  {
+   "start": "1-13",
+   "src": "images/scenes/ch29-1-13.svg",
+   "alt": "Redemptions"
+  },
+  {
+   "start": "1-14",
+   "src": "images/scenes/ch29-1-14.svg",
+   "alt": "The Symbiote"
+  },
+  {
+   "start": "1-19",
+   "src": "images/scenes/ch29-1-19.svg",
+   "alt": "Eddie Brock"
+  },
+  {
+   "start": "1-23",
+   "src": "images/scenes/ch29-1-23.svg",
+   "alt": "Venom"
+  },
+  {
+   "start": "2-0",
+   "src": "images/scenes/ch29-2-0.svg",
+   "alt": "Earth-121347: Mephisto"
+  },
+  {
+   "start": "2-4",
+   "src": "images/scenes/ch29-2-4.svg",
+   "alt": "Blackheart"
+  },
+  {
+   "start": "2-11",
+   "src": "images/scenes/ch29-2-11.svg",
+   "alt": "Redemptions"
+  },
+  {
+   "start": "2-12",
+   "src": "images/scenes/ch29-2-12.svg",
+   "alt": "The Morning After"
+  },
+  {
+   "start": "2-18",
+   "src": "images/scenes/ch29-2-18.svg",
+   "alt": "Redemptions"
+  },
+  {
+   "start": "3-0",
+   "src": "images/scenes/ch29-3-0.svg",
+   "alt": "Earth-616: Wenwu and Ying Li"
+  },
+  {
+   "start": "3-6",
+   "src": "images/scenes/ch29-3-6.svg",
+   "alt": "Maya Lopez"
+  },
+  {
+   "start": "3-12",
+   "src": "images/scenes/ch29-3-12.svg",
+   "alt": "Redemptions"
+  },
+  {
+   "start": "3-13",
+   "src": "images/scenes/ch29-3-13.svg",
+   "alt": "Fisk"
+  },
+  {
+   "start": "3-17",
+   "src": "images/scenes/ch29-3-17.svg",
+   "alt": "Clint"
+  },
+  {
+   "start": "3-23",
+   "src": "images/scenes/ch29-3-23.svg",
+   "alt": "Redemptions"
+  }
+ ],
+ "chapter-30-man-in-a-cave": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/ch30-0-0.svg",
+   "alt": "Earth-616"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/ch30-0-6.svg",
+   "alt": "Man in a Cave"
+  },
+  {
+   "start": "0-9",
+   "src": "images/scenes/ch30-0-9.svg",
+   "alt": "A Third Option"
+  },
+  {
+   "start": "0-15",
+   "src": "images/scenes/ch30-0-15.svg",
+   "alt": "Man in a Cave"
+  },
+  {
+   "start": "0-16",
+   "src": "images/scenes/ch30-0-16.svg",
+   "alt": "Obadiah Stane"
+  },
+  {
+   "start": "0-21",
+   "src": "images/scenes/ch30-0-21.svg",
+   "alt": "The Press Conference"
+  },
+  {
+   "start": "0-27",
+   "src": "images/scenes/ch30-0-27.svg",
+   "alt": "Man in a Cave"
+  },
+  {
+   "start": "0-30",
+   "src": "images/scenes/ch30-0-30.svg",
+   "alt": "Tony's Secret"
+  },
+  {
+   "start": "0-37",
+   "src": "images/scenes/ch30-0-37.svg",
+   "alt": "Man in a Cave"
+  },
+  {
+   "start": "0-38",
+   "src": "images/scenes/ch30-0-38.svg",
+   "alt": "Natasha Romanoff"
+  },
+  {
+   "start": "0-44",
+   "src": "images/scenes/ch30-0-44.svg",
+   "alt": "Man in a Cave"
+  },
+  {
+   "start": "0-45",
+   "src": "images/scenes/ch30-0-45.svg",
+   "alt": "Ivan Vanko"
+  },
+  {
+   "start": "0-51",
+   "src": "images/scenes/ch30-0-51.svg",
+   "alt": "Man in a Cave"
+  },
+  {
+   "start": "1-0",
+   "src": "images/scenes/ch30-1-0.svg",
+   "alt": "Earth-10005: Wade Wilson"
+  },
+  {
+   "start": "1-4",
+   "src": "images/scenes/ch30-1-4.svg",
+   "alt": "Vanessa"
+  },
+  {
+   "start": "1-10",
+   "src": "images/scenes/ch30-1-10.svg",
+   "alt": "Man in a Cave"
+  },
+  {
+   "start": "1-15",
+   "src": "images/scenes/ch30-1-15.svg",
+   "alt": "Deadpool"
+  },
+  {
+   "start": "1-21",
+   "src": "images/scenes/ch30-1-21.svg",
+   "alt": "Man in a Cave"
+  },
+  {
+   "start": "1-22",
+   "src": "images/scenes/ch30-1-22.svg",
+   "alt": "Colossus"
+  },
+  {
+   "start": "1-28",
+   "src": "images/scenes/ch30-1-28.svg",
+   "alt": "Man in a Cave"
+  },
+  {
+   "start": "1-29",
+   "src": "images/scenes/ch30-1-29.svg",
+   "alt": "The Scrapyard"
+  },
+  {
+   "start": "1-35",
+   "src": "images/scenes/ch30-1-35.svg",
+   "alt": "Man in a Cave"
+  },
+  {
+   "start": "1-36",
+   "src": "images/scenes/ch30-1-36.svg",
+   "alt": "Wade and Vanessa"
+  },
+  {
+   "start": "1-42",
+   "src": "images/scenes/ch30-1-42.svg",
+   "alt": "Man in a Cave"
+  }
+ ],
+ "what-if-killmonger-saved-tony-stark": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/what-if-killmonger-saved-tony-stark-0-0.svg",
+   "alt": "The Ambush"
+  },
+  {
+   "start": "0-7",
+   "src": "images/scenes/what-if-killmonger-saved-tony-stark-0-7.svg",
+   "alt": "What If... Killmonger Saved Tony Stark?"
+  }
+ ],
+ "chapter-31-the-monster": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/ch31-0-0.svg",
+   "alt": "Rio de Janeiro, 2010"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/ch31-0-6.svg",
+   "alt": "Bruce and Betty"
+  },
+  {
+   "start": "0-12",
+   "src": "images/scenes/ch31-0-12.svg",
+   "alt": "The Monster"
+  },
+  {
+   "start": "0-13",
+   "src": "images/scenes/ch31-0-13.svg",
+   "alt": "Emil Blonsky"
+  },
+  {
+   "start": "0-19",
+   "src": "images/scenes/ch31-0-19.svg",
+   "alt": "The Monster"
+  },
+  {
+   "start": "0-20",
+   "src": "images/scenes/ch31-0-20.svg",
+   "alt": "Harlem"
+  },
+  {
+   "start": "0-27",
+   "src": "images/scenes/ch31-0-27.svg",
+   "alt": "Samuel Sterns"
+  },
+  {
+   "start": "0-33",
+   "src": "images/scenes/ch31-0-33.svg",
+   "alt": "The Monster"
+  },
+  {
+   "start": "0-34",
+   "src": "images/scenes/ch31-0-34.svg",
+   "alt": "They Sent Tony Stark"
+  },
+  {
+   "start": "0-40",
+   "src": "images/scenes/ch31-0-40.svg",
+   "alt": "The Monster"
+  },
+  {
+   "start": "0-43",
+   "src": "images/scenes/ch31-0-43.svg",
+   "alt": "Matt and Elektra"
+  },
+  {
+   "start": "0-49",
+   "src": "images/scenes/ch31-0-49.svg",
+   "alt": "The Monster"
+  },
+  {
+   "start": "0-53",
+   "src": "images/scenes/ch31-0-53.svg",
+   "alt": "New Mexico"
+  },
+  {
+   "start": "0-59",
+   "src": "images/scenes/ch31-0-59.svg",
+   "alt": "The Monster"
+  }
+ ],
+ "what-if-thor-were-an-only-child": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/what-if-thor-were-an-only-child-0-0.svg",
+   "alt": "No Brother"
+  },
+  {
+   "start": "0-4",
+   "src": "images/scenes/what-if-thor-were-an-only-child-0-4.svg",
+   "alt": "Las Vegas"
+  },
+  {
+   "start": "0-12",
+   "src": "images/scenes/what-if-thor-were-an-only-child-0-12.svg",
+   "alt": "The Helicarrier"
+  }
+ ],
+ "chapter-32-a-test-for-the-worthy": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/ch32-0-0.svg",
+   "alt": "Asgard"
+  },
+  {
+   "start": "0-5",
+   "src": "images/scenes/ch32-0-5.svg",
+   "alt": "King Loki"
+  },
+  {
+   "start": "0-11",
+   "src": "images/scenes/ch32-0-11.svg",
+   "alt": "A Test for the Worthy"
+  },
+  {
+   "start": "0-13",
+   "src": "images/scenes/ch32-0-13.svg",
+   "alt": "Worthy"
+  },
+  {
+   "start": "0-19",
+   "src": "images/scenes/ch32-0-19.svg",
+   "alt": "A Test for the Worthy"
+  },
+  {
+   "start": "0-20",
+   "src": "images/scenes/ch32-0-20.svg",
+   "alt": "The End of the Week"
+  },
+  {
+   "start": "0-26",
+   "src": "images/scenes/ch32-0-26.svg",
+   "alt": "In the Ice"
+  },
+  {
+   "start": "0-32",
+   "src": "images/scenes/ch32-0-32.svg",
+   "alt": "A Test for the Worthy"
+  },
+  {
+   "start": "0-33",
+   "src": "images/scenes/ch32-0-33.svg",
+   "alt": "Seventy Years"
+  }
+ ],
+ "what-if-the-world-lost-its-mightiest-heroes": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/what-if-the-world-lost-its-mightiest-heroes-0-0.svg",
+   "alt": "A Normal Monday"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/what-if-the-world-lost-its-mightiest-heroes-0-6.svg",
+   "alt": "Yellowjacket"
+  }
+ ],
+ "chapter-33-earth-s-mightiest-heroes": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/ch33-0-0.svg",
+   "alt": "Spring 2012"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/ch33-0-6.svg",
+   "alt": "Earth’s Mightiest Heroes"
+  },
+  {
+   "start": "0-7",
+   "src": "images/scenes/ch33-0-7.svg",
+   "alt": "The Tesseract Opens"
+  },
+  {
+   "start": "0-13",
+   "src": "images/scenes/ch33-0-13.svg",
+   "alt": "Earth’s Mightiest Heroes"
+  },
+  {
+   "start": "0-55",
+   "src": "images/scenes/ch33-0-55.svg",
+   "alt": "The Helicarrier"
+  },
+  {
+   "start": "0-63",
+   "src": "images/scenes/ch33-0-63.svg",
+   "alt": "Earth’s Mightiest Heroes"
+  },
+  {
+   "start": "0-64",
+   "src": "images/scenes/ch33-0-64.svg",
+   "alt": "The Portal"
+  },
+  {
+   "start": "0-71",
+   "src": "images/scenes/ch33-0-71.svg",
+   "alt": "Stark Tower"
+  },
+  {
+   "start": "0-77",
+   "src": "images/scenes/ch33-0-77.svg",
+   "alt": "Earth’s Mightiest Heroes"
+  },
+  {
+   "start": "0-79",
+   "src": "images/scenes/ch33-0-79.svg",
+   "alt": "After the War"
+  }
+ ],
+ "what-if-iron-man-crashed-into-the-grandmaster": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/what-if-iron-man-crashed-into-the-grandmaster-0-0.svg",
+   "alt": "Through the Portal"
+  }
+ ],
+ "chapter-34-the-mandarin": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/ch34-0-0.svg",
+   "alt": "After New York"
+  },
+  {
+   "start": "1-0",
+   "src": "images/scenes/ch34-1-0.svg",
+   "alt": "Earth-120703: The Briefcase"
+  },
+  {
+   "start": "1-4",
+   "src": "images/scenes/ch34-1-4.svg",
+   "alt": "The Bite"
+  },
+  {
+   "start": "1-10",
+   "src": "images/scenes/ch34-1-10.svg",
+   "alt": "The Mandarin"
+  },
+  {
+   "start": "1-11",
+   "src": "images/scenes/ch34-1-11.svg",
+   "alt": "The Formula"
+  },
+  {
+   "start": "1-18",
+   "src": "images/scenes/ch34-1-18.svg",
+   "alt": "The Mandarin"
+  },
+  {
+   "start": "1-20",
+   "src": "images/scenes/ch34-1-20.svg",
+   "alt": "The Captain's Funeral"
+  },
+  {
+   "start": "2-0",
+   "src": "images/scenes/ch34-2-0.svg",
+   "alt": "The Mandarin"
+  },
+  {
+   "start": "2-4",
+   "src": "images/scenes/ch34-2-4.svg",
+   "alt": "The Mandarin"
+  },
+  {
+   "start": "2-11",
+   "src": "images/scenes/ch34-2-11.svg",
+   "alt": "The Mandarin"
+  },
+  {
+   "start": "2-12",
+   "src": "images/scenes/ch34-2-12.svg",
+   "alt": "Pepper"
+  },
+  {
+   "start": "2-18",
+   "src": "images/scenes/ch34-2-18.svg",
+   "alt": "The Mandarin"
+  },
+  {
+   "start": "2-20",
+   "src": "images/scenes/ch34-2-20.svg",
+   "alt": "The Shipyard"
+  },
+  {
+   "start": "2-26",
+   "src": "images/scenes/ch34-2-26.svg",
+   "alt": "The Mandarin"
+  }
+ ],
+ "what-if-happy-hogan-saved-christmas": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/what-if-happy-hogan-saved-christmas-0-0.svg",
+   "alt": "Christmas Eve"
+  },
+  {
+   "start": "0-8",
+   "src": "images/scenes/what-if-happy-hogan-saved-christmas-0-8.svg",
+   "alt": "What If... Happy Hogan Saved Christmas?"
+  }
+ ],
+ "chapter-35-the-convergence": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/ch35-0-0.svg",
+   "alt": "Earth-10005: Japan"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/ch35-0-6.svg",
+   "alt": "The Convergence"
+  },
+  {
+   "start": "0-7",
+   "src": "images/scenes/ch35-0-7.svg",
+   "alt": "Without Healing"
+  },
+  {
+   "start": "0-13",
+   "src": "images/scenes/ch35-0-13.svg",
+   "alt": "The Convergence"
+  },
+  {
+   "start": "0-15",
+   "src": "images/scenes/ch35-0-15.svg",
+   "alt": "The Silver Samurai"
+  },
+  {
+   "start": "1-0",
+   "src": "images/scenes/ch35-1-0.svg",
+   "alt": "Earth-616: The Convergence"
+  },
+  {
+   "start": "1-6",
+   "src": "images/scenes/ch35-1-6.svg",
+   "alt": "The Convergence"
+  },
+  {
+   "start": "1-7",
+   "src": "images/scenes/ch35-1-7.svg",
+   "alt": "The Invasion of Asgard"
+  },
+  {
+   "start": "1-14",
+   "src": "images/scenes/ch35-1-14.svg",
+   "alt": "The Crown"
+  },
+  {
+   "start": "1-20",
+   "src": "images/scenes/ch35-1-20.svg",
+   "alt": "The Convergence"
+  },
+  {
+   "start": "1-22",
+   "src": "images/scenes/ch35-1-22.svg",
+   "alt": "Seagate Penitentiary"
+  }
+ ],
+ "what-if-howard-the-duck-got-hitched": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/what-if-howard-the-duck-got-hitched-0-0.svg",
+   "alt": "The Wedding"
+  },
+  {
+   "start": "0-7",
+   "src": "images/scenes/what-if-howard-the-duck-got-hitched-0-7.svg",
+   "alt": "What If... Howard the Duck Got Hitched?"
+  },
+  {
+   "start": "0-10",
+   "src": "images/scenes/what-if-howard-the-duck-got-hitched-0-10.svg",
+   "alt": "Byrdie"
+  }
+ ],
+ "chapter-36-project-insight": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/ch36-0-0.svg",
+   "alt": "The Triskelion"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/ch36-0-6.svg",
+   "alt": "Project Insight"
+  },
+  {
+   "start": "0-8",
+   "src": "images/scenes/ch36-0-8.svg",
+   "alt": "Camp Lehigh"
+  },
+  {
+   "start": "0-15",
+   "src": "images/scenes/ch36-0-15.svg",
+   "alt": "Project Insight"
+  },
+  {
+   "start": "0-18",
+   "src": "images/scenes/ch36-0-18.svg",
+   "alt": "The Final Deck"
+  }
+ ],
+ "chapter-37-guardians-of-the-galaxy": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/ch37-0-0.svg",
+   "alt": "The Orb"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/ch37-0-6.svg",
+   "alt": "Guardians of the Galaxy"
+  },
+  {
+   "start": "0-7",
+   "src": "images/scenes/ch37-0-7.svg",
+   "alt": "Drax"
+  },
+  {
+   "start": "0-13",
+   "src": "images/scenes/ch37-0-13.svg",
+   "alt": "Guardians of the Galaxy"
+  },
+  {
+   "start": "0-14",
+   "src": "images/scenes/ch37-0-14.svg",
+   "alt": "Losers"
+  },
+  {
+   "start": "0-20",
+   "src": "images/scenes/ch37-0-20.svg",
+   "alt": "Guardians of the Galaxy"
+  },
+  {
+   "start": "0-22",
+   "src": "images/scenes/ch37-0-22.svg",
+   "alt": "We Are Groot"
+  },
+  {
+   "start": "0-28",
+   "src": "images/scenes/ch37-0-28.svg",
+   "alt": "Guardians of the Galaxy"
+  },
+  {
+   "start": "0-29",
+   "src": "images/scenes/ch37-0-29.svg",
+   "alt": "Dance-Off"
+  },
+  {
+   "start": "0-35",
+   "src": "images/scenes/ch37-0-35.svg",
+   "alt": "Half-Human"
+  },
+  {
+   "start": "0-41",
+   "src": "images/scenes/ch37-0-41.svg",
+   "alt": "Guardians of the Galaxy"
+  },
+  {
+   "start": "0-44",
+   "src": "images/scenes/ch37-0-44.svg",
+   "alt": "Yondu"
+  },
+  {
+   "start": "0-50",
+   "src": "images/scenes/ch37-0-50.svg",
+   "alt": "Guardians of the Galaxy"
+  },
+  {
+   "start": "0-51",
+   "src": "images/scenes/ch37-0-51.svg",
+   "alt": "Ego's Offer"
+  },
+  {
+   "start": "0-57",
+   "src": "images/scenes/ch37-0-57.svg",
+   "alt": "Guardians of the Galaxy"
+  },
+  {
+   "start": "0-58",
+   "src": "images/scenes/ch37-0-58.svg",
+   "alt": "The Core"
+  }
+ ],
+ "what-if-t-challa-became-a-star-lord": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/what-if-t-challa-became-a-star-lord-0-0.svg",
+   "alt": "Wakanda, 1988"
+  },
+  {
+   "start": "0-4",
+   "src": "images/scenes/what-if-t-challa-became-a-star-lord-0-4.svg",
+   "alt": "Star-Lord"
+  },
+  {
+   "start": "0-9",
+   "src": "images/scenes/what-if-t-challa-became-a-star-lord-0-9.svg",
+   "alt": "The Embers of Genesis"
+  },
+  {
+   "start": "0-15",
+   "src": "images/scenes/what-if-t-challa-became-a-star-lord-0-15.svg",
+   "alt": "The Collector"
+  }
+ ],
+ "chapter-38-vigilantes": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/ch38-0-0.svg",
+   "alt": "After S.H.I.E.L.D."
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/ch38-0-6.svg",
+   "alt": "Vigilantes"
+  },
+  {
+   "start": "0-7",
+   "src": "images/scenes/ch38-0-7.svg",
+   "alt": "What Was Left"
+  },
+  {
+   "start": "0-11",
+   "src": "images/scenes/ch38-0-11.svg",
+   "alt": "The Scepter"
+  },
+  {
+   "start": "0-15",
+   "src": "images/scenes/ch38-0-15.svg",
+   "alt": "Strucker's Fortress"
+  },
+  {
+   "start": "1-0",
+   "src": "images/scenes/ch38-1-0.svg",
+   "alt": "Earth-120703: Two Years Later"
+  },
+  {
+   "start": "1-6",
+   "src": "images/scenes/ch38-1-6.svg",
+   "alt": "Vigilantes"
+  },
+  {
+   "start": "1-7",
+   "src": "images/scenes/ch38-1-7.svg",
+   "alt": "Harry"
+  },
+  {
+   "start": "1-14",
+   "src": "images/scenes/ch38-1-14.svg",
+   "alt": "Vigilantes"
+  },
+  {
+   "start": "1-15",
+   "src": "images/scenes/ch38-1-15.svg",
+   "alt": "Max Dillon"
+  },
+  {
+   "start": "1-21",
+   "src": "images/scenes/ch38-1-21.svg",
+   "alt": "Vigilantes"
+  },
+  {
+   "start": "1-23",
+   "src": "images/scenes/ch38-1-23.svg",
+   "alt": "After the Funeral"
+  },
+  {
+   "start": "2-0",
+   "src": "images/scenes/ch38-2-0.svg",
+   "alt": "Vigilantes"
+  },
+  {
+   "start": "2-5",
+   "src": "images/scenes/ch38-2-5.svg",
+   "alt": "The Rider"
+  },
+  {
+   "start": "2-11",
+   "src": "images/scenes/ch38-2-11.svg",
+   "alt": "Vigilantes"
+  },
+  {
+   "start": "3-0",
+   "src": "images/scenes/ch38-3-0.svg",
+   "alt": "Earth-616: Hell's Kitchen, 2015"
+  },
+  {
+   "start": "3-6",
+   "src": "images/scenes/ch38-3-6.svg",
+   "alt": "Vigilantes"
+  },
+  {
+   "start": "3-7",
+   "src": "images/scenes/ch38-3-7.svg",
+   "alt": "The Russians"
+  },
+  {
+   "start": "3-13",
+   "src": "images/scenes/ch38-3-13.svg",
+   "alt": "Vigilantes"
+  },
+  {
+   "start": "3-14",
+   "src": "images/scenes/ch38-3-14.svg",
+   "alt": "The Bombs"
+  },
+  {
+   "start": "3-20",
+   "src": "images/scenes/ch38-3-20.svg",
+   "alt": "Vigilantes"
+  },
+  {
+   "start": "3-24",
+   "src": "images/scenes/ch38-3-24.svg",
+   "alt": "Vanessa"
+  },
+  {
+   "start": "3-30",
+   "src": "images/scenes/ch38-3-30.svg",
+   "alt": "Vigilantes"
+  },
+  {
+   "start": "3-34",
+   "src": "images/scenes/ch38-3-34.svg",
+   "alt": "Hope Shlottman"
+  },
+  {
+   "start": "3-40",
+   "src": "images/scenes/ch38-3-40.svg",
+   "alt": "Vigilantes"
+  },
+  {
+   "start": "3-41",
+   "src": "images/scenes/ch38-3-41.svg",
+   "alt": "Will Simpson"
+  },
+  {
+   "start": "3-47",
+   "src": "images/scenes/ch38-3-47.svg",
+   "alt": "Vigilantes"
+  },
+  {
+   "start": "3-48",
+   "src": "images/scenes/ch38-3-48.svg",
+   "alt": "The Red Pills"
+  },
+  {
+   "start": "3-54",
+   "src": "images/scenes/ch38-3-54.svg",
+   "alt": "Vigilantes"
+  }
+ ],
+ "chapter-39-age-of-ultron": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/ch39-0-0.svg",
+   "alt": "Coulson's Team"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/ch39-0-6.svg",
+   "alt": "Age of Ultron"
+  },
+  {
+   "start": "0-7",
+   "src": "images/scenes/ch39-0-7.svg",
+   "alt": "The Carvings"
+  },
+  {
+   "start": "0-13",
+   "src": "images/scenes/ch39-0-13.svg",
+   "alt": "Age of Ultron"
+  },
+  {
+   "start": "0-14",
+   "src": "images/scenes/ch39-0-14.svg",
+   "alt": "The Buried City"
+  },
+  {
+   "start": "0-20",
+   "src": "images/scenes/ch39-0-20.svg",
+   "alt": "Skye's Power"
+  },
+  {
+   "start": "0-24",
+   "src": "images/scenes/ch39-0-24.svg",
+   "alt": "Afterlife"
+  },
+  {
+   "start": "0-31",
+   "src": "images/scenes/ch39-0-31.svg",
+   "alt": "Age of Ultron"
+  },
+  {
+   "start": "0-32",
+   "src": "images/scenes/ch39-0-32.svg",
+   "alt": "Wanda and Tony"
+  },
+  {
+   "start": "0-38",
+   "src": "images/scenes/ch39-0-38.svg",
+   "alt": "Age of Ultron"
+  },
+  {
+   "start": "0-39",
+   "src": "images/scenes/ch39-0-39.svg",
+   "alt": "The Church in Sokovia"
+  },
+  {
+   "start": "0-46",
+   "src": "images/scenes/ch39-0-46.svg",
+   "alt": "Age of Ultron"
+  },
+  {
+   "start": "0-49",
+   "src": "images/scenes/ch39-0-49.svg",
+   "alt": "J.A.R.V.I.S."
+  },
+  {
+   "start": "0-55",
+   "src": "images/scenes/ch39-0-55.svg",
+   "alt": "Age of Ultron"
+  },
+  {
+   "start": "0-56",
+   "src": "images/scenes/ch39-0-56.svg",
+   "alt": "Pietro"
+  }
+ ],
+ "what-if-ultron-won": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/what-if-ultron-won-0-0.svg",
+   "alt": "The Perfect Body"
+  },
+  {
+   "start": "0-7",
+   "src": "images/scenes/what-if-ultron-won-0-7.svg",
+   "alt": "What If... Ultron Won?"
+  },
+  {
+   "start": "0-8",
+   "src": "images/scenes/what-if-ultron-won-0-8.svg",
+   "alt": "Ultron's Universe"
+  },
+  {
+   "start": "0-14",
+   "src": "images/scenes/what-if-ultron-won-0-14.svg",
+   "alt": "Siberia"
+  }
+ ],
+ "chapter-40-size-doesn-t-matter": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/ch40-0-0.svg",
+   "alt": "Summer 2015"
+  },
+  {
+   "start": "1-0",
+   "src": "images/scenes/ch40-1-0.svg",
+   "alt": "Size Doesn’t Matter"
+  },
+  {
+   "start": "1-5",
+   "src": "images/scenes/ch40-1-5.svg",
+   "alt": "Afterlife"
+  },
+  {
+   "start": "1-11",
+   "src": "images/scenes/ch40-1-11.svg",
+   "alt": "Size Doesn’t Matter"
+  },
+  {
+   "start": "1-13",
+   "src": "images/scenes/ch40-1-13.svg",
+   "alt": "Jiaying"
+  },
+  {
+   "start": "1-18",
+   "src": "images/scenes/ch40-1-18.svg",
+   "alt": "The Iliad"
+  },
+  {
+   "start": "1-24",
+   "src": "images/scenes/ch40-1-24.svg",
+   "alt": "Size Doesn’t Matter"
+  },
+  {
+   "start": "1-27",
+   "src": "images/scenes/ch40-1-27.svg",
+   "alt": "The Seabed"
+  },
+  {
+   "start": "2-0",
+   "src": "images/scenes/ch40-2-0.svg",
+   "alt": "Size Doesn’t Matter"
+  },
+  {
+   "start": "2-3",
+   "src": "images/scenes/ch40-2-3.svg",
+   "alt": "Scott Lang"
+  },
+  {
+   "start": "2-9",
+   "src": "images/scenes/ch40-2-9.svg",
+   "alt": "Size Doesn’t Matter"
+  }
+ ],
+ "chapter-41-the-defenders": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/ch41-0-0.svg",
+   "alt": "After Fisk"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/ch41-0-6.svg",
+   "alt": "The Defenders"
+  },
+  {
+   "start": "0-9",
+   "src": "images/scenes/ch41-0-9.svg",
+   "alt": "The Trial of Frank Castle"
+  },
+  {
+   "start": "0-15",
+   "src": "images/scenes/ch41-0-15.svg",
+   "alt": "The Defenders"
+  },
+  {
+   "start": "0-16",
+   "src": "images/scenes/ch41-0-16.svg",
+   "alt": "The Man Behind the Carousel"
+  },
+  {
+   "start": "0-23",
+   "src": "images/scenes/ch41-0-23.svg",
+   "alt": "The Defenders"
+  },
+  {
+   "start": "0-24",
+   "src": "images/scenes/ch41-0-24.svg",
+   "alt": "Harlem"
+  },
+  {
+   "start": "0-30",
+   "src": "images/scenes/ch41-0-30.svg",
+   "alt": "The Defenders"
+  },
+  {
+   "start": "0-31",
+   "src": "images/scenes/ch41-0-31.svg",
+   "alt": "Claire Temple"
+  },
+  {
+   "start": "0-37",
+   "src": "images/scenes/ch41-0-37.svg",
+   "alt": "The Defenders"
+  },
+  {
+   "start": "0-38",
+   "src": "images/scenes/ch41-0-38.svg",
+   "alt": "Harlem's Paradise"
+  },
+  {
+   "start": "0-44",
+   "src": "images/scenes/ch41-0-44.svg",
+   "alt": "The Defenders"
+  },
+  {
+   "start": "0-46",
+   "src": "images/scenes/ch41-0-46.svg",
+   "alt": "A Barefoot Young Man"
+  },
+  {
+   "start": "0-52",
+   "src": "images/scenes/ch41-0-52.svg",
+   "alt": "The Defenders"
+  },
+  {
+   "start": "0-53",
+   "src": "images/scenes/ch41-0-53.svg",
+   "alt": "Chinatown"
+  },
+  {
+   "start": "0-59",
+   "src": "images/scenes/ch41-0-59.svg",
+   "alt": "The Defenders"
+  },
+  {
+   "start": "0-61",
+   "src": "images/scenes/ch41-0-61.svg",
+   "alt": "Joy Meachum"
+  },
+  {
+   "start": "0-67",
+   "src": "images/scenes/ch41-0-67.svg",
+   "alt": "The Defenders"
+  },
+  {
+   "start": "0-68",
+   "src": "images/scenes/ch41-0-68.svg",
+   "alt": "John Raymond"
+  },
+  {
+   "start": "0-74",
+   "src": "images/scenes/ch41-0-74.svg",
+   "alt": "The Defenders"
+  },
+  {
+   "start": "0-75",
+   "src": "images/scenes/ch41-0-75.svg",
+   "alt": "The Hand"
+  },
+  {
+   "start": "1-0",
+   "src": "images/scenes/ch41-1-0.svg",
+   "alt": "Earth-616 S"
+  },
+  {
+   "start": "1-5",
+   "src": "images/scenes/ch41-1-5.svg",
+   "alt": "Hive"
+  },
+  {
+   "start": "1-11",
+   "src": "images/scenes/ch41-1-11.svg",
+   "alt": "The Defenders"
+  }
+ ],
+ "chapter-42-civil-war": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/ch42-0-0.svg",
+   "alt": "The New Avengers"
+  },
+  {
+   "start": "1-0",
+   "src": "images/scenes/ch42-1-0.svg",
+   "alt": "Earth-616 S: The Accords"
+  },
+  {
+   "start": "1-6",
+   "src": "images/scenes/ch42-1-6.svg",
+   "alt": "Civil War"
+  },
+  {
+   "start": "1-7",
+   "src": "images/scenes/ch42-1-7.svg",
+   "alt": "Daisy's Vision"
+  },
+  {
+   "start": "1-14",
+   "src": "images/scenes/ch42-1-14.svg",
+   "alt": "Civil War"
+  },
+  {
+   "start": "2-0",
+   "src": "images/scenes/ch42-2-0.svg",
+   "alt": "One Document"
+  },
+  {
+   "start": "2-6",
+   "src": "images/scenes/ch42-2-6.svg",
+   "alt": "Civil War"
+  },
+  {
+   "start": "2-7",
+   "src": "images/scenes/ch42-2-7.svg",
+   "alt": "Zemo"
+  },
+  {
+   "start": "2-14",
+   "src": "images/scenes/ch42-2-14.svg",
+   "alt": "Civil War"
+  },
+  {
+   "start": "2-18",
+   "src": "images/scenes/ch42-2-18.svg",
+   "alt": "The Evidence"
+  },
+  {
+   "start": "2-24",
+   "src": "images/scenes/ch42-2-24.svg",
+   "alt": "Civil War"
+  }
+ ],
+ "chapter-43-after-the-war": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/ch43-0-0.svg",
+   "alt": "Natasha on the Run"
+  },
+  {
+   "start": "0-7",
+   "src": "images/scenes/ch43-0-7.svg",
+   "alt": "After the War"
+  },
+  {
+   "start": "0-8",
+   "src": "images/scenes/ch43-0-8.svg",
+   "alt": "The Family Together"
+  },
+  {
+   "start": "0-13",
+   "src": "images/scenes/ch43-0-13.svg",
+   "alt": "The Red Room Falls"
+  }
+ ],
+ "chapter-44-the-little-guys": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/ch44-0-0.svg",
+   "alt": "Earth-10005 B, 2016"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/ch44-0-6.svg",
+   "alt": "The Little Guys"
+  },
+  {
+   "start": "0-7",
+   "src": "images/scenes/ch44-0-7.svg",
+   "alt": "Wade's Healing Factor"
+  },
+  {
+   "start": "1-0",
+   "src": "images/scenes/ch44-1-0.svg",
+   "alt": "Earth-616: Peter Parker, 2016"
+  },
+  {
+   "start": "1-5",
+   "src": "images/scenes/ch44-1-5.svg",
+   "alt": "The Vulture"
+  },
+  {
+   "start": "1-11",
+   "src": "images/scenes/ch44-1-11.svg",
+   "alt": "The Little Guys"
+  },
+  {
+   "start": "1-15",
+   "src": "images/scenes/ch44-1-15.svg",
+   "alt": "The Avengers Facility"
+  },
+  {
+   "start": "1-20",
+   "src": "images/scenes/ch44-1-20.svg",
+   "alt": "Micro"
+  },
+  {
+   "start": "1-27",
+   "src": "images/scenes/ch44-1-27.svg",
+   "alt": "The Little Guys"
+  },
+  {
+   "start": "1-28",
+   "src": "images/scenes/ch44-1-28.svg",
+   "alt": "The Video"
+  },
+  {
+   "start": "1-34",
+   "src": "images/scenes/ch44-1-34.svg",
+   "alt": "The Little Guys"
+  },
+  {
+   "start": "1-35",
+   "src": "images/scenes/ch44-1-35.svg",
+   "alt": "Lewis Wilson"
+  },
+  {
+   "start": "1-41",
+   "src": "images/scenes/ch44-1-41.svg",
+   "alt": "The Little Guys"
+  }
+ ],
+ "chapter-45-the-sorcerer-supreme": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/ch45-0-0.svg",
+   "alt": "Earth-616 S: Autumn 2016"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/ch45-0-6.svg",
+   "alt": "The Sorcerer Supreme"
+  },
+  {
+   "start": "0-7",
+   "src": "images/scenes/ch45-0-7.svg",
+   "alt": "The Rider"
+  },
+  {
+   "start": "0-12",
+   "src": "images/scenes/ch45-0-12.svg",
+   "alt": "Momentum"
+  },
+  {
+   "start": "0-16",
+   "src": "images/scenes/ch45-0-16.svg",
+   "alt": "Lucy"
+  },
+  {
+   "start": "0-22",
+   "src": "images/scenes/ch45-0-22.svg",
+   "alt": "The Sorcerer Supreme"
+  },
+  {
+   "start": "0-23",
+   "src": "images/scenes/ch45-0-23.svg",
+   "alt": "Radcliffe and the Darkhold"
+  },
+  {
+   "start": "0-30",
+   "src": "images/scenes/ch45-0-30.svg",
+   "alt": "The Sorcerer Supreme"
+  },
+  {
+   "start": "0-31",
+   "src": "images/scenes/ch45-0-31.svg",
+   "alt": "Ivanov"
+  },
+  {
+   "start": "0-37",
+   "src": "images/scenes/ch45-0-37.svg",
+   "alt": "The Sorcerer Supreme"
+  },
+  {
+   "start": "0-38",
+   "src": "images/scenes/ch45-0-38.svg",
+   "alt": "Inside Hydra"
+  },
+  {
+   "start": "0-42",
+   "src": "images/scenes/ch45-0-42.svg",
+   "alt": "AIDA"
+  },
+  {
+   "start": "0-48",
+   "src": "images/scenes/ch45-0-48.svg",
+   "alt": "The Sorcerer Supreme"
+  },
+  {
+   "start": "0-49",
+   "src": "images/scenes/ch45-0-49.svg",
+   "alt": "The Inquiry"
+  },
+  {
+   "start": "1-0",
+   "src": "images/scenes/ch45-1-0.svg",
+   "alt": "Earth-616: Stephen Strange, 2017"
+  },
+  {
+   "start": "1-4",
+   "src": "images/scenes/ch45-1-4.svg",
+   "alt": "Kamar-Taj"
+  },
+  {
+   "start": "1-9",
+   "src": "images/scenes/ch45-1-9.svg",
+   "alt": "The Zealot"
+  },
+  {
+   "start": "1-13",
+   "src": "images/scenes/ch45-1-13.svg",
+   "alt": "Hong Kong"
+  },
+  {
+   "start": "1-19",
+   "src": "images/scenes/ch45-1-19.svg",
+   "alt": "The Eye"
+  }
+ ],
+ "what-if-doctor-strange-lost-his-heart-instead-of-his-hands": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/what-if-doctor-strange-lost-his-heart-instead-of-his-hands-0-0.svg",
+   "alt": "Losing His Heart"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/what-if-doctor-strange-lost-his-heart-instead-of-his-hands-0-6.svg",
+   "alt": "What If... Doctor Strange Lost His Heart Instead of His Hands?"
+  },
+  {
+   "start": "0-8",
+   "src": "images/scenes/what-if-doctor-strange-lost-his-heart-instead-of-his-hands-0-8.svg",
+   "alt": "The Absolute Point"
+  },
+  {
+   "start": "0-12",
+   "src": "images/scenes/what-if-doctor-strange-lost-his-heart-instead-of-his-hands-0-12.svg",
+   "alt": "Centuries Alone"
+  },
+  {
+   "start": "0-19",
+   "src": "images/scenes/what-if-doctor-strange-lost-his-heart-instead-of-his-hands-0-19.svg",
+   "alt": "What If... Doctor Strange Lost His Heart Instead of His Hands?"
+  }
+ ],
+ "what-if-the-watcher-broke-his-oath": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/what-if-the-watcher-broke-his-oath-0-0.svg",
+   "alt": "The Watcher"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/what-if-the-watcher-broke-his-oath-0-6.svg",
+   "alt": "What If... the Watcher Broke His Oath?"
+  },
+  {
+   "start": "0-7",
+   "src": "images/scenes/what-if-the-watcher-broke-his-oath-0-7.svg",
+   "alt": "Shopping for Heroes"
+  },
+  {
+   "start": "0-14",
+   "src": "images/scenes/what-if-the-watcher-broke-his-oath-0-14.svg",
+   "alt": "What If... the Watcher Broke His Oath?"
+  },
+  {
+   "start": "0-15",
+   "src": "images/scenes/what-if-the-watcher-broke-his-oath-0-15.svg",
+   "alt": "The Guardians of the Multiverse"
+  },
+  {
+   "start": "0-21",
+   "src": "images/scenes/what-if-the-watcher-broke-his-oath-0-21.svg",
+   "alt": "Ultron Arrives"
+  },
+  {
+   "start": "0-28",
+   "src": "images/scenes/what-if-the-watcher-broke-his-oath-0-28.svg",
+   "alt": "What If... the Watcher Broke His Oath?"
+  },
+  {
+   "start": "0-29",
+   "src": "images/scenes/what-if-the-watcher-broke-his-oath-0-29.svg",
+   "alt": "Going Home"
+  }
+ ],
+ "chapter-46-a-second-earth": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/ch46-0-0.svg",
+   "alt": "Earth-616 S: Attilan"
+  },
+  {
+   "start": "0-5",
+   "src": "images/scenes/ch46-0-5.svg",
+   "alt": "Maximus"
+  },
+  {
+   "start": "0-11",
+   "src": "images/scenes/ch46-0-11.svg",
+   "alt": "A Second Earth"
+  },
+  {
+   "start": "0-12",
+   "src": "images/scenes/ch46-0-12.svg",
+   "alt": "Medusa"
+  },
+  {
+   "start": "0-18",
+   "src": "images/scenes/ch46-0-18.svg",
+   "alt": "A Second Earth"
+  },
+  {
+   "start": "0-19",
+   "src": "images/scenes/ch46-0-19.svg",
+   "alt": "Triton"
+  },
+  {
+   "start": "0-25",
+   "src": "images/scenes/ch46-0-25.svg",
+   "alt": "A Second Earth"
+  },
+  {
+   "start": "0-26",
+   "src": "images/scenes/ch46-0-26.svg",
+   "alt": "Leaving the Moon"
+  },
+  {
+   "start": "0-32",
+   "src": "images/scenes/ch46-0-32.svg",
+   "alt": "Los Angeles"
+  },
+  {
+   "start": "0-38",
+   "src": "images/scenes/ch46-0-38.svg",
+   "alt": "A Second Earth"
+  },
+  {
+   "start": "0-41",
+   "src": "images/scenes/ch46-0-41.svg",
+   "alt": "Destiny"
+  },
+  {
+   "start": "0-47",
+   "src": "images/scenes/ch46-0-47.svg",
+   "alt": "A Second Earth"
+  },
+  {
+   "start": "0-48",
+   "src": "images/scenes/ch46-0-48.svg",
+   "alt": "Jonah"
+  },
+  {
+   "start": "0-52",
+   "src": "images/scenes/ch46-0-52.svg",
+   "alt": "New Orleans"
+  },
+  {
+   "start": "0-58",
+   "src": "images/scenes/ch46-0-58.svg",
+   "alt": "A Second Earth"
+  },
+  {
+   "start": "0-59",
+   "src": "images/scenes/ch46-0-59.svg",
+   "alt": "Shared Dreams"
+  },
+  {
+   "start": "0-65",
+   "src": "images/scenes/ch46-0-65.svg",
+   "alt": "A Second Earth"
+  },
+  {
+   "start": "0-66",
+   "src": "images/scenes/ch46-0-66.svg",
+   "alt": "The Memorial"
+  },
+  {
+   "start": "1-0",
+   "src": "images/scenes/ch46-1-0.svg",
+   "alt": "Earth-10005 B: The Tornado"
+  },
+  {
+   "start": "1-6",
+   "src": "images/scenes/ch46-1-6.svg",
+   "alt": "A Second Earth"
+  },
+  {
+   "start": "1-7",
+   "src": "images/scenes/ch46-1-7.svg",
+   "alt": "Dani"
+  },
+  {
+   "start": "1-13",
+   "src": "images/scenes/ch46-1-13.svg",
+   "alt": "A Second Earth"
+  },
+  {
+   "start": "2-0",
+   "src": "images/scenes/ch46-2-0.svg",
+   "alt": "Earth-10005: The X-Men Are Gone"
+  },
+  {
+   "start": "2-6",
+   "src": "images/scenes/ch46-2-6.svg",
+   "alt": "A Second Earth"
+  },
+  {
+   "start": "2-7",
+   "src": "images/scenes/ch46-2-7.svg",
+   "alt": "The Mutant Underground"
+  },
+  {
+   "start": "2-13",
+   "src": "images/scenes/ch46-2-13.svg",
+   "alt": "A Second Earth"
+  },
+  {
+   "start": "2-16",
+   "src": "images/scenes/ch46-2-16.svg",
+   "alt": "The Trask Facility"
+  },
+  {
+   "start": "2-22",
+   "src": "images/scenes/ch46-2-22.svg",
+   "alt": "Six Months Later"
+  },
+  {
+   "start": "2-28",
+   "src": "images/scenes/ch46-2-28.svg",
+   "alt": "A Second Earth"
+  },
+  {
+   "start": "2-29",
+   "src": "images/scenes/ch46-2-29.svg",
+   "alt": "Lorna"
+  },
+  {
+   "start": "2-35",
+   "src": "images/scenes/ch46-2-35.svg",
+   "alt": "A Second Earth"
+  }
+ ],
+ "chapter-47-ragnarok": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/ch47-0-0.svg",
+   "alt": "King T'Challa"
+  },
+  {
+   "start": "0-5",
+   "src": "images/scenes/ch47-0-5.svg",
+   "alt": "The Ancestral Plane"
+  },
+  {
+   "start": "0-11",
+   "src": "images/scenes/ch47-0-11.svg",
+   "alt": "Ragnarok"
+  },
+  {
+   "start": "0-13",
+   "src": "images/scenes/ch47-0-13.svg",
+   "alt": "Oakland, 1992"
+  },
+  {
+   "start": "0-19",
+   "src": "images/scenes/ch47-0-19.svg",
+   "alt": "Ragnarok"
+  },
+  {
+   "start": "0-20",
+   "src": "images/scenes/ch47-0-20.svg",
+   "alt": "The Challenge"
+  },
+  {
+   "start": "0-27",
+   "src": "images/scenes/ch47-0-27.svg",
+   "alt": "Ragnarok"
+  },
+  {
+   "start": "0-30",
+   "src": "images/scenes/ch47-0-30.svg",
+   "alt": "Jeri Hogarth"
+  },
+  {
+   "start": "0-34",
+   "src": "images/scenes/ch47-0-34.svg",
+   "alt": "Alisa Jones"
+  },
+  {
+   "start": "0-40",
+   "src": "images/scenes/ch47-0-40.svg",
+   "alt": "Ragnarok"
+  },
+  {
+   "start": "0-41",
+   "src": "images/scenes/ch47-0-41.svg",
+   "alt": "Jessica and Trish"
+  },
+  {
+   "start": "0-47",
+   "src": "images/scenes/ch47-0-47.svg",
+   "alt": "Ragnarok"
+  },
+  {
+   "start": "0-48",
+   "src": "images/scenes/ch47-0-48.svg",
+   "alt": "Comanche"
+  },
+  {
+   "start": "0-54",
+   "src": "images/scenes/ch47-0-54.svg",
+   "alt": "Harlem's Paradise"
+  },
+  {
+   "start": "0-60",
+   "src": "images/scenes/ch47-0-60.svg",
+   "alt": "Ragnarok"
+  },
+  {
+   "start": "0-61",
+   "src": "images/scenes/ch47-0-61.svg",
+   "alt": "Danny and Colleen"
+  },
+  {
+   "start": "0-67",
+   "src": "images/scenes/ch47-0-67.svg",
+   "alt": "Ragnarok"
+  },
+  {
+   "start": "0-69",
+   "src": "images/scenes/ch47-0-69.svg",
+   "alt": "Fisk Goes Free"
+  },
+  {
+   "start": "0-74",
+   "src": "images/scenes/ch47-0-74.svg",
+   "alt": "Sister Maggie"
+  },
+  {
+   "start": "1-0",
+   "src": "images/scenes/ch47-1-0.svg",
+   "alt": "Earth-10005 B, 2018"
+  },
+  {
+   "start": "1-5",
+   "src": "images/scenes/ch47-1-5.svg",
+   "alt": "Cable"
+  },
+  {
+   "start": "1-11",
+   "src": "images/scenes/ch47-1-11.svg",
+   "alt": "Ragnarok"
+  },
+  {
+   "start": "2-0",
+   "src": "images/scenes/ch47-2-0.svg",
+   "alt": "Another Branch"
+  },
+  {
+   "start": "3-0",
+   "src": "images/scenes/ch47-3-0.svg",
+   "alt": "Earth-616: The Interview"
+  },
+  {
+   "start": "3-5",
+   "src": "images/scenes/ch47-3-5.svg",
+   "alt": "Muspelheim"
+  },
+  {
+   "start": "3-11",
+   "src": "images/scenes/ch47-3-11.svg",
+   "alt": "Ragnarok"
+  },
+  {
+   "start": "3-12",
+   "src": "images/scenes/ch47-3-12.svg",
+   "alt": "Odin"
+  },
+  {
+   "start": "3-18",
+   "src": "images/scenes/ch47-3-18.svg",
+   "alt": "Ragnarok"
+  },
+  {
+   "start": "3-19",
+   "src": "images/scenes/ch47-3-19.svg",
+   "alt": "Scrapper 142"
+  },
+  {
+   "start": "3-25",
+   "src": "images/scenes/ch47-3-25.svg",
+   "alt": "Ragnarok"
+  },
+  {
+   "start": "3-26",
+   "src": "images/scenes/ch47-3-26.svg",
+   "alt": "Korg's Revolution"
+  },
+  {
+   "start": "3-32",
+   "src": "images/scenes/ch47-3-32.svg",
+   "alt": "Ragnarok"
+  },
+  {
+   "start": "3-33",
+   "src": "images/scenes/ch47-3-33.svg",
+   "alt": "The Throne"
+  },
+  {
+   "start": "4-0",
+   "src": "images/scenes/ch47-4-0.svg",
+   "alt": "Deadpool Again"
+  }
+ ],
+ "chapter-48-trouble-before-a-storm": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/ch48-0-0.svg",
+   "alt": "Earth-688: Malaysia"
+  },
+  {
+   "start": "0-4",
+   "src": "images/scenes/ch48-0-4.svg",
+   "alt": "Eddie Brock"
+  },
+  {
+   "start": "0-11",
+   "src": "images/scenes/ch48-0-11.svg",
+   "alt": "Trouble Before a Storm"
+  },
+  {
+   "start": "0-14",
+   "src": "images/scenes/ch48-0-14.svg",
+   "alt": "Riot"
+  },
+  {
+   "start": "1-0",
+   "src": "images/scenes/ch48-1-0.svg",
+   "alt": "Earth-616 S: The Runaways"
+  },
+  {
+   "start": "1-6",
+   "src": "images/scenes/ch48-1-6.svg",
+   "alt": "Pride"
+  },
+  {
+   "start": "1-10",
+   "src": "images/scenes/ch48-1-10.svg",
+   "alt": "Jonah's Book"
+  },
+  {
+   "start": "1-15",
+   "src": "images/scenes/ch48-1-15.svg",
+   "alt": "Inside Victor's Mind"
+  },
+  {
+   "start": "1-21",
+   "src": "images/scenes/ch48-1-21.svg",
+   "alt": "Trouble Before a Storm"
+  },
+  {
+   "start": "1-23",
+   "src": "images/scenes/ch48-1-23.svg",
+   "alt": "The Ship"
+  },
+  {
+   "start": "1-28",
+   "src": "images/scenes/ch48-1-28.svg",
+   "alt": "Alex and Geoffrey"
+  },
+  {
+   "start": "1-34",
+   "src": "images/scenes/ch48-1-34.svg",
+   "alt": "Trouble Before a Storm"
+  },
+  {
+   "start": "1-35",
+   "src": "images/scenes/ch48-1-35.svg",
+   "alt": "AWOL"
+  },
+  {
+   "start": "1-41",
+   "src": "images/scenes/ch48-1-41.svg",
+   "alt": "Trouble Before a Storm"
+  },
+  {
+   "start": "1-42",
+   "src": "images/scenes/ch48-1-42.svg",
+   "alt": "Tandy"
+  },
+  {
+   "start": "1-48",
+   "src": "images/scenes/ch48-1-48.svg",
+   "alt": "Mikayla"
+  },
+  {
+   "start": "1-54",
+   "src": "images/scenes/ch48-1-54.svg",
+   "alt": "Trouble Before a Storm"
+  },
+  {
+   "start": "1-55",
+   "src": "images/scenes/ch48-1-55.svg",
+   "alt": "The Shopping Mall"
+  },
+  {
+   "start": "1-61",
+   "src": "images/scenes/ch48-1-61.svg",
+   "alt": "Trouble Before a Storm"
+  },
+  {
+   "start": "1-62",
+   "src": "images/scenes/ch48-1-62.svg",
+   "alt": "Andre"
+  },
+  {
+   "start": "1-68",
+   "src": "images/scenes/ch48-1-68.svg",
+   "alt": "The Church"
+  },
+  {
+   "start": "1-74",
+   "src": "images/scenes/ch48-1-74.svg",
+   "alt": "Trouble Before a Storm"
+  },
+  {
+   "start": "2-0",
+   "src": "images/scenes/ch48-2-0.svg",
+   "alt": "Earth-616: Frank Castle"
+  },
+  {
+   "start": "2-4",
+   "src": "images/scenes/ch48-2-4.svg",
+   "alt": "The Bar"
+  },
+  {
+   "start": "2-10",
+   "src": "images/scenes/ch48-2-10.svg",
+   "alt": "Trouble Before a Storm"
+  },
+  {
+   "start": "2-11",
+   "src": "images/scenes/ch48-2-11.svg",
+   "alt": "The Girl"
+  },
+  {
+   "start": "2-17",
+   "src": "images/scenes/ch48-2-17.svg",
+   "alt": "Trouble Before a Storm"
+  },
+  {
+   "start": "2-18",
+   "src": "images/scenes/ch48-2-18.svg",
+   "alt": "Billy"
+  },
+  {
+   "start": "2-24",
+   "src": "images/scenes/ch48-2-24.svg",
+   "alt": "Trouble Before a Storm"
+  },
+  {
+   "start": "2-25",
+   "src": "images/scenes/ch48-2-25.svg",
+   "alt": "Pilgrim"
+  },
+  {
+   "start": "2-31",
+   "src": "images/scenes/ch48-2-31.svg",
+   "alt": "Trouble Before a Storm"
+  },
+  {
+   "start": "2-32",
+   "src": "images/scenes/ch48-2-32.svg",
+   "alt": "The Dumpster"
+  },
+  {
+   "start": "2-38",
+   "src": "images/scenes/ch48-2-38.svg",
+   "alt": "Trouble Before a Storm"
+  },
+  {
+   "start": "2-39",
+   "src": "images/scenes/ch48-2-39.svg",
+   "alt": "Hogarth's Illness"
+  },
+  {
+   "start": "2-45",
+   "src": "images/scenes/ch48-2-45.svg",
+   "alt": "Trouble Before a Storm"
+  },
+  {
+   "start": "2-46",
+   "src": "images/scenes/ch48-2-46.svg",
+   "alt": "Sallinger"
+  },
+  {
+   "start": "2-52",
+   "src": "images/scenes/ch48-2-52.svg",
+   "alt": "The Match"
+  },
+  {
+   "start": "2-58",
+   "src": "images/scenes/ch48-2-58.svg",
+   "alt": "Trouble Before a Storm"
+  },
+  {
+   "start": "2-60",
+   "src": "images/scenes/ch48-2-60.svg",
+   "alt": "Luke Visits"
+  },
+  {
+   "start": "2-67",
+   "src": "images/scenes/ch48-2-67.svg",
+   "alt": "Scott's Dream"
+  },
+  {
+   "start": "2-73",
+   "src": "images/scenes/ch48-2-73.svg",
+   "alt": "Trouble Before a Storm"
+  },
+  {
+   "start": "2-74",
+   "src": "images/scenes/ch48-2-74.svg",
+   "alt": "The Bay"
+  },
+  {
+   "start": "2-78",
+   "src": "images/scenes/ch48-2-78.svg",
+   "alt": "Xandar"
+  },
+  {
+   "start": "2-82",
+   "src": "images/scenes/ch48-2-82.svg",
+   "alt": "The Golden Gauntlet"
+  }
+ ],
+ "chapter-49-infinity-war": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/ch49-0-0.svg",
+   "alt": "Spring 2018"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/ch49-0-6.svg",
+   "alt": "Infinity War"
+  },
+  {
+   "start": "0-7",
+   "src": "images/scenes/ch49-0-7.svg",
+   "alt": "Loki and the Tesseract"
+  },
+  {
+   "start": "0-14",
+   "src": "images/scenes/ch49-0-14.svg",
+   "alt": "Infinity War"
+  },
+  {
+   "start": "0-15",
+   "src": "images/scenes/ch49-0-15.svg",
+   "alt": "The Six Stones"
+  },
+  {
+   "start": "0-22",
+   "src": "images/scenes/ch49-0-22.svg",
+   "alt": "The Guardians"
+  },
+  {
+   "start": "0-27",
+   "src": "images/scenes/ch49-0-27.svg",
+   "alt": "Gamora's Promise"
+  },
+  {
+   "start": "0-33",
+   "src": "images/scenes/ch49-0-33.svg",
+   "alt": "Infinity War"
+  },
+  {
+   "start": "0-35",
+   "src": "images/scenes/ch49-0-35.svg",
+   "alt": "Titan"
+  },
+  {
+   "start": "0-41",
+   "src": "images/scenes/ch49-0-41.svg",
+   "alt": "Infinity War"
+  },
+  {
+   "start": "0-43",
+   "src": "images/scenes/ch49-0-43.svg",
+   "alt": "The Avengers Compound"
+  },
+  {
+   "start": "0-49",
+   "src": "images/scenes/ch49-0-49.svg",
+   "alt": "Infinity War"
+  },
+  {
+   "start": "0-52",
+   "src": "images/scenes/ch49-0-52.svg",
+   "alt": "Wakanda"
+  },
+  {
+   "start": "0-58",
+   "src": "images/scenes/ch49-0-58.svg",
+   "alt": "Infinity War"
+  },
+  {
+   "start": "0-62",
+   "src": "images/scenes/ch49-0-62.svg",
+   "alt": "Thanos Arrives"
+  },
+  {
+   "start": "0-68",
+   "src": "images/scenes/ch49-0-68.svg",
+   "alt": "Infinity War"
+  },
+  {
+   "start": "0-71",
+   "src": "images/scenes/ch49-0-71.svg",
+   "alt": "The Gauntlet"
+  },
+  {
+   "start": "0-77",
+   "src": "images/scenes/ch49-0-77.svg",
+   "alt": "Infinity War"
+  },
+  {
+   "start": "0-83",
+   "src": "images/scenes/ch49-0-83.svg",
+   "alt": "Infinity War"
+  }
+ ],
+ "chapter-50-the-agents": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/ch50-0-0.svg",
+   "alt": "The Farm in Missouri"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/ch50-0-6.svg",
+   "alt": "The Agents"
+  },
+  {
+   "start": "0-7",
+   "src": "images/scenes/ch50-0-7.svg",
+   "alt": "Fury's Pager"
+  },
+  {
+   "start": "0-12",
+   "src": "images/scenes/ch50-0-12.svg",
+   "alt": "Finding Thanos"
+  },
+  {
+   "start": "0-18",
+   "src": "images/scenes/ch50-0-18.svg",
+   "alt": "The Agents"
+  },
+  {
+   "start": "0-20",
+   "src": "images/scenes/ch50-0-20.svg",
+   "alt": "The Garden"
+  },
+  {
+   "start": "1-0",
+   "src": "images/scenes/ch50-1-0.svg",
+   "alt": "Earth-616 S: The Space Station"
+  },
+  {
+   "start": "1-6",
+   "src": "images/scenes/ch50-1-6.svg",
+   "alt": "The Agents"
+  },
+  {
+   "start": "1-9",
+   "src": "images/scenes/ch50-1-9.svg",
+   "alt": "Flint"
+  },
+  {
+   "start": "1-15",
+   "src": "images/scenes/ch50-1-15.svg",
+   "alt": "The Agents"
+  },
+  {
+   "start": "1-16",
+   "src": "images/scenes/ch50-1-16.svg",
+   "alt": "The Wedding"
+  },
+  {
+   "start": "1-22",
+   "src": "images/scenes/ch50-1-22.svg",
+   "alt": "The Agents"
+  },
+  {
+   "start": "1-23",
+   "src": "images/scenes/ch50-1-23.svg",
+   "alt": "Chicago"
+  },
+  {
+   "start": "1-30",
+   "src": "images/scenes/ch50-1-30.svg",
+   "alt": "Nico in the Dark"
+  },
+  {
+   "start": "1-36",
+   "src": "images/scenes/ch50-1-36.svg",
+   "alt": "The Agents"
+  },
+  {
+   "start": "1-37",
+   "src": "images/scenes/ch50-1-37.svg",
+   "alt": "The Dark Dimension"
+  },
+  {
+   "start": "1-43",
+   "src": "images/scenes/ch50-1-43.svg",
+   "alt": "2019"
+  },
+  {
+   "start": "1-49",
+   "src": "images/scenes/ch50-1-49.svg",
+   "alt": "The Agents"
+  },
+  {
+   "start": "1-52",
+   "src": "images/scenes/ch50-1-52.svg",
+   "alt": "Izel"
+  },
+  {
+   "start": "1-58",
+   "src": "images/scenes/ch50-1-58.svg",
+   "alt": "The Agents"
+  }
+ ],
+ "what-if-the-avengers-assembled-in-1602": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/what-if-the-avengers-assembled-in-1602-0-0.svg",
+   "alt": "Captain Carter Alone"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/what-if-the-avengers-assembled-in-1602-0-6.svg",
+   "alt": "What If… The Avengers Assembled in 1602?"
+  },
+  {
+   "start": "0-8",
+   "src": "images/scenes/what-if-the-avengers-assembled-in-1602-0-8.svg",
+   "alt": "The King's Council"
+  },
+  {
+   "start": "0-14",
+   "src": "images/scenes/what-if-the-avengers-assembled-in-1602-0-14.svg",
+   "alt": "What If… The Avengers Assembled in 1602?"
+  },
+  {
+   "start": "0-15",
+   "src": "images/scenes/what-if-the-avengers-assembled-in-1602-0-15.svg",
+   "alt": "The Court Session"
+  },
+  {
+   "start": "0-22",
+   "src": "images/scenes/what-if-the-avengers-assembled-in-1602-0-22.svg",
+   "alt": "What If… The Avengers Assembled in 1602?"
+  }
+ ],
+ "chapter-51-messing-with-the-timeline": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/ch51-0-0.svg",
+   "alt": "Earth-1610: Miles Morales"
+  },
+  {
+   "start": "0-5",
+   "src": "images/scenes/ch51-0-5.svg",
+   "alt": "The Next Day"
+  },
+  {
+   "start": "0-10",
+   "src": "images/scenes/ch51-0-10.svg",
+   "alt": "The City Mourns"
+  },
+  {
+   "start": "0-16",
+   "src": "images/scenes/ch51-0-16.svg",
+   "alt": "Messing with the Timeline"
+  },
+  {
+   "start": "0-20",
+   "src": "images/scenes/ch51-0-20.svg",
+   "alt": "Aunt May's House"
+  },
+  {
+   "start": "0-26",
+   "src": "images/scenes/ch51-0-26.svg",
+   "alt": "The Collider"
+  },
+  {
+   "start": "0-30",
+   "src": "images/scenes/ch51-0-30.svg",
+   "alt": "Back at School"
+  },
+  {
+   "start": "1-0",
+   "src": "images/scenes/ch51-1-0.svg",
+   "alt": "Messing with the Timeline"
+  },
+  {
+   "start": "1-6",
+   "src": "images/scenes/ch51-1-6.svg",
+   "alt": "Earth-10005 A: Days of Future Past"
+  },
+  {
+   "start": "1-11",
+   "src": "images/scenes/ch51-1-11.svg",
+   "alt": "Charles and Erik"
+  },
+  {
+   "start": "2-0",
+   "src": "images/scenes/ch51-2-0.svg",
+   "alt": "Earth-10005 B, 2023"
+  }
+ ],
+ "what-if-zombies": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/what-if-zombies-0-0.svg",
+   "alt": "The Quantum Realm"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/what-if-zombies-0-6.svg",
+   "alt": "What If… Zombies?"
+  },
+  {
+   "start": "0-7",
+   "src": "images/scenes/what-if-zombies-0-7.svg",
+   "alt": "Okoye"
+  },
+  {
+   "start": "0-12",
+   "src": "images/scenes/what-if-zombies-0-12.svg",
+   "alt": "The Locked Room"
+  },
+  {
+   "start": "0-18",
+   "src": "images/scenes/what-if-zombies-0-18.svg",
+   "alt": "What If… Zombies?"
+  },
+  {
+   "start": "0-19",
+   "src": "images/scenes/what-if-zombies-0-19.svg",
+   "alt": "The Giant Purple Figure"
+  },
+  {
+   "start": "0-25",
+   "src": "images/scenes/what-if-zombies-0-25.svg",
+   "alt": "What If… Zombies?"
+  }
+ ],
+ "chapter-52-endgame": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/ch52-0-0.svg",
+   "alt": "Five Years Later"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/ch52-0-6.svg",
+   "alt": "Endgame"
+  },
+  {
+   "start": "0-9",
+   "src": "images/scenes/ch52-0-9.svg",
+   "alt": "Scott Returns"
+  },
+  {
+   "start": "0-14",
+   "src": "images/scenes/ch52-0-14.svg",
+   "alt": "The House by the Lake"
+  },
+  {
+   "start": "0-18",
+   "src": "images/scenes/ch52-0-18.svg",
+   "alt": "Where the Stones Were"
+  },
+  {
+   "start": "0-25",
+   "src": "images/scenes/ch52-0-25.svg",
+   "alt": "Endgame"
+  },
+  {
+   "start": "0-29",
+   "src": "images/scenes/ch52-0-29.svg",
+   "alt": "Camp Lehigh, 1970"
+  },
+  {
+   "start": "0-35",
+   "src": "images/scenes/ch52-0-35.svg",
+   "alt": "Endgame"
+  },
+  {
+   "start": "0-37",
+   "src": "images/scenes/ch52-0-37.svg",
+   "alt": "Vormir"
+  },
+  {
+   "start": "0-41",
+   "src": "images/scenes/ch52-0-41.svg",
+   "alt": "Back in 2023"
+  },
+  {
+   "start": "0-47",
+   "src": "images/scenes/ch52-0-47.svg",
+   "alt": "Endgame"
+  },
+  {
+   "start": "0-48",
+   "src": "images/scenes/ch52-0-48.svg",
+   "alt": "Three Against One"
+  },
+  {
+   "start": "0-55",
+   "src": "images/scenes/ch52-0-55.svg",
+   "alt": "Endgame"
+  },
+  {
+   "start": "0-59",
+   "src": "images/scenes/ch52-0-59.svg",
+   "alt": "The Gauntlet"
+  },
+  {
+   "start": "0-66",
+   "src": "images/scenes/ch52-0-66.svg",
+   "alt": "Endgame"
+  },
+  {
+   "start": "0-67",
+   "src": "images/scenes/ch52-0-67.svg",
+   "alt": "Dust"
+  },
+  {
+   "start": "0-73",
+   "src": "images/scenes/ch52-0-73.svg",
+   "alt": "Endgame"
+  },
+  {
+   "start": "0-76",
+   "src": "images/scenes/ch52-0-76.svg",
+   "alt": "Five Seconds"
+  },
+  {
+   "start": "0-82",
+   "src": "images/scenes/ch52-0-82.svg",
+   "alt": "Endgame"
+  }
+ ],
+ "chapter-53-west-view": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/ch53-0-0.svg",
+   "alt": "Westview"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/ch53-0-6.svg",
+   "alt": "West View"
+  },
+  {
+   "start": "0-7",
+   "src": "images/scenes/ch53-0-7.svg",
+   "alt": "Monica Rambeau"
+  },
+  {
+   "start": "0-13",
+   "src": "images/scenes/ch53-0-13.svg",
+   "alt": "West View"
+  },
+  {
+   "start": "0-14",
+   "src": "images/scenes/ch53-0-14.svg",
+   "alt": "Hayward"
+  },
+  {
+   "start": "0-20",
+   "src": "images/scenes/ch53-0-20.svg",
+   "alt": "West View"
+  },
+  {
+   "start": "0-21",
+   "src": "images/scenes/ch53-0-21.svg",
+   "alt": "The Hex Grows"
+  },
+  {
+   "start": "0-26",
+   "src": "images/scenes/ch53-0-26.svg",
+   "alt": "Agnes"
+  },
+  {
+   "start": "0-33",
+   "src": "images/scenes/ch53-0-33.svg",
+   "alt": "West View"
+  },
+  {
+   "start": "0-35",
+   "src": "images/scenes/ch53-0-35.svg",
+   "alt": "Chaos Magic"
+  },
+  {
+   "start": "0-41",
+   "src": "images/scenes/ch53-0-41.svg",
+   "alt": "West View"
+  },
+  {
+   "start": "0-45",
+   "src": "images/scenes/ch53-0-45.svg",
+   "alt": "William"
+  }
+ ],
+ "chapter-54-soldiers": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/ch54-0-0.svg",
+   "alt": "The Shield"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/ch54-0-6.svg",
+   "alt": "Soldiers"
+  },
+  {
+   "start": "0-7",
+   "src": "images/scenes/ch54-0-7.svg",
+   "alt": "Bucky"
+  },
+  {
+   "start": "0-13",
+   "src": "images/scenes/ch54-0-13.svg",
+   "alt": "Soldiers"
+  },
+  {
+   "start": "0-14",
+   "src": "images/scenes/ch54-0-14.svg",
+   "alt": "The Flag Smashers"
+  },
+  {
+   "start": "0-20",
+   "src": "images/scenes/ch54-0-20.svg",
+   "alt": "Soldiers"
+  },
+  {
+   "start": "0-21",
+   "src": "images/scenes/ch54-0-21.svg",
+   "alt": "Madripoor"
+  },
+  {
+   "start": "0-27",
+   "src": "images/scenes/ch54-0-27.svg",
+   "alt": "Soldiers"
+  },
+  {
+   "start": "0-28",
+   "src": "images/scenes/ch54-0-28.svg",
+   "alt": "John Walker"
+  },
+  {
+   "start": "0-34",
+   "src": "images/scenes/ch54-0-34.svg",
+   "alt": "Soldiers"
+  },
+  {
+   "start": "0-35",
+   "src": "images/scenes/ch54-0-35.svg",
+   "alt": "The Prison Van"
+  },
+  {
+   "start": "0-40",
+   "src": "images/scenes/ch54-0-40.svg",
+   "alt": "Shaun"
+  },
+  {
+   "start": "0-46",
+   "src": "images/scenes/ch54-0-46.svg",
+   "alt": "Soldiers"
+  },
+  {
+   "start": "0-47",
+   "src": "images/scenes/ch54-0-47.svg",
+   "alt": "Wenwu"
+  },
+  {
+   "start": "0-53",
+   "src": "images/scenes/ch54-0-53.svg",
+   "alt": "Soldiers"
+  },
+  {
+   "start": "0-55",
+   "src": "images/scenes/ch54-0-55.svg",
+   "alt": "Xialing"
+  },
+  {
+   "start": "0-60",
+   "src": "images/scenes/ch54-0-60.svg",
+   "alt": "Steven and Marc"
+  },
+  {
+   "start": "0-66",
+   "src": "images/scenes/ch54-0-66.svg",
+   "alt": "Soldiers"
+  },
+  {
+   "start": "0-67",
+   "src": "images/scenes/ch54-0-67.svg",
+   "alt": "The Tomb"
+  },
+  {
+   "start": "0-73",
+   "src": "images/scenes/ch54-0-73.svg",
+   "alt": "Soldiers"
+  },
+  {
+   "start": "0-74",
+   "src": "images/scenes/ch54-0-74.svg",
+   "alt": "Layla"
+  }
+ ],
+ "what-if-the-hulk-fought-the-mech-avengers": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/what-if-the-hulk-fought-the-mech-avengers-0-0.svg",
+   "alt": "One Man"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/what-if-the-hulk-fought-the-mech-avengers-0-6.svg",
+   "alt": "What If… The Hulk Fought the Mech Avengers?"
+  },
+  {
+   "start": "0-7",
+   "src": "images/scenes/what-if-the-hulk-fought-the-mech-avengers-0-7.svg",
+   "alt": "A Spike in the North"
+  },
+  {
+   "start": "0-12",
+   "src": "images/scenes/what-if-the-hulk-fought-the-mech-avengers-0-12.svg",
+   "alt": "The Gamma Bomb"
+  }
+ ],
+ "chapter-55-vibranium-war": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/ch55-0-0.svg",
+   "alt": "Parker Robbins"
+  },
+  {
+   "start": "0-5",
+   "src": "images/scenes/ch55-0-5.svg",
+   "alt": "T'Challa"
+  },
+  {
+   "start": "0-11",
+   "src": "images/scenes/ch55-0-11.svg",
+   "alt": "Vibranium War"
+  },
+  {
+   "start": "0-12",
+   "src": "images/scenes/ch55-0-12.svg",
+   "alt": "The River"
+  },
+  {
+   "start": "0-18",
+   "src": "images/scenes/ch55-0-18.svg",
+   "alt": "Vibranium War"
+  },
+  {
+   "start": "0-19",
+   "src": "images/scenes/ch55-0-19.svg",
+   "alt": "Nakia"
+  },
+  {
+   "start": "0-25",
+   "src": "images/scenes/ch55-0-25.svg",
+   "alt": "Vibranium War"
+  },
+  {
+   "start": "0-26",
+   "src": "images/scenes/ch55-0-26.svg",
+   "alt": "Seven Days"
+  },
+  {
+   "start": "0-32",
+   "src": "images/scenes/ch55-0-32.svg",
+   "alt": "Vibranium War"
+  },
+  {
+   "start": "0-33",
+   "src": "images/scenes/ch55-0-33.svg",
+   "alt": "Everett Ross"
+  },
+  {
+   "start": "0-39",
+   "src": "images/scenes/ch55-0-39.svg",
+   "alt": "Vibranium War"
+  },
+  {
+   "start": "0-41",
+   "src": "images/scenes/ch55-0-41.svg",
+   "alt": "Riri"
+  },
+  {
+   "start": "0-47",
+   "src": "images/scenes/ch55-0-47.svg",
+   "alt": "The Hood"
+  },
+  {
+   "start": "0-53",
+   "src": "images/scenes/ch55-0-53.svg",
+   "alt": "Vibranium War"
+  },
+  {
+   "start": "0-54",
+   "src": "images/scenes/ch55-0-54.svg",
+   "alt": "The Cloak"
+  },
+  {
+   "start": "0-60",
+   "src": "images/scenes/ch55-0-60.svg",
+   "alt": "Vibranium War"
+  },
+  {
+   "start": "0-61",
+   "src": "images/scenes/ch55-0-61.svg",
+   "alt": "Stuart"
+  },
+  {
+   "start": "0-65",
+   "src": "images/scenes/ch55-0-65.svg",
+   "alt": "Mephisto"
+  }
+ ],
+ "chapter-56-the-god-butcher": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/ch56-0-0.svg",
+   "alt": "Gorr"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/ch56-0-6.svg",
+   "alt": "The God Butcher"
+  },
+  {
+   "start": "0-10",
+   "src": "images/scenes/ch56-0-10.svg",
+   "alt": "Mighty Thor"
+  },
+  {
+   "start": "0-16",
+   "src": "images/scenes/ch56-0-16.svg",
+   "alt": "The God Butcher"
+  },
+  {
+   "start": "0-17",
+   "src": "images/scenes/ch56-0-17.svg",
+   "alt": "The Goat Boat"
+  },
+  {
+   "start": "0-22",
+   "src": "images/scenes/ch56-0-22.svg",
+   "alt": "The Gate of Eternity"
+  },
+  {
+   "start": "0-28",
+   "src": "images/scenes/ch56-0-28.svg",
+   "alt": "The God Butcher"
+  }
+ ],
+ "chapter-57-the-emergence": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/ch57-0-0.svg",
+   "alt": "Sersi"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/ch57-0-6.svg",
+   "alt": "The Emergence"
+  },
+  {
+   "start": "0-7",
+   "src": "images/scenes/ch57-0-7.svg",
+   "alt": "Kro"
+  },
+  {
+   "start": "0-13",
+   "src": "images/scenes/ch57-0-13.svg",
+   "alt": "The Emergence"
+  },
+  {
+   "start": "0-14",
+   "src": "images/scenes/ch57-0-14.svg",
+   "alt": "The Emergence"
+  },
+  {
+   "start": "0-20",
+   "src": "images/scenes/ch57-0-20.svg",
+   "alt": "The Emergence"
+  },
+  {
+   "start": "0-22",
+   "src": "images/scenes/ch57-0-22.svg",
+   "alt": "Ikaris"
+  },
+  {
+   "start": "0-28",
+   "src": "images/scenes/ch57-0-28.svg",
+   "alt": "The Emergence"
+  }
+ ],
+ "what-if-the-emergence-destroyed-the-earth": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/what-if-the-emergence-destroyed-the-earth-0-0.svg",
+   "alt": "Too Late"
+  },
+  {
+   "start": "0-5",
+   "src": "images/scenes/what-if-the-emergence-destroyed-the-earth-0-5.svg",
+   "alt": "The Alliance"
+  },
+  {
+   "start": "0-11",
+   "src": "images/scenes/what-if-the-emergence-destroyed-the-earth-0-11.svg",
+   "alt": "What If… The Emergence Destroyed the Earth?"
+  }
+ ],
+ "chapter-58-streets": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/ch58-0-0.svg",
+   "alt": "Yelena"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/ch58-0-6.svg",
+   "alt": "Streets"
+  },
+  {
+   "start": "0-10",
+   "src": "images/scenes/ch58-0-10.svg",
+   "alt": "Armand Duquesne"
+  },
+  {
+   "start": "0-16",
+   "src": "images/scenes/ch58-0-16.svg",
+   "alt": "Streets"
+  },
+  {
+   "start": "0-17",
+   "src": "images/scenes/ch58-0-17.svg",
+   "alt": "Maya Lopez"
+  },
+  {
+   "start": "0-23",
+   "src": "images/scenes/ch58-0-23.svg",
+   "alt": "Streets"
+  },
+  {
+   "start": "0-24",
+   "src": "images/scenes/ch58-0-24.svg",
+   "alt": "The Rooftops"
+  },
+  {
+   "start": "0-28",
+   "src": "images/scenes/ch58-0-28.svg",
+   "alt": "The Recording"
+  },
+  {
+   "start": "0-34",
+   "src": "images/scenes/ch58-0-34.svg",
+   "alt": "Streets"
+  },
+  {
+   "start": "0-35",
+   "src": "images/scenes/ch58-0-35.svg",
+   "alt": "Christmas Morning"
+  },
+  {
+   "start": "0-42",
+   "src": "images/scenes/ch58-0-42.svg",
+   "alt": "Streets"
+  },
+  {
+   "start": "0-43",
+   "src": "images/scenes/ch58-0-43.svg",
+   "alt": "Zane"
+  },
+  {
+   "start": "0-49",
+   "src": "images/scenes/ch58-0-49.svg",
+   "alt": "Streets"
+  },
+  {
+   "start": "0-53",
+   "src": "images/scenes/ch58-0-53.svg",
+   "alt": "Maya and Fisk"
+  },
+  {
+   "start": "0-59",
+   "src": "images/scenes/ch58-0-59.svg",
+   "alt": "Streets"
+  }
+ ],
+ "what-if-1872": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/what-if-1872-0-0.svg",
+   "alt": "The Edge of the Multiverse"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/what-if-1872-0-6.svg",
+   "alt": "What If… 1872?"
+  },
+  {
+   "start": "0-8",
+   "src": "images/scenes/what-if-1872-0-8.svg",
+   "alt": "Jun-Fan"
+  },
+  {
+   "start": "0-14",
+   "src": "images/scenes/what-if-1872-0-14.svg",
+   "alt": "What If… 1872?"
+  }
+ ],
+ "chapter-59-god-of-time": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/ch59-0-0.svg",
+   "alt": "New York, 2012"
+  },
+  {
+   "start": "1-0",
+   "src": "images/scenes/ch59-1-0.svg",
+   "alt": "Somewhere That Was Not Anywhere"
+  },
+  {
+   "start": "1-4",
+   "src": "images/scenes/ch59-1-4.svg",
+   "alt": "A Variant"
+  },
+  {
+   "start": "1-10",
+   "src": "images/scenes/ch59-1-10.svg",
+   "alt": "God of Time"
+  },
+  {
+   "start": "1-11",
+   "src": "images/scenes/ch59-1-11.svg",
+   "alt": "Oshkosh, 1985"
+  },
+  {
+   "start": "1-17",
+   "src": "images/scenes/ch59-1-17.svg",
+   "alt": "God of Time"
+  },
+  {
+   "start": "1-18",
+   "src": "images/scenes/ch59-1-18.svg",
+   "alt": "The Train to the Ark"
+  },
+  {
+   "start": "1-23",
+   "src": "images/scenes/ch59-1-23.svg",
+   "alt": "The Time Loop"
+  },
+  {
+   "start": "1-29",
+   "src": "images/scenes/ch59-1-29.svg",
+   "alt": "God of Time"
+  },
+  {
+   "start": "1-30",
+   "src": "images/scenes/ch59-1-30.svg",
+   "alt": "The Void"
+  },
+  {
+   "start": "1-36",
+   "src": "images/scenes/ch59-1-36.svg",
+   "alt": "God of Time"
+  },
+  {
+   "start": "1-37",
+   "src": "images/scenes/ch59-1-37.svg",
+   "alt": "He Who Remains"
+  },
+  {
+   "start": "1-44",
+   "src": "images/scenes/ch59-1-44.svg",
+   "alt": "God of Time"
+  },
+  {
+   "start": "1-45",
+   "src": "images/scenes/ch59-1-45.svg",
+   "alt": "Time-Slipping"
+  },
+  {
+   "start": "1-49",
+   "src": "images/scenes/ch59-1-49.svg",
+   "alt": "Broxton, Oklahoma"
+  },
+  {
+   "start": "1-53",
+   "src": "images/scenes/ch59-1-53.svg",
+   "alt": "Chicago, 1893"
+  },
+  {
+   "start": "1-59",
+   "src": "images/scenes/ch59-1-59.svg",
+   "alt": "God of Time"
+  },
+  {
+   "start": "1-60",
+   "src": "images/scenes/ch59-1-60.svg",
+   "alt": "A.D. Doug"
+  },
+  {
+   "start": "1-66",
+   "src": "images/scenes/ch59-1-66.svg",
+   "alt": "God of Time"
+  },
+  {
+   "start": "1-68",
+   "src": "images/scenes/ch59-1-68.svg",
+   "alt": "The End of Time"
+  }
+ ],
+ "chapter-60-the-time-variance-authority": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/ch60-0-0.svg",
+   "alt": "Earth-616 S: New York, 1931"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/ch60-0-6.svg",
+   "alt": "The Time Variance Authority"
+  },
+  {
+   "start": "0-7",
+   "src": "images/scenes/ch60-0-7.svg",
+   "alt": "Enoch"
+  },
+  {
+   "start": "0-13",
+   "src": "images/scenes/ch60-0-13.svg",
+   "alt": "1973"
+  },
+  {
+   "start": "0-19",
+   "src": "images/scenes/ch60-0-19.svg",
+   "alt": "The Time Variance Authority"
+  },
+  {
+   "start": "0-20",
+   "src": "images/scenes/ch60-0-20.svg",
+   "alt": "John Garrett"
+  },
+  {
+   "start": "0-26",
+   "src": "images/scenes/ch60-0-26.svg",
+   "alt": "A Year Later"
+  },
+  {
+   "start": "1-0",
+   "src": "images/scenes/ch60-1-0.svg",
+   "alt": "Earth-10005 B1: Wade's Birthday"
+  },
+  {
+   "start": "2-0",
+   "src": "images/scenes/ch60-2-0.svg",
+   "alt": "The New TVA"
+  },
+  {
+   "start": "2-4",
+   "src": "images/scenes/ch60-2-4.svg",
+   "alt": "Anchor Beings"
+  },
+  {
+   "start": "3-0",
+   "src": "images/scenes/ch60-3-0.svg",
+   "alt": "The Snow, 2029"
+  },
+  {
+   "start": "4-0",
+   "src": "images/scenes/ch60-4-0.svg",
+   "alt": "Looking for a Wolverine"
+  },
+  {
+   "start": "4-6",
+   "src": "images/scenes/ch60-4-6.svg",
+   "alt": "The Time Variance Authority"
+  },
+  {
+   "start": "4-7",
+   "src": "images/scenes/ch60-4-7.svg",
+   "alt": "Cassandra Nova"
+  },
+  {
+   "start": "4-13",
+   "src": "images/scenes/ch60-4-13.svg",
+   "alt": "The Time Variance Authority"
+  },
+  {
+   "start": "5-0",
+   "src": "images/scenes/ch60-5-0.svg",
+   "alt": "The Time Ripper"
+  },
+  {
+   "start": "6-0",
+   "src": "images/scenes/ch60-6-0.svg",
+   "alt": "Deadpool, Again"
+  },
+  {
+   "start": "6-6",
+   "src": "images/scenes/ch60-6-6.svg",
+   "alt": "The Time Variance Authority"
+  },
+  {
+   "start": "6-7",
+   "src": "images/scenes/ch60-6-7.svg",
+   "alt": "Laura"
+  }
+ ],
+ "chapter-61-spider-men": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/ch61-0-0.svg",
+   "alt": "Earth-688: Eddie and Venom"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/ch61-0-6.svg",
+   "alt": "Spider-Men"
+  },
+  {
+   "start": "0-7",
+   "src": "images/scenes/ch61-0-7.svg",
+   "alt": "Mulligan"
+  },
+  {
+   "start": "0-11",
+   "src": "images/scenes/ch61-0-11.svg",
+   "alt": "Kasady"
+  },
+  {
+   "start": "0-17",
+   "src": "images/scenes/ch61-0-17.svg",
+   "alt": "Spider-Men"
+  },
+  {
+   "start": "0-21",
+   "src": "images/scenes/ch61-0-21.svg",
+   "alt": "Michael Morbius"
+  },
+  {
+   "start": "0-26",
+   "src": "images/scenes/ch61-0-26.svg",
+   "alt": "Stronger and Faster"
+  },
+  {
+   "start": "0-32",
+   "src": "images/scenes/ch61-0-32.svg",
+   "alt": "The Cure"
+  },
+  {
+   "start": "0-38",
+   "src": "images/scenes/ch61-0-38.svg",
+   "alt": "Spider-Men"
+  },
+  {
+   "start": "0-39",
+   "src": "images/scenes/ch61-0-39.svg",
+   "alt": "Sergei Kravinoff"
+  },
+  {
+   "start": "0-43",
+   "src": "images/scenes/ch61-0-43.svg",
+   "alt": "Nikolai"
+  },
+  {
+   "start": "0-49",
+   "src": "images/scenes/ch61-0-49.svg",
+   "alt": "Spider-Men"
+  },
+  {
+   "start": "0-52",
+   "src": "images/scenes/ch61-0-52.svg",
+   "alt": "Dmitri"
+  },
+  {
+   "start": "1-0",
+   "src": "images/scenes/ch61-1-0.svg",
+   "alt": "Earth-65: Gwen"
+  },
+  {
+   "start": "1-6",
+   "src": "images/scenes/ch61-1-6.svg",
+   "alt": "Spider-Men"
+  },
+  {
+   "start": "2-0",
+   "src": "images/scenes/ch61-2-0.svg",
+   "alt": "Earth-1610: Miles"
+  },
+  {
+   "start": "2-4",
+   "src": "images/scenes/ch61-2-4.svg",
+   "alt": "The Counsellor"
+  },
+  {
+   "start": "2-10",
+   "src": "images/scenes/ch61-2-10.svg",
+   "alt": "Spider-Men"
+  },
+  {
+   "start": "2-11",
+   "src": "images/scenes/ch61-2-11.svg",
+   "alt": "Canon Events"
+  },
+  {
+   "start": "2-17",
+   "src": "images/scenes/ch61-2-17.svg",
+   "alt": "Spider-Men"
+  },
+  {
+   "start": "3-0",
+   "src": "images/scenes/ch61-3-0.svg",
+   "alt": "Nueva York"
+  },
+  {
+   "start": "4-0",
+   "src": "images/scenes/ch61-4-0.svg",
+   "alt": "Earth-616: Summer 2024"
+  },
+  {
+   "start": "4-5",
+   "src": "images/scenes/ch61-4-5.svg",
+   "alt": "Venice"
+  },
+  {
+   "start": "4-11",
+   "src": "images/scenes/ch61-4-11.svg",
+   "alt": "Spider-Men"
+  },
+  {
+   "start": "4-12",
+   "src": "images/scenes/ch61-4-12.svg",
+   "alt": "Quentin Beck"
+  },
+  {
+   "start": "4-16",
+   "src": "images/scenes/ch61-4-16.svg",
+   "alt": "London"
+  },
+  {
+   "start": "4-20",
+   "src": "images/scenes/ch61-4-20.svg",
+   "alt": "The Seaside Town"
+  },
+  {
+   "start": "5-0",
+   "src": "images/scenes/ch61-5-0.svg",
+   "alt": "Earth-688: Mexico"
+  },
+  {
+   "start": "6-0",
+   "src": "images/scenes/ch61-6-0.svg",
+   "alt": "Earth-616: A Different Hotel Room"
+  },
+  {
+   "start": "6-6",
+   "src": "images/scenes/ch61-6-6.svg",
+   "alt": "The Goblin"
+  },
+  {
+   "start": "6-12",
+   "src": "images/scenes/ch61-6-12.svg",
+   "alt": "Spider-Men"
+  },
+  {
+   "start": "6-13",
+   "src": "images/scenes/ch61-6-13.svg",
+   "alt": "The Cracks in the Sky"
+  },
+  {
+   "start": "6-19",
+   "src": "images/scenes/ch61-6-19.svg",
+   "alt": "The Coffee Shop"
+  },
+  {
+   "start": "7-0",
+   "src": "images/scenes/ch61-7-0.svg",
+   "alt": "Earth-688: Adrian Toomes"
+  },
+  {
+   "start": "7-5",
+   "src": "images/scenes/ch61-7-5.svg",
+   "alt": "The Creature"
+  },
+  {
+   "start": "7-11",
+   "src": "images/scenes/ch61-7-11.svg",
+   "alt": "Spider-Men"
+  },
+  {
+   "start": "7-12",
+   "src": "images/scenes/ch61-7-12.svg",
+   "alt": "Imperium"
+  },
+  {
+   "start": "7-18",
+   "src": "images/scenes/ch61-7-18.svg",
+   "alt": "Spider-Men"
+  }
+ ],
+ "chapter-62-marvels": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/ch62-0-0.svg",
+   "alt": "Jersey City, 2025"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/ch62-0-6.svg",
+   "alt": "Marvels"
+  },
+  {
+   "start": "0-7",
+   "src": "images/scenes/ch62-0-7.svg",
+   "alt": "Powers"
+  },
+  {
+   "start": "0-13",
+   "src": "images/scenes/ch62-0-13.svg",
+   "alt": "Marvels"
+  },
+  {
+   "start": "0-14",
+   "src": "images/scenes/ch62-0-14.svg",
+   "alt": "Bruno's Shop"
+  },
+  {
+   "start": "0-21",
+   "src": "images/scenes/ch62-0-21.svg",
+   "alt": "Marvels"
+  },
+  {
+   "start": "0-22",
+   "src": "images/scenes/ch62-0-22.svg",
+   "alt": "Partition"
+  },
+  {
+   "start": "0-26",
+   "src": "images/scenes/ch62-0-26.svg",
+   "alt": "Kamran"
+  },
+  {
+   "start": "0-31",
+   "src": "images/scenes/ch62-0-31.svg",
+   "alt": "The Bangle"
+  },
+  {
+   "start": "0-37",
+   "src": "images/scenes/ch62-0-37.svg",
+   "alt": "Marvels"
+  },
+  {
+   "start": "0-41",
+   "src": "images/scenes/ch62-0-41.svg",
+   "alt": "Tarnax"
+  },
+  {
+   "start": "0-47",
+   "src": "images/scenes/ch62-0-47.svg",
+   "alt": "Marvels"
+  },
+  {
+   "start": "1-0",
+   "src": "images/scenes/ch62-1-0.svg",
+   "alt": "Earth-10005 B1: Monica"
+  }
+ ],
+ "chapter-63-the-guardians": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/ch63-0-0.svg",
+   "alt": "Christmas on Knowhere"
+  },
+  {
+   "start": "0-5",
+   "src": "images/scenes/ch63-0-5.svg",
+   "alt": "Mantis's Plan"
+  },
+  {
+   "start": "0-11",
+   "src": "images/scenes/ch63-0-11.svg",
+   "alt": "2026"
+  },
+  {
+   "start": "0-17",
+   "src": "images/scenes/ch63-0-17.svg",
+   "alt": "The Guardians"
+  },
+  {
+   "start": "0-18",
+   "src": "images/scenes/ch63-0-18.svg",
+   "alt": "OrgoCorp"
+  },
+  {
+   "start": "0-24",
+   "src": "images/scenes/ch63-0-24.svg",
+   "alt": "The Guardians"
+  },
+  {
+   "start": "0-25",
+   "src": "images/scenes/ch63-0-25.svg",
+   "alt": "Rocket's Heart"
+  },
+  {
+   "start": "0-30",
+   "src": "images/scenes/ch63-0-30.svg",
+   "alt": "Above the Burning Planet"
+  },
+  {
+   "start": "0-36",
+   "src": "images/scenes/ch63-0-36.svg",
+   "alt": "The Guardians"
+  },
+  {
+   "start": "0-37",
+   "src": "images/scenes/ch63-0-37.svg",
+   "alt": "The Bridge"
+  },
+  {
+   "start": "0-43",
+   "src": "images/scenes/ch63-0-43.svg",
+   "alt": "The Guardians"
+  }
+ ],
+ "chapter-64-incursions": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/ch64-0-0.svg",
+   "alt": "Between Universes"
+  },
+  {
+   "start": "1-0",
+   "src": "images/scenes/ch64-1-0.svg",
+   "alt": "Earth-616: New York, 2024"
+  },
+  {
+   "start": "1-6",
+   "src": "images/scenes/ch64-1-6.svg",
+   "alt": "Incursions"
+  },
+  {
+   "start": "1-7",
+   "src": "images/scenes/ch64-1-7.svg",
+   "alt": "The Orchard"
+  },
+  {
+   "start": "2-0",
+   "src": "images/scenes/ch64-2-0.svg",
+   "alt": "Earth-838"
+  },
+  {
+   "start": "2-6",
+   "src": "images/scenes/ch64-2-6.svg",
+   "alt": "Incursions"
+  },
+  {
+   "start": "3-0",
+   "src": "images/scenes/ch64-3-0.svg",
+   "alt": "A Broken Universe"
+  },
+  {
+   "start": "4-0",
+   "src": "images/scenes/ch64-4-0.svg",
+   "alt": "Mount Wundagore"
+  },
+  {
+   "start": "5-0",
+   "src": "images/scenes/ch64-5-0.svg",
+   "alt": "The Woman in the Red Cloak"
+  },
+  {
+   "start": "6-0",
+   "src": "images/scenes/ch64-6-0.svg",
+   "alt": "Wundagore Again"
+  },
+  {
+   "start": "7-0",
+   "src": "images/scenes/ch64-7-0.svg",
+   "alt": "Westview, 2026"
+  },
+  {
+   "start": "7-6",
+   "src": "images/scenes/ch64-7-6.svg",
+   "alt": "Incursions"
+  },
+  {
+   "start": "7-9",
+   "src": "images/scenes/ch64-7-9.svg",
+   "alt": "The Witches' Road"
+  },
+  {
+   "start": "7-13",
+   "src": "images/scenes/ch64-7-13.svg",
+   "alt": "Around the Fire"
+  },
+  {
+   "start": "7-19",
+   "src": "images/scenes/ch64-7-19.svg",
+   "alt": "Incursions"
+  },
+  {
+   "start": "7-23",
+   "src": "images/scenes/ch64-7-23.svg",
+   "alt": "The End of the Road"
+  },
+  {
+   "start": "7-27",
+   "src": "images/scenes/ch64-7-27.svg",
+   "alt": "Billy's Bedroom"
+  }
+ ],
+ "what-if-strange-supreme-intervened": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/what-if-strange-supreme-intervened-0-0.svg",
+   "alt": "Strange Supreme"
+  },
+  {
+   "start": "0-5",
+   "src": "images/scenes/what-if-strange-supreme-intervened-0-5.svg",
+   "alt": "Kahhori and Peggy"
+  },
+  {
+   "start": "0-12",
+   "src": "images/scenes/what-if-strange-supreme-intervened-0-12.svg",
+   "alt": "What If… Strange Supreme Intervened?"
+  },
+  {
+   "start": "0-13",
+   "src": "images/scenes/what-if-strange-supreme-intervened-0-13.svg",
+   "alt": "The Dark Strange"
+  },
+  {
+   "start": "0-19",
+   "src": "images/scenes/what-if-strange-supreme-intervened-0-19.svg",
+   "alt": "What If… Strange Supreme Intervened?"
+  }
+ ],
+ "chapter-65-monsters-and-misfits": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/ch65-0-0.svg",
+   "alt": "The Zombie World"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/ch65-0-6.svg",
+   "alt": "Two Giants in the Sky"
+  },
+  {
+   "start": "0-10",
+   "src": "images/scenes/ch65-0-10.svg",
+   "alt": "Okoye"
+  },
+  {
+   "start": "0-16",
+   "src": "images/scenes/ch65-0-16.svg",
+   "alt": "Monsters and Misfits"
+  },
+  {
+   "start": "0-17",
+   "src": "images/scenes/ch65-0-17.svg",
+   "alt": "The Asgardians"
+  },
+  {
+   "start": "0-24",
+   "src": "images/scenes/ch65-0-24.svg",
+   "alt": "Monsters and Misfits"
+  },
+  {
+   "start": "0-25",
+   "src": "images/scenes/ch65-0-25.svg",
+   "alt": "The Stones' Power"
+  },
+  {
+   "start": "0-31",
+   "src": "images/scenes/ch65-0-31.svg",
+   "alt": "Monsters and Misfits"
+  },
+  {
+   "start": "1-0",
+   "src": "images/scenes/ch65-1-0.svg",
+   "alt": "Earth-616: Jennifer Walters"
+  },
+  {
+   "start": "1-6",
+   "src": "images/scenes/ch65-1-6.svg",
+   "alt": "Monsters and Misfits"
+  },
+  {
+   "start": "1-7",
+   "src": "images/scenes/ch65-1-7.svg",
+   "alt": "Titania"
+  },
+  {
+   "start": "1-11",
+   "src": "images/scenes/ch65-1-11.svg",
+   "alt": "Blonsky's Hearing"
+  },
+  {
+   "start": "1-17",
+   "src": "images/scenes/ch65-1-17.svg",
+   "alt": "Dating"
+  },
+  {
+   "start": "1-21",
+   "src": "images/scenes/ch65-1-21.svg",
+   "alt": "Craig Hollis"
+  },
+  {
+   "start": "1-26",
+   "src": "images/scenes/ch65-1-26.svg",
+   "alt": "Lawyer of the Year"
+  },
+  {
+   "start": "1-32",
+   "src": "images/scenes/ch65-1-32.svg",
+   "alt": "Monsters and Misfits"
+  },
+  {
+   "start": "2-0",
+   "src": "images/scenes/ch65-2-0.svg",
+   "alt": "She-Hulk, Directly"
+  },
+  {
+   "start": "2-6",
+   "src": "images/scenes/ch65-2-6.svg",
+   "alt": "Monsters and Misfits"
+  },
+  {
+   "start": "2-10",
+   "src": "images/scenes/ch65-2-10.svg",
+   "alt": "The Hunters"
+  },
+  {
+   "start": "2-16",
+   "src": "images/scenes/ch65-2-16.svg",
+   "alt": "Monsters and Misfits"
+  },
+  {
+   "start": "2-20",
+   "src": "images/scenes/ch65-2-20.svg",
+   "alt": "The Next Morning"
+  },
+  {
+   "start": "2-28",
+   "src": "images/scenes/ch65-2-28.svg",
+   "alt": "Monsters and Misfits"
+  },
+  {
+   "start": "2-29",
+   "src": "images/scenes/ch65-2-29.svg",
+   "alt": "The Audition"
+  },
+  {
+   "start": "2-35",
+   "src": "images/scenes/ch65-2-35.svg",
+   "alt": "Trevor"
+  }
+ ],
+ "chapter-66-the-quantum-realm": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/ch66-0-0.svg",
+   "alt": "The Best Year"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/ch66-0-6.svg",
+   "alt": "Dinner at Hank and Janet's"
+  },
+  {
+   "start": "0-12",
+   "src": "images/scenes/ch66-0-12.svg",
+   "alt": "The Quantum Realm"
+  },
+  {
+   "start": "0-16",
+   "src": "images/scenes/ch66-0-16.svg",
+   "alt": "Janet's Secret"
+  },
+  {
+   "start": "0-22",
+   "src": "images/scenes/ch66-0-22.svg",
+   "alt": "The Quantum Realm"
+  },
+  {
+   "start": "0-23",
+   "src": "images/scenes/ch66-0-23.svg",
+   "alt": "Kang"
+  },
+  {
+   "start": "0-29",
+   "src": "images/scenes/ch66-0-29.svg",
+   "alt": "The Quantum Realm"
+  },
+  {
+   "start": "0-31",
+   "src": "images/scenes/ch66-0-31.svg",
+   "alt": "Jentorra"
+  },
+  {
+   "start": "0-37",
+   "src": "images/scenes/ch66-0-37.svg",
+   "alt": "The Quantum Realm"
+  },
+  {
+   "start": "0-39",
+   "src": "images/scenes/ch66-0-39.svg",
+   "alt": "San Francisco"
+  },
+  {
+   "start": "1-0",
+   "src": "images/scenes/ch66-1-0.svg",
+   "alt": "The Quantum Realm"
+  }
+ ],
+ "chapter-67-secret-invasion": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/ch67-0-0.svg",
+   "alt": "Moscow"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/ch67-0-6.svg",
+   "alt": "Secret Invasion"
+  },
+  {
+   "start": "0-8",
+   "src": "images/scenes/ch67-0-8.svg",
+   "alt": "Gravik's Plan"
+  },
+  {
+   "start": "0-13",
+   "src": "images/scenes/ch67-0-13.svg",
+   "alt": "The Skrull Council"
+  },
+  {
+   "start": "0-20",
+   "src": "images/scenes/ch67-0-20.svg",
+   "alt": "The Missiles"
+  },
+  {
+   "start": "0-26",
+   "src": "images/scenes/ch67-0-26.svg",
+   "alt": "Secret Invasion"
+  },
+  {
+   "start": "0-27",
+   "src": "images/scenes/ch67-0-27.svg",
+   "alt": "Gravik's Followers"
+  },
+  {
+   "start": "0-33",
+   "src": "images/scenes/ch67-0-33.svg",
+   "alt": "Secret Invasion"
+  },
+  {
+   "start": "0-34",
+   "src": "images/scenes/ch67-0-34.svg",
+   "alt": "G'iah"
+  }
+ ],
+ "chapter-68-the-avengers": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/ch68-0-0.svg",
+   "alt": "President Ross"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/ch68-0-6.svg",
+   "alt": "The Avengers"
+  },
+  {
+   "start": "0-7",
+   "src": "images/scenes/ch68-0-7.svg",
+   "alt": "The Song"
+  },
+  {
+   "start": "0-13",
+   "src": "images/scenes/ch68-0-13.svg",
+   "alt": "The Avengers"
+  },
+  {
+   "start": "0-16",
+   "src": "images/scenes/ch68-0-16.svg",
+   "alt": "Ross's Secret"
+  },
+  {
+   "start": "0-22",
+   "src": "images/scenes/ch68-0-22.svg",
+   "alt": "The Avengers"
+  },
+  {
+   "start": "0-27",
+   "src": "images/scenes/ch68-0-27.svg",
+   "alt": "Kuala Lumpur"
+  },
+  {
+   "start": "0-33",
+   "src": "images/scenes/ch68-0-33.svg",
+   "alt": "The Avengers"
+  },
+  {
+   "start": "0-34",
+   "src": "images/scenes/ch68-0-34.svg",
+   "alt": "Ava"
+  },
+  {
+   "start": "0-38",
+   "src": "images/scenes/ch68-0-38.svg",
+   "alt": "Empty"
+  },
+  {
+   "start": "0-44",
+   "src": "images/scenes/ch68-0-44.svg",
+   "alt": "The Avengers"
+  },
+  {
+   "start": "0-47",
+   "src": "images/scenes/ch68-0-47.svg",
+   "alt": "The Void"
+  }
+ ],
+ "chapter-69-new-york": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/ch69-0-0.svg",
+   "alt": "Josie's Bar"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/ch69-0-6.svg",
+   "alt": "A New Life"
+  },
+  {
+   "start": "0-12",
+   "src": "images/scenes/ch69-0-12.svg",
+   "alt": "The Subway"
+  },
+  {
+   "start": "0-18",
+   "src": "images/scenes/ch69-0-18.svg",
+   "alt": "New York"
+  },
+  {
+   "start": "0-19",
+   "src": "images/scenes/ch69-0-19.svg",
+   "alt": "Therapy"
+  },
+  {
+   "start": "0-25",
+   "src": "images/scenes/ch69-0-25.svg",
+   "alt": "New York"
+  },
+  {
+   "start": "0-26",
+   "src": "images/scenes/ch69-0-26.svg",
+   "alt": "Adam"
+  },
+  {
+   "start": "0-32",
+   "src": "images/scenes/ch69-0-32.svg",
+   "alt": "New York"
+  },
+  {
+   "start": "0-35",
+   "src": "images/scenes/ch69-0-35.svg",
+   "alt": "Commissioner Gallo"
+  },
+  {
+   "start": "0-41",
+   "src": "images/scenes/ch69-0-41.svg",
+   "alt": "New York"
+  },
+  {
+   "start": "0-42",
+   "src": "images/scenes/ch69-0-42.svg",
+   "alt": "The Cemetery"
+  },
+  {
+   "start": "0-47",
+   "src": "images/scenes/ch69-0-47.svg",
+   "alt": "The Punisher"
+  },
+  {
+   "start": "0-53",
+   "src": "images/scenes/ch69-0-53.svg",
+   "alt": "New York"
+  },
+  {
+   "start": "0-54",
+   "src": "images/scenes/ch69-0-54.svg",
+   "alt": "Cherry"
+  },
+  {
+   "start": "0-60",
+   "src": "images/scenes/ch69-0-60.svg",
+   "alt": "New York"
+  },
+  {
+   "start": "0-61",
+   "src": "images/scenes/ch69-0-61.svg",
+   "alt": "Dex"
+  },
+  {
+   "start": "0-67",
+   "src": "images/scenes/ch69-0-67.svg",
+   "alt": "New York"
+  },
+  {
+   "start": "0-68",
+   "src": "images/scenes/ch69-0-68.svg",
+   "alt": "Vanessa Wakes"
+  },
+  {
+   "start": "0-74",
+   "src": "images/scenes/ch69-0-74.svg",
+   "alt": "New York"
+  },
+  {
+   "start": "0-75",
+   "src": "images/scenes/ch69-0-75.svg",
+   "alt": "Blake"
+  },
+  {
+   "start": "1-0",
+   "src": "images/scenes/ch69-1-0.svg",
+   "alt": "Earth-10005 B1: Transigen"
+  },
+  {
+   "start": "1-7",
+   "src": "images/scenes/ch69-1-7.svg",
+   "alt": "New York"
+  },
+  {
+   "start": "1-11",
+   "src": "images/scenes/ch69-1-11.svg",
+   "alt": "The Video"
+  },
+  {
+   "start": "1-17",
+   "src": "images/scenes/ch69-1-17.svg",
+   "alt": "New York"
+  },
+  {
+   "start": "1-18",
+   "src": "images/scenes/ch69-1-18.svg",
+   "alt": "The Forest"
+  }
+ ],
+ "what-if-the-watcher-disappeared": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/what-if-the-watcher-disappeared-0-0.svg",
+   "alt": "The Boy in the Desert"
+  },
+  {
+   "start": "0-4",
+   "src": "images/scenes/what-if-the-watcher-disappeared-0-4.svg",
+   "alt": "The Fifth Dimension"
+  },
+  {
+   "start": "0-8",
+   "src": "images/scenes/what-if-the-watcher-disappeared-0-8.svg",
+   "alt": "The Monster"
+  },
+  {
+   "start": "0-14",
+   "src": "images/scenes/what-if-the-watcher-disappeared-0-14.svg",
+   "alt": "What If… The Watcher Disappeared?"
+  },
+  {
+   "start": "0-15",
+   "src": "images/scenes/what-if-the-watcher-disappeared-0-15.svg",
+   "alt": "The Eminence"
+  },
+  {
+   "start": "0-20",
+   "src": "images/scenes/what-if-the-watcher-disappeared-0-20.svg",
+   "alt": "The Last Shard"
+  }
+ ],
+ "what-if-what-if": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/what-if-what-if-0-0.svg",
+   "alt": "The Trial"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/what-if-what-if-0-6.svg",
+   "alt": "What If… What If?"
+  },
+  {
+   "start": "0-7",
+   "src": "images/scenes/what-if-what-if-0-7.svg",
+   "alt": "Free"
+  },
+  {
+   "start": "0-13",
+   "src": "images/scenes/what-if-what-if-0-13.svg",
+   "alt": "What If… What If?"
+  },
+  {
+   "start": "0-14",
+   "src": "images/scenes/what-if-what-if-0-14.svg",
+   "alt": "Peggy"
+  },
+  {
+   "start": "0-20",
+   "src": "images/scenes/what-if-what-if-0-20.svg",
+   "alt": "What If… What If?"
+  },
+  {
+   "start": "0-21",
+   "src": "images/scenes/what-if-what-if-0-21.svg",
+   "alt": "The Hillside"
+  }
+ ],
+ "chapter-70-brand-new-day": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/ch70-0-0.svg",
+   "alt": "Spring 2028"
+  },
+  {
+   "start": "0-5",
+   "src": "images/scenes/ch70-0-5.svg",
+   "alt": "Yelena"
+  },
+  {
+   "start": "0-9",
+   "src": "images/scenes/ch70-0-9.svg",
+   "alt": "Bruce"
+  },
+  {
+   "start": "0-14",
+   "src": "images/scenes/ch70-0-14.svg",
+   "alt": "MJ"
+  },
+  {
+   "start": "0-20",
+   "src": "images/scenes/ch70-0-20.svg",
+   "alt": "Brand New Day"
+  },
+  {
+   "start": "0-24",
+   "src": "images/scenes/ch70-0-24.svg",
+   "alt": "The Spidey Tracker"
+  }
+ ],
+ "chapter-71-the-ghost-of-ultron": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/ch71-0-0.svg",
+   "alt": "Thomas Shepherd"
+  },
+  {
+   "start": "0-5",
+   "src": "images/scenes/ch71-0-5.svg",
+   "alt": "The Mindspace"
+  },
+  {
+   "start": "0-11",
+   "src": "images/scenes/ch71-0-11.svg",
+   "alt": "The Ghost of Ultron"
+  },
+  {
+   "start": "0-15",
+   "src": "images/scenes/ch71-0-15.svg",
+   "alt": "A Funeral for J.A.R.V.I.S."
+  },
+  {
+   "start": "0-21",
+   "src": "images/scenes/ch71-0-21.svg",
+   "alt": "The Ghost of Ultron"
+  },
+  {
+   "start": "0-22",
+   "src": "images/scenes/ch71-0-22.svg",
+   "alt": "Madripoor"
+  },
+  {
+   "start": "0-28",
+   "src": "images/scenes/ch71-0-28.svg",
+   "alt": "The Ghost of Ultron"
+  },
+  {
+   "start": "0-29",
+   "src": "images/scenes/ch71-0-29.svg",
+   "alt": "The Client"
+  },
+  {
+   "start": "0-34",
+   "src": "images/scenes/ch71-0-34.svg",
+   "alt": "Eastview"
+  }
+ ],
+ "chapter-72-doomsday": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/ch72-0-0.svg",
+   "alt": "Doomsday"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/ch72-0-6.svg",
+   "alt": "Doomsday"
+  }
+ ],
+ "let-there-be-rivals": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/let-there-be-rivals-0-0.svg",
+   "alt": "Let There Be Rivals"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/let-there-be-rivals-0-6.svg",
+   "alt": "Let There Be Rivals"
+  },
+  {
+   "start": "0-12",
+   "src": "images/scenes/let-there-be-rivals-0-12.svg",
+   "alt": "Let There Be Rivals"
+  },
+  {
+   "start": "0-18",
+   "src": "images/scenes/let-there-be-rivals-0-18.svg",
+   "alt": "Let There Be Rivals"
+  },
+  {
+   "start": "0-24",
+   "src": "images/scenes/let-there-be-rivals-0-24.svg",
+   "alt": "Let There Be Rivals"
+  },
+  {
+   "start": "0-31",
+   "src": "images/scenes/let-there-be-rivals-0-31.svg",
+   "alt": "Let There Be Rivals"
+  },
+  {
+   "start": "0-37",
+   "src": "images/scenes/let-there-be-rivals-0-37.svg",
+   "alt": "Let There Be Rivals"
+  },
+  {
+   "start": "0-43",
+   "src": "images/scenes/let-there-be-rivals-0-43.svg",
+   "alt": "Let There Be Rivals"
+  },
+  {
+   "start": "0-49",
+   "src": "images/scenes/let-there-be-rivals-0-49.svg",
+   "alt": "Let There Be Rivals"
+  },
+  {
+   "start": "0-55",
+   "src": "images/scenes/let-there-be-rivals-0-55.svg",
+   "alt": "Let There Be Rivals"
+  },
+  {
+   "start": "0-61",
+   "src": "images/scenes/let-there-be-rivals-0-61.svg",
+   "alt": "Let There Be Rivals"
+  }
+ ],
+ "strangers-in-2099": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/strangers-in-2099-0-0.svg",
+   "alt": "Strangers in 2099"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/strangers-in-2099-0-6.svg",
+   "alt": "Strangers in 2099"
+  },
+  {
+   "start": "0-12",
+   "src": "images/scenes/strangers-in-2099-0-12.svg",
+   "alt": "Strangers in 2099"
+  },
+  {
+   "start": "0-18",
+   "src": "images/scenes/strangers-in-2099-0-18.svg",
+   "alt": "Strangers in 2099"
+  },
+  {
+   "start": "0-24",
+   "src": "images/scenes/strangers-in-2099-0-24.svg",
+   "alt": "Strangers in 2099"
+  },
+  {
+   "start": "0-30",
+   "src": "images/scenes/strangers-in-2099-0-30.svg",
+   "alt": "Strangers in 2099"
+  },
+  {
+   "start": "0-36",
+   "src": "images/scenes/strangers-in-2099-0-36.svg",
+   "alt": "Strangers in 2099"
+  },
+  {
+   "start": "0-42",
+   "src": "images/scenes/strangers-in-2099-0-42.svg",
+   "alt": "Strangers in 2099"
+  },
+  {
+   "start": "0-48",
+   "src": "images/scenes/strangers-in-2099-0-48.svg",
+   "alt": "Strangers in 2099"
+  },
+  {
+   "start": "0-54",
+   "src": "images/scenes/strangers-in-2099-0-54.svg",
+   "alt": "Strangers in 2099"
+  },
+  {
+   "start": "0-60",
+   "src": "images/scenes/strangers-in-2099-0-60.svg",
+   "alt": "Strangers in 2099"
+  }
+ ],
+ "eternal-night": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/eternal-night-0-0.svg",
+   "alt": "Eternal Night"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/eternal-night-0-6.svg",
+   "alt": "Eternal Night"
+  },
+  {
+   "start": "0-12",
+   "src": "images/scenes/eternal-night-0-12.svg",
+   "alt": "Eternal Night"
+  },
+  {
+   "start": "0-18",
+   "src": "images/scenes/eternal-night-0-18.svg",
+   "alt": "Eternal Night"
+  },
+  {
+   "start": "0-24",
+   "src": "images/scenes/eternal-night-0-24.svg",
+   "alt": "Eternal Night"
+  },
+  {
+   "start": "0-31",
+   "src": "images/scenes/eternal-night-0-31.svg",
+   "alt": "Eternal Night"
+  },
+  {
+   "start": "0-37",
+   "src": "images/scenes/eternal-night-0-37.svg",
+   "alt": "Eternal Night"
+  },
+  {
+   "start": "0-44",
+   "src": "images/scenes/eternal-night-0-44.svg",
+   "alt": "Eternal Night"
+  },
+  {
+   "start": "0-51",
+   "src": "images/scenes/eternal-night-0-51.svg",
+   "alt": "Eternal Night"
+  }
+ ],
+ "the-hellfire-gala": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/the-hellfire-gala-0-0.svg",
+   "alt": "The Hellfire Gala"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/the-hellfire-gala-0-6.svg",
+   "alt": "The Hellfire Gala"
+  },
+  {
+   "start": "0-12",
+   "src": "images/scenes/the-hellfire-gala-0-12.svg",
+   "alt": "The Hellfire Gala"
+  },
+  {
+   "start": "0-18",
+   "src": "images/scenes/the-hellfire-gala-0-18.svg",
+   "alt": "The Hellfire Gala"
+  },
+  {
+   "start": "0-25",
+   "src": "images/scenes/the-hellfire-gala-0-25.svg",
+   "alt": "The Hellfire Gala"
+  },
+  {
+   "start": "0-32",
+   "src": "images/scenes/the-hellfire-gala-0-32.svg",
+   "alt": "The Hellfire Gala"
+  },
+  {
+   "start": "0-38",
+   "src": "images/scenes/the-hellfire-gala-0-38.svg",
+   "alt": "The Hellfire Gala"
+  },
+  {
+   "start": "0-44",
+   "src": "images/scenes/the-hellfire-gala-0-44.svg",
+   "alt": "The Hellfire Gala"
+  },
+  {
+   "start": "0-52",
+   "src": "images/scenes/the-hellfire-gala-0-52.svg",
+   "alt": "The Hellfire Gala"
+  }
+ ],
+ "the-queen-in-black": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/the-queen-in-black-0-0.svg",
+   "alt": "The Queen in Black"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/the-queen-in-black-0-6.svg",
+   "alt": "The Queen in Black"
+  },
+  {
+   "start": "0-13",
+   "src": "images/scenes/the-queen-in-black-0-13.svg",
+   "alt": "The Queen in Black"
+  },
+  {
+   "start": "0-19",
+   "src": "images/scenes/the-queen-in-black-0-19.svg",
+   "alt": "The Queen in Black"
+  },
+  {
+   "start": "0-25",
+   "src": "images/scenes/the-queen-in-black-0-25.svg",
+   "alt": "The Queen in Black"
+  },
+  {
+   "start": "0-31",
+   "src": "images/scenes/the-queen-in-black-0-31.svg",
+   "alt": "The Queen in Black"
+  },
+  {
+   "start": "0-37",
+   "src": "images/scenes/the-queen-in-black-0-37.svg",
+   "alt": "The Queen in Black"
+  },
+  {
+   "start": "0-43",
+   "src": "images/scenes/the-queen-in-black-0-43.svg",
+   "alt": "The Queen in Black"
+  },
+  {
+   "start": "0-50",
+   "src": "images/scenes/the-queen-in-black-0-50.svg",
+   "alt": "The Queen in Black"
+  },
+  {
+   "start": "0-56",
+   "src": "images/scenes/the-queen-in-black-0-56.svg",
+   "alt": "The Queen in Black"
+  },
+  {
+   "start": "0-63",
+   "src": "images/scenes/the-queen-in-black-0-63.svg",
+   "alt": "The Queen in Black"
+  }
+ ],
+ "the-heart-of-heaven": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/the-heart-of-heaven-0-0.svg",
+   "alt": "The Heart of Heaven"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/the-heart-of-heaven-0-6.svg",
+   "alt": "The Heart of Heaven"
+  },
+  {
+   "start": "0-13",
+   "src": "images/scenes/the-heart-of-heaven-0-13.svg",
+   "alt": "The Heart of Heaven"
+  },
+  {
+   "start": "0-21",
+   "src": "images/scenes/the-heart-of-heaven-0-21.svg",
+   "alt": "The Heart of Heaven"
+  },
+  {
+   "start": "0-27",
+   "src": "images/scenes/the-heart-of-heaven-0-27.svg",
+   "alt": "The Heart of Heaven"
+  },
+  {
+   "start": "0-34",
+   "src": "images/scenes/the-heart-of-heaven-0-34.svg",
+   "alt": "The Heart of Heaven"
+  },
+  {
+   "start": "0-40",
+   "src": "images/scenes/the-heart-of-heaven-0-40.svg",
+   "alt": "The Heart of Heaven"
+  },
+  {
+   "start": "0-49",
+   "src": "images/scenes/the-heart-of-heaven-0-49.svg",
+   "alt": "The Heart of Heaven"
+  }
+ ],
+ "a-heist-for-love": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/a-heist-for-love-0-0.svg",
+   "alt": "A Heist for Love"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/a-heist-for-love-0-6.svg",
+   "alt": "A Heist for Love"
+  },
+  {
+   "start": "0-12",
+   "src": "images/scenes/a-heist-for-love-0-12.svg",
+   "alt": "A Heist for Love"
+  },
+  {
+   "start": "0-18",
+   "src": "images/scenes/a-heist-for-love-0-18.svg",
+   "alt": "A Heist for Love"
+  },
+  {
+   "start": "0-25",
+   "src": "images/scenes/a-heist-for-love-0-25.svg",
+   "alt": "A Heist for Love"
+  },
+  {
+   "start": "0-31",
+   "src": "images/scenes/a-heist-for-love-0-31.svg",
+   "alt": "A Heist for Love"
+  },
+  {
+   "start": "0-37",
+   "src": "images/scenes/a-heist-for-love-0-37.svg",
+   "alt": "A Heist for Love"
+  },
+  {
+   "start": "0-45",
+   "src": "images/scenes/a-heist-for-love-0-45.svg",
+   "alt": "A Heist for Love"
+  },
+  {
+   "start": "0-51",
+   "src": "images/scenes/a-heist-for-love-0-51.svg",
+   "alt": "A Heist for Love"
+  }
+ ],
+ "dadpool": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/dadpool-0-0.svg",
+   "alt": "Dadpool"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/dadpool-0-6.svg",
+   "alt": "Dadpool"
+  },
+  {
+   "start": "0-12",
+   "src": "images/scenes/dadpool-0-12.svg",
+   "alt": "Dadpool"
+  },
+  {
+   "start": "0-18",
+   "src": "images/scenes/dadpool-0-18.svg",
+   "alt": "Dadpool"
+  },
+  {
+   "start": "0-24",
+   "src": "images/scenes/dadpool-0-24.svg",
+   "alt": "Dadpool"
+  },
+  {
+   "start": "0-32",
+   "src": "images/scenes/dadpool-0-32.svg",
+   "alt": "Dadpool"
+  },
+  {
+   "start": "0-40",
+   "src": "images/scenes/dadpool-0-40.svg",
+   "alt": "Dadpool"
+  },
+  {
+   "start": "0-47",
+   "src": "images/scenes/dadpool-0-47.svg",
+   "alt": "Dadpool"
+  },
+  {
+   "start": "0-54",
+   "src": "images/scenes/dadpool-0-54.svg",
+   "alt": "Dadpool"
+  },
+  {
+   "start": "0-61",
+   "src": "images/scenes/dadpool-0-61.svg",
+   "alt": "Dadpool"
+  }
+ ],
+ "the-time-plague": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/the-time-plague-0-0.svg",
+   "alt": "The Time Plague"
+  },
+  {
+   "start": "0-7",
+   "src": "images/scenes/the-time-plague-0-7.svg",
+   "alt": "The Time Plague"
+  },
+  {
+   "start": "0-13",
+   "src": "images/scenes/the-time-plague-0-13.svg",
+   "alt": "The Time Plague"
+  },
+  {
+   "start": "0-20",
+   "src": "images/scenes/the-time-plague-0-20.svg",
+   "alt": "The Time Plague"
+  },
+  {
+   "start": "0-26",
+   "src": "images/scenes/the-time-plague-0-26.svg",
+   "alt": "The Time Plague"
+  },
+  {
+   "start": "0-32",
+   "src": "images/scenes/the-time-plague-0-32.svg",
+   "alt": "The Time Plague"
+  },
+  {
+   "start": "0-38",
+   "src": "images/scenes/the-time-plague-0-38.svg",
+   "alt": "The Time Plague"
+  },
+  {
+   "start": "0-45",
+   "src": "images/scenes/the-time-plague-0-45.svg",
+   "alt": "The Time Plague"
+  },
+  {
+   "start": "0-51",
+   "src": "images/scenes/the-time-plague-0-51.svg",
+   "alt": "The Time Plague"
+  }
+ ],
+ "lost-and-found": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/lost-and-found-0-0.svg",
+   "alt": "Lost and Found"
+  },
+  {
+   "start": "0-7",
+   "src": "images/scenes/lost-and-found-0-7.svg",
+   "alt": "Lost and Found"
+  },
+  {
+   "start": "0-14",
+   "src": "images/scenes/lost-and-found-0-14.svg",
+   "alt": "Lost and Found"
+  },
+  {
+   "start": "0-20",
+   "src": "images/scenes/lost-and-found-0-20.svg",
+   "alt": "Lost and Found"
+  },
+  {
+   "start": "0-26",
+   "src": "images/scenes/lost-and-found-0-26.svg",
+   "alt": "Lost and Found"
+  },
+  {
+   "start": "0-32",
+   "src": "images/scenes/lost-and-found-0-32.svg",
+   "alt": "Lost and Found"
+  },
+  {
+   "start": "0-38",
+   "src": "images/scenes/lost-and-found-0-38.svg",
+   "alt": "Lost and Found"
+  },
+  {
+   "start": "0-46",
+   "src": "images/scenes/lost-and-found-0-46.svg",
+   "alt": "Lost and Found"
+  }
+ ],
+ "murder-in-thebes": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/murder-in-thebes-0-0.svg",
+   "alt": "Murder in Thebes"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/murder-in-thebes-0-6.svg",
+   "alt": "Murder in Thebes"
+  },
+  {
+   "start": "0-12",
+   "src": "images/scenes/murder-in-thebes-0-12.svg",
+   "alt": "Murder in Thebes"
+  },
+  {
+   "start": "0-19",
+   "src": "images/scenes/murder-in-thebes-0-19.svg",
+   "alt": "Murder in Thebes"
+  },
+  {
+   "start": "0-25",
+   "src": "images/scenes/murder-in-thebes-0-25.svg",
+   "alt": "Murder in Thebes"
+  },
+  {
+   "start": "0-31",
+   "src": "images/scenes/murder-in-thebes-0-31.svg",
+   "alt": "Murder in Thebes"
+  },
+  {
+   "start": "0-37",
+   "src": "images/scenes/murder-in-thebes-0-37.svg",
+   "alt": "Murder in Thebes"
+  },
+  {
+   "start": "0-43",
+   "src": "images/scenes/murder-in-thebes-0-43.svg",
+   "alt": "Murder in Thebes"
+  },
+  {
+   "start": "0-49",
+   "src": "images/scenes/murder-in-thebes-0-49.svg",
+   "alt": "Murder in Thebes"
+  },
+  {
+   "start": "0-55",
+   "src": "images/scenes/murder-in-thebes-0-55.svg",
+   "alt": "Murder in Thebes"
+  }
+ ],
+ "night-of-the-sentinels": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/night-of-the-sentinels-0-0.svg",
+   "alt": "Night of the Sentinels"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/night-of-the-sentinels-0-6.svg",
+   "alt": "Night of the Sentinels"
+  },
+  {
+   "start": "0-12",
+   "src": "images/scenes/night-of-the-sentinels-0-12.svg",
+   "alt": "Night of the Sentinels"
+  },
+  {
+   "start": "0-19",
+   "src": "images/scenes/night-of-the-sentinels-0-19.svg",
+   "alt": "Night of the Sentinels"
+  },
+  {
+   "start": "0-25",
+   "src": "images/scenes/night-of-the-sentinels-0-25.svg",
+   "alt": "Night of the Sentinels"
+  },
+  {
+   "start": "0-31",
+   "src": "images/scenes/night-of-the-sentinels-0-31.svg",
+   "alt": "Night of the Sentinels"
+  },
+  {
+   "start": "0-37",
+   "src": "images/scenes/night-of-the-sentinels-0-37.svg",
+   "alt": "Night of the Sentinels"
+  },
+  {
+   "start": "0-43",
+   "src": "images/scenes/night-of-the-sentinels-0-43.svg",
+   "alt": "Night of the Sentinels"
+  },
+  {
+   "start": "0-49",
+   "src": "images/scenes/night-of-the-sentinels-0-49.svg",
+   "alt": "Night of the Sentinels"
+  },
+  {
+   "start": "0-55",
+   "src": "images/scenes/night-of-the-sentinels-0-55.svg",
+   "alt": "Night of the Sentinels"
+  },
+  {
+   "start": "0-61",
+   "src": "images/scenes/night-of-the-sentinels-0-61.svg",
+   "alt": "Night of the Sentinels"
+  },
+  {
+   "start": "0-67",
+   "src": "images/scenes/night-of-the-sentinels-0-67.svg",
+   "alt": "Night of the Sentinels"
+  }
+ ],
+ "days-of-future-past": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/days-of-future-past-0-0.svg",
+   "alt": "Days of Future Past"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/days-of-future-past-0-6.svg",
+   "alt": "Days of Future Past"
+  },
+  {
+   "start": "0-12",
+   "src": "images/scenes/days-of-future-past-0-12.svg",
+   "alt": "Days of Future Past"
+  },
+  {
+   "start": "0-18",
+   "src": "images/scenes/days-of-future-past-0-18.svg",
+   "alt": "Days of Future Past"
+  },
+  {
+   "start": "0-24",
+   "src": "images/scenes/days-of-future-past-0-24.svg",
+   "alt": "Days of Future Past"
+  },
+  {
+   "start": "0-30",
+   "src": "images/scenes/days-of-future-past-0-30.svg",
+   "alt": "Days of Future Past"
+  },
+  {
+   "start": "0-36",
+   "src": "images/scenes/days-of-future-past-0-36.svg",
+   "alt": "Days of Future Past"
+  },
+  {
+   "start": "0-42",
+   "src": "images/scenes/days-of-future-past-0-42.svg",
+   "alt": "Days of Future Past"
+  },
+  {
+   "start": "0-48",
+   "src": "images/scenes/days-of-future-past-0-48.svg",
+   "alt": "Days of Future Past"
+  },
+  {
+   "start": "0-54",
+   "src": "images/scenes/days-of-future-past-0-54.svg",
+   "alt": "Days of Future Past"
+  },
+  {
+   "start": "0-60",
+   "src": "images/scenes/days-of-future-past-0-60.svg",
+   "alt": "Days of Future Past"
+  }
+ ],
+ "the-savage-land": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/the-savage-land-0-0.svg",
+   "alt": "The Savage Land"
+  },
+  {
+   "start": "0-7",
+   "src": "images/scenes/the-savage-land-0-7.svg",
+   "alt": "The Savage Land"
+  },
+  {
+   "start": "0-13",
+   "src": "images/scenes/the-savage-land-0-13.svg",
+   "alt": "The Savage Land"
+  },
+  {
+   "start": "0-19",
+   "src": "images/scenes/the-savage-land-0-19.svg",
+   "alt": "The Savage Land"
+  },
+  {
+   "start": "0-25",
+   "src": "images/scenes/the-savage-land-0-25.svg",
+   "alt": "The Savage Land"
+  },
+  {
+   "start": "0-31",
+   "src": "images/scenes/the-savage-land-0-31.svg",
+   "alt": "The Savage Land"
+  },
+  {
+   "start": "0-38",
+   "src": "images/scenes/the-savage-land-0-38.svg",
+   "alt": "The Savage Land"
+  }
+ ],
+ "till-death-do-us-part": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/till-death-do-us-part-0-0.svg",
+   "alt": "Till Death Do Us Part"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/till-death-do-us-part-0-6.svg",
+   "alt": "Till Death Do Us Part"
+  },
+  {
+   "start": "0-12",
+   "src": "images/scenes/till-death-do-us-part-0-12.svg",
+   "alt": "Till Death Do Us Part"
+  },
+  {
+   "start": "0-18",
+   "src": "images/scenes/till-death-do-us-part-0-18.svg",
+   "alt": "Till Death Do Us Part"
+  },
+  {
+   "start": "0-24",
+   "src": "images/scenes/till-death-do-us-part-0-24.svg",
+   "alt": "Till Death Do Us Part"
+  },
+  {
+   "start": "0-30",
+   "src": "images/scenes/till-death-do-us-part-0-30.svg",
+   "alt": "Till Death Do Us Part"
+  },
+  {
+   "start": "0-36",
+   "src": "images/scenes/till-death-do-us-part-0-36.svg",
+   "alt": "Till Death Do Us Part"
+  },
+  {
+   "start": "0-42",
+   "src": "images/scenes/till-death-do-us-part-0-42.svg",
+   "alt": "Till Death Do Us Part"
+  },
+  {
+   "start": "0-48",
+   "src": "images/scenes/till-death-do-us-part-0-48.svg",
+   "alt": "Till Death Do Us Part"
+  }
+ ],
+ "the-phoenix-saga": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/the-phoenix-saga-0-0.svg",
+   "alt": "The Phoenix Saga"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/the-phoenix-saga-0-6.svg",
+   "alt": "The Phoenix Saga"
+  },
+  {
+   "start": "0-12",
+   "src": "images/scenes/the-phoenix-saga-0-12.svg",
+   "alt": "The Phoenix Saga"
+  },
+  {
+   "start": "0-18",
+   "src": "images/scenes/the-phoenix-saga-0-18.svg",
+   "alt": "The Phoenix Saga"
+  },
+  {
+   "start": "0-24",
+   "src": "images/scenes/the-phoenix-saga-0-24.svg",
+   "alt": "The Phoenix Saga"
+  },
+  {
+   "start": "0-7",
+   "src": "images/scenes/the-phoenix-saga-0-7.svg",
+   "alt": "The Phoenix Saga"
+  },
+  {
+   "start": "0-13",
+   "src": "images/scenes/the-phoenix-saga-0-13.svg",
+   "alt": "The Phoenix Saga"
+  },
+  {
+   "start": "0-19",
+   "src": "images/scenes/the-phoenix-saga-0-19.svg",
+   "alt": "The Phoenix Saga"
+  },
+  {
+   "start": "0-25",
+   "src": "images/scenes/the-phoenix-saga-0-25.svg",
+   "alt": "The Phoenix Saga"
+  },
+  {
+   "start": "0-31",
+   "src": "images/scenes/the-phoenix-saga-0-31.svg",
+   "alt": "The Phoenix Saga"
+  },
+  {
+   "start": "0-37",
+   "src": "images/scenes/the-phoenix-saga-0-37.svg",
+   "alt": "The Phoenix Saga"
+  },
+  {
+   "start": "0-43",
+   "src": "images/scenes/the-phoenix-saga-0-43.svg",
+   "alt": "The Phoenix Saga"
+  },
+  {
+   "start": "0-50",
+   "src": "images/scenes/the-phoenix-saga-0-50.svg",
+   "alt": "The Phoenix Saga"
+  }
+ ],
+ "time-fugitives": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/time-fugitives-0-0.svg",
+   "alt": "Time Fugitives"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/time-fugitives-0-6.svg",
+   "alt": "Time Fugitives"
+  },
+  {
+   "start": "0-12",
+   "src": "images/scenes/time-fugitives-0-12.svg",
+   "alt": "Time Fugitives"
+  },
+  {
+   "start": "0-19",
+   "src": "images/scenes/time-fugitives-0-19.svg",
+   "alt": "Time Fugitives"
+  },
+  {
+   "start": "0-25",
+   "src": "images/scenes/time-fugitives-0-25.svg",
+   "alt": "Time Fugitives"
+  },
+  {
+   "start": "0-32",
+   "src": "images/scenes/time-fugitives-0-32.svg",
+   "alt": "Time Fugitives"
+  },
+  {
+   "start": "0-38",
+   "src": "images/scenes/time-fugitives-0-38.svg",
+   "alt": "Time Fugitives"
+  },
+  {
+   "start": "0-45",
+   "src": "images/scenes/time-fugitives-0-45.svg",
+   "alt": "Time Fugitives"
+  }
+ ],
+ "the-dark-phoenix-saga": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/the-dark-phoenix-saga-0-0.svg",
+   "alt": "The Dark Phoenix Saga"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/the-dark-phoenix-saga-0-6.svg",
+   "alt": "The Dark Phoenix Saga"
+  },
+  {
+   "start": "0-12",
+   "src": "images/scenes/the-dark-phoenix-saga-0-12.svg",
+   "alt": "The Dark Phoenix Saga"
+  },
+  {
+   "start": "0-18",
+   "src": "images/scenes/the-dark-phoenix-saga-0-18.svg",
+   "alt": "The Dark Phoenix Saga"
+  },
+  {
+   "start": "0-24",
+   "src": "images/scenes/the-dark-phoenix-saga-0-24.svg",
+   "alt": "The Dark Phoenix Saga"
+  },
+  {
+   "start": "0-31",
+   "src": "images/scenes/the-dark-phoenix-saga-0-31.svg",
+   "alt": "The Dark Phoenix Saga"
+  },
+  {
+   "start": "0-19",
+   "src": "images/scenes/the-dark-phoenix-saga-0-19.svg",
+   "alt": "The Dark Phoenix Saga"
+  },
+  {
+   "start": "0-25",
+   "src": "images/scenes/the-dark-phoenix-saga-0-25.svg",
+   "alt": "The Dark Phoenix Saga"
+  },
+  {
+   "start": "0-39",
+   "src": "images/scenes/the-dark-phoenix-saga-0-39.svg",
+   "alt": "The Dark Phoenix Saga"
+  }
+ ],
+ "obsession": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/obsession-0-0.svg",
+   "alt": "Obsession"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/obsession-0-6.svg",
+   "alt": "Obsession"
+  },
+  {
+   "start": "0-13",
+   "src": "images/scenes/obsession-0-13.svg",
+   "alt": "Obsession"
+  },
+  {
+   "start": "0-19",
+   "src": "images/scenes/obsession-0-19.svg",
+   "alt": "Obsession"
+  },
+  {
+   "start": "0-25",
+   "src": "images/scenes/obsession-0-25.svg",
+   "alt": "Obsession"
+  },
+  {
+   "start": "0-32",
+   "src": "images/scenes/obsession-0-32.svg",
+   "alt": "Obsession"
+  },
+  {
+   "start": "0-38",
+   "src": "images/scenes/obsession-0-38.svg",
+   "alt": "Obsession"
+  }
+ ],
+ "one-mans-worth": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/one-mans-worth-0-0.svg",
+   "alt": "One Man's Worth"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/one-mans-worth-0-6.svg",
+   "alt": "One Man's Worth"
+  },
+  {
+   "start": "0-12",
+   "src": "images/scenes/one-mans-worth-0-12.svg",
+   "alt": "One Man's Worth"
+  },
+  {
+   "start": "0-18",
+   "src": "images/scenes/one-mans-worth-0-18.svg",
+   "alt": "One Man's Worth"
+  },
+  {
+   "start": "0-25",
+   "src": "images/scenes/one-mans-worth-0-25.svg",
+   "alt": "One Man's Worth"
+  },
+  {
+   "start": "0-31",
+   "src": "images/scenes/one-mans-worth-0-31.svg",
+   "alt": "One Man's Worth"
+  },
+  {
+   "start": "0-24",
+   "src": "images/scenes/one-mans-worth-0-24.svg",
+   "alt": "One Man's Worth"
+  },
+  {
+   "start": "0-30",
+   "src": "images/scenes/one-mans-worth-0-30.svg",
+   "alt": "One Man's Worth"
+  },
+  {
+   "start": "0-36",
+   "src": "images/scenes/one-mans-worth-0-36.svg",
+   "alt": "One Man's Worth"
+  }
+ ],
+ "graduation-day": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/graduation-day-0-0.svg",
+   "alt": "Graduation Day"
+  },
+  {
+   "start": "0-7",
+   "src": "images/scenes/graduation-day-0-7.svg",
+   "alt": "Graduation Day"
+  },
+  {
+   "start": "0-13",
+   "src": "images/scenes/graduation-day-0-13.svg",
+   "alt": "Graduation Day"
+  },
+  {
+   "start": "0-20",
+   "src": "images/scenes/graduation-day-0-20.svg",
+   "alt": "Graduation Day"
+  },
+  {
+   "start": "0-26",
+   "src": "images/scenes/graduation-day-0-26.svg",
+   "alt": "Graduation Day"
+  },
+  {
+   "start": "0-32",
+   "src": "images/scenes/graduation-day-0-32.svg",
+   "alt": "Graduation Day"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/graduation-day-0-6.svg",
+   "alt": "Graduation Day"
+  },
+  {
+   "start": "0-12",
+   "src": "images/scenes/graduation-day-0-12.svg",
+   "alt": "Graduation Day"
+  },
+  {
+   "start": "0-19",
+   "src": "images/scenes/graduation-day-0-19.svg",
+   "alt": "Graduation Day"
+  },
+  {
+   "start": "0-33",
+   "src": "images/scenes/graduation-day-0-33.svg",
+   "alt": "Graduation Day"
+  },
+  {
+   "start": "0-39",
+   "src": "images/scenes/graduation-day-0-39.svg",
+   "alt": "Graduation Day"
+  },
+  {
+   "start": "0-47",
+   "src": "images/scenes/graduation-day-0-47.svg",
+   "alt": "Graduation Day"
+  },
+  {
+   "start": "0-54",
+   "src": "images/scenes/graduation-day-0-54.svg",
+   "alt": "Graduation Day"
+  },
+  {
+   "start": "0-60",
+   "src": "images/scenes/graduation-day-0-60.svg",
+   "alt": "Graduation Day"
+  }
+ ],
+ "sanctuary": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/sanctuary-0-0.svg",
+   "alt": "Sanctuary"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/sanctuary-0-6.svg",
+   "alt": "Sanctuary"
+  },
+  {
+   "start": "0-12",
+   "src": "images/scenes/sanctuary-0-12.svg",
+   "alt": "Sanctuary"
+  },
+  {
+   "start": "0-18",
+   "src": "images/scenes/sanctuary-0-18.svg",
+   "alt": "Sanctuary"
+  },
+  {
+   "start": "0-24",
+   "src": "images/scenes/sanctuary-0-24.svg",
+   "alt": "Sanctuary"
+  },
+  {
+   "start": "0-31",
+   "src": "images/scenes/sanctuary-0-31.svg",
+   "alt": "Sanctuary"
+  }
+ ],
+ "to-me-my-x-men": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/to-me-my-x-men-0-0.svg",
+   "alt": "To Me, My X-Men"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/to-me-my-x-men-0-6.svg",
+   "alt": "To Me, My X-Men"
+  },
+  {
+   "start": "0-12",
+   "src": "images/scenes/to-me-my-x-men-0-12.svg",
+   "alt": "To Me, My X-Men"
+  },
+  {
+   "start": "0-18",
+   "src": "images/scenes/to-me-my-x-men-0-18.svg",
+   "alt": "To Me, My X-Men"
+  },
+  {
+   "start": "0-24",
+   "src": "images/scenes/to-me-my-x-men-0-24.svg",
+   "alt": "To Me, My X-Men"
+  },
+  {
+   "start": "0-31",
+   "src": "images/scenes/to-me-my-x-men-0-31.svg",
+   "alt": "To Me, My X-Men"
+  },
+  {
+   "start": "0-30",
+   "src": "images/scenes/to-me-my-x-men-0-30.svg",
+   "alt": "To Me, My X-Men"
+  },
+  {
+   "start": "0-36",
+   "src": "images/scenes/to-me-my-x-men-0-36.svg",
+   "alt": "To Me, My X-Men"
+  },
+  {
+   "start": "0-42",
+   "src": "images/scenes/to-me-my-x-men-0-42.svg",
+   "alt": "To Me, My X-Men"
+  }
+ ],
+ "tolerance-is-extinction": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/tolerance-is-extinction-0-0.svg",
+   "alt": "Tolerance Is Extinction"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/tolerance-is-extinction-0-6.svg",
+   "alt": "Tolerance Is Extinction"
+  },
+  {
+   "start": "0-13",
+   "src": "images/scenes/tolerance-is-extinction-0-13.svg",
+   "alt": "Tolerance Is Extinction"
+  },
+  {
+   "start": "0-19",
+   "src": "images/scenes/tolerance-is-extinction-0-19.svg",
+   "alt": "Tolerance Is Extinction"
+  },
+  {
+   "start": "0-25",
+   "src": "images/scenes/tolerance-is-extinction-0-25.svg",
+   "alt": "Tolerance Is Extinction"
+  },
+  {
+   "start": "0-12",
+   "src": "images/scenes/tolerance-is-extinction-0-12.svg",
+   "alt": "Tolerance Is Extinction"
+  },
+  {
+   "start": "0-18",
+   "src": "images/scenes/tolerance-is-extinction-0-18.svg",
+   "alt": "Tolerance Is Extinction"
+  },
+  {
+   "start": "0-24",
+   "src": "images/scenes/tolerance-is-extinction-0-24.svg",
+   "alt": "Tolerance Is Extinction"
+  },
+  {
+   "start": "0-30",
+   "src": "images/scenes/tolerance-is-extinction-0-30.svg",
+   "alt": "Tolerance Is Extinction"
+  },
+  {
+   "start": "0-36",
+   "src": "images/scenes/tolerance-is-extinction-0-36.svg",
+   "alt": "Tolerance Is Extinction"
+  }
+ ],
+ "family-ties": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/family-ties-0-0.svg",
+   "alt": "Family Ties"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/family-ties-0-6.svg",
+   "alt": "Family Ties"
+  },
+  {
+   "start": "0-12",
+   "src": "images/scenes/family-ties-0-12.svg",
+   "alt": "Family Ties"
+  },
+  {
+   "start": "0-18",
+   "src": "images/scenes/family-ties-0-18.svg",
+   "alt": "Family Ties"
+  },
+  {
+   "start": "0-24",
+   "src": "images/scenes/family-ties-0-24.svg",
+   "alt": "Family Ties"
+  },
+  {
+   "start": "0-30",
+   "src": "images/scenes/family-ties-0-30.svg",
+   "alt": "Family Ties"
+  }
+ ],
+ "lost-in-time": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/lost-in-time-0-0.svg",
+   "alt": "Lost in Time"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/lost-in-time-0-6.svg",
+   "alt": "Lost in Time"
+  },
+  {
+   "start": "0-12",
+   "src": "images/scenes/lost-in-time-0-12.svg",
+   "alt": "Lost in Time"
+  },
+  {
+   "start": "0-18",
+   "src": "images/scenes/lost-in-time-0-18.svg",
+   "alt": "Lost in Time"
+  },
+  {
+   "start": "0-25",
+   "src": "images/scenes/lost-in-time-0-25.svg",
+   "alt": "Lost in Time"
+  },
+  {
+   "start": "0-31",
+   "src": "images/scenes/lost-in-time-0-31.svg",
+   "alt": "Lost in Time"
+  },
+  {
+   "start": "0-19",
+   "src": "images/scenes/lost-in-time-0-19.svg",
+   "alt": "Lost in Time"
+  },
+  {
+   "start": "0-26",
+   "src": "images/scenes/lost-in-time-0-26.svg",
+   "alt": "Lost in Time"
+  },
+  {
+   "start": "0-33",
+   "src": "images/scenes/lost-in-time-0-33.svg",
+   "alt": "Lost in Time"
+  }
+ ],
+ "beyond-good-and-evil": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/beyond-good-and-evil-0-0.svg",
+   "alt": "Beyond Good and Evil"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/beyond-good-and-evil-0-6.svg",
+   "alt": "Beyond Good and Evil"
+  },
+  {
+   "start": "0-12",
+   "src": "images/scenes/beyond-good-and-evil-0-12.svg",
+   "alt": "Beyond Good and Evil"
+  },
+  {
+   "start": "0-18",
+   "src": "images/scenes/beyond-good-and-evil-0-18.svg",
+   "alt": "Beyond Good and Evil"
+  },
+  {
+   "start": "0-25",
+   "src": "images/scenes/beyond-good-and-evil-0-25.svg",
+   "alt": "Beyond Good and Evil"
+  },
+  {
+   "start": "0-31",
+   "src": "images/scenes/beyond-good-and-evil-0-31.svg",
+   "alt": "Beyond Good and Evil"
+  },
+  {
+   "start": "0-37",
+   "src": "images/scenes/beyond-good-and-evil-0-37.svg",
+   "alt": "Beyond Good and Evil"
+  }
+ ],
+ "the-sacrifice": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/the-sacrifice-0-0.svg",
+   "alt": "The Sacrifice"
+  },
+  {
+   "start": "0-7",
+   "src": "images/scenes/the-sacrifice-0-7.svg",
+   "alt": "The Sacrifice"
+  },
+  {
+   "start": "0-14",
+   "src": "images/scenes/the-sacrifice-0-14.svg",
+   "alt": "The Sacrifice"
+  },
+  {
+   "start": "0-20",
+   "src": "images/scenes/the-sacrifice-0-20.svg",
+   "alt": "The Sacrifice"
+  },
+  {
+   "start": "0-26",
+   "src": "images/scenes/the-sacrifice-0-26.svg",
+   "alt": "The Sacrifice"
+  },
+  {
+   "start": "0-32",
+   "src": "images/scenes/the-sacrifice-0-32.svg",
+   "alt": "The Sacrifice"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/the-sacrifice-0-6.svg",
+   "alt": "The Sacrifice"
+  },
+  {
+   "start": "0-12",
+   "src": "images/scenes/the-sacrifice-0-12.svg",
+   "alt": "The Sacrifice"
+  },
+  {
+   "start": "0-18",
+   "src": "images/scenes/the-sacrifice-0-18.svg",
+   "alt": "The Sacrifice"
+  },
+  {
+   "start": "0-24",
+   "src": "images/scenes/the-sacrifice-0-24.svg",
+   "alt": "The Sacrifice"
+  }
+ ],
+ "remember-it": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/remember-it-0-0.svg",
+   "alt": "Remember It"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/remember-it-0-6.svg",
+   "alt": "Remember It"
+  },
+  {
+   "start": "0-12",
+   "src": "images/scenes/remember-it-0-12.svg",
+   "alt": "Remember It"
+  },
+  {
+   "start": "0-18",
+   "src": "images/scenes/remember-it-0-18.svg",
+   "alt": "Remember It"
+  },
+  {
+   "start": "0-24",
+   "src": "images/scenes/remember-it-0-24.svg",
+   "alt": "Remember It"
+  },
+  {
+   "start": "0-31",
+   "src": "images/scenes/remember-it-0-31.svg",
+   "alt": "Remember It"
+  }
+ ],
+ "the-danger-room": [
+  {
+   "start": "0-0",
+   "src": "images/scenes/the-danger-room-0-0.svg",
+   "alt": "The Danger Room"
+  },
+  {
+   "start": "0-6",
+   "src": "images/scenes/the-danger-room-0-6.svg",
+   "alt": "The Danger Room"
+  },
+  {
+   "start": "0-14",
+   "src": "images/scenes/the-danger-room-0-14.svg",
+   "alt": "The Danger Room"
+  },
+  {
+   "start": "0-20",
+   "src": "images/scenes/the-danger-room-0-20.svg",
+   "alt": "The Danger Room"
+  },
+  {
+   "start": "0-26",
+   "src": "images/scenes/the-danger-room-0-26.svg",
+   "alt": "The Danger Room"
+  }
+ ]
+}
