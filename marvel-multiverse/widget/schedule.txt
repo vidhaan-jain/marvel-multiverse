@@ -1,0 +1,374 @@
+2026-12-14|jace-turner|Jace Turner|Earth-10005|8c52ff|A Sentinel Services agent whose daughter died on 7/15.
+2026-12-15|nebula|Nebula|Earth-616|ad1d1d|Thanos' other adopted daughter, rebuilt with machine parts each time she lost to Gamora.
+2026-12-16|abomination|Abomination|Earth-616|ad1d1d|Emil Blonsky, a soldier who took a super-soldier serum and gamma blood.
+2026-12-17|nico-minoru|Nico Minoru|Earth-616 S|13284a|Daughter of Robert and Tina Minoru, who wields the Staff of One.
+2026-12-18|storm-earth-92131|Storm|Earth-92131|1b2a7a|A weather goddess who is terrified of small spaces.
+2026-12-19|rocket-raccoon-rivals|Rocket Raccoon (Rivals)|The Chronoverse|14081f|The Guardians' engineer, whose swap devices carried Knull toward the White Hot Room.
+2026-12-20|aldrich-killian|Aldrich Killian|Earth-616|ad1d1d|A scientist Tony once ignored.
+2026-12-21|happy-hogan|Happy Hogan|Earth-616|ad1d1d|Tony Stark's loyal bodyguard and driver.
+2026-12-22|magneto-earth-92131|Magneto|Earth-92131|1b2a7a|Master of magnetism and Xavier's oldest friend and enemy.
+2026-12-23|ben-grimm-earth-121698|Ben Grimm|Earth-121698|0097b2|Reed's oldest friend, turned into the rocky Thing by the cosmic storm.
+2026-12-24|vanessa|Vanessa|Earth-10005|8c52ff|The love of Wade Wilson's life.
+2026-12-25|tandy-bowen|Tandy Bowen|Earth-616 S|13284a|A young woman in New Orleans who makes daggers of light and sees people's hopes.
+2026-12-26|kingo|Kingo|Earth-616|ad1d1d|A cheerful Eternal who became a Bollywood film star.
+2026-12-27|sersi|Sersi|Earth-616|ad1d1d|A gentle Eternal who can transform matter.
+2026-12-28|hank-pym|Hank Pym|Earth-616|ad1d1d|The scientist who discovered Pym Particles and became the first Ant-Man.
+2026-12-29|arnim-zola|Arnim Zola|Earth-616|ad1d1d|Hydra's chief scientist.
+2026-12-30|dracula-rivals|Dracula (Rivals)|The Chronoverse|14081f|The vampire lord who turned New York into endless night, and was finally killed by Blade.
+2026-12-31|luke-jacobson|Luke Jacobson|Earth-616|ad1d1d|The finest tailor of superhero suits in Los Angeles, who made She-Hulk's suit.
+2027-01-01|steve-rogers|Steve Rogers|Earth-616|ad1d1d|A small, sickly young man from Brooklyn who never backed down from a bully.
+2027-01-02|apocalypse-earth-92131|Apocalypse|Earth-92131|1b2a7a|The first mutant, five thousand years old.
+2027-01-03|harry-osborn|Harry Osborn|Earth-96283|004aad|Peter's best friend and Norman Osborn's son.
+2027-01-04|gorr|Gorr|Earth-616|ad1d1d|A man whose god let his people die, who took up the Necrosword and swore to kill every god.
+2027-01-05|arthur-harrow|Arthur Harrow|Earth-616|ad1d1d|Khonshu's former avatar, who served Ammit.
+2027-01-06|ben-reilly-earth-trn1832|Ben Reilly|Earth-TRN1832|2b2b2b|A tired 1930s private investigator who was once New York's only superhero, the Spider.
+2027-01-07|tommy-maximoff|Tommy Maximoff|Earth-616|ad1d1d|One of Wanda's twin sons in Westview, as fast as his uncle.
+2027-01-08|cletus-kasady|Cletus Kasady|Earth-688|3a0d12|A serial killer in San Quentin prison.
+2027-01-09|elektra-natchios|Elektra Natchios|Earth-616|ad1d1d|A deadly fighter trained by Stick and drawn to Matt Murdock at Columbia University.
+2027-01-10|vision|Vision|Earth-616|ad1d1d|A synthetic being made from vibranium, living tissue, pieces of J.A.R.V.I.S.
+2027-01-11|charles-xavier|Charles Xavier|Earth-10005|8c52ff|A powerful telepath who dreamed of peace between mutants and humans.
+2027-01-12|phoenix-rivals|Phoenix (Rivals)|The Chronoverse|14081f|Jean Grey, host of the Phoenix Force, later the White Phoenix.
+2027-01-13|matt-murdock|Matt Murdock|Earth-616|ad1d1d|A boy from Hell's Kitchen who was blinded by chemicals in 1994, which sharpened all his other senses.
+2027-01-14|ravonna-renslayer|Ravonna Renslayer|Earth-616|ad1d1d|A TVA general who works closely with He Who Remains.
+2027-01-15|kilgrave|Kilgrave|Earth-616|ad1d1d|A man in a purple suit whose voice forces anyone who hears it to obey.
+2027-01-16|juggernaut-earth-92131|Juggernaut|Earth-92131|1b2a7a|Xavier's unstoppable stepbrother, powered by the gem of Cyttorak.
+2027-01-17|okoye|Okoye|Earth-616|ad1d1d|General of the Dora Milaje, the Wakandan king's guard.
+2027-01-18|bastion|Bastion|Earth-92131|1b2a7a|A man infected by machines from the future, who built the Sentinels that destroyed Genosha.
+2027-01-19|sarge|Sarge|Earth-616 S|13284a|An ancient being who came to Earth wearing Phil Coulson's face and hunted the Shrikes.
+2027-01-20|daisy-johnson|Daisy Johnson|Earth-616|ad1d1d|The hacker on Coulson's team who went by Skye.
+2027-01-21|natalie-washington|Natalie Washington|Earth-616|ad1d1d|Riri's best friend, killed in a drive-by shooting, copied by Riri's A.I., and brought back by Mephisto.
+2027-01-22|kamala-khan|Kamala Khan|Earth-616|ad1d1d|A girl from the future who reached back to 1947 to save her great-grandmother during the Partition.
+2027-01-23|sue-storm-earth-121698|Sue Storm|Earth-121698|0097b2|The Invisible Woman of the 2000s films.
+2027-01-24|jennifer-walters|Jennifer Walters|Earth-616|ad1d1d|Bruce Banner's cousin, a lawyer who became a Hulk when his blood mixed with hers after a car crash.
+2027-01-25|hela|Hela|Earth-616|ad1d1d|Odin's firstborn and his executioner during the conquest of the Nine Realms.
+2027-01-26|agatha-harkness|Agatha Harkness|Earth-616|ad1d1d|A powerful witch born into a coven led by her own mother.
+2027-01-27|n-jobu|N'Jobu|Earth-616|ad1d1d|A Wakandan prince living in Oakland who planned to give vibranium weapons to the oppressed.
+2027-01-28|magneto|Magneto|Earth-10005|8c52ff|Erik Lehnsherr, a master of magnetism who survived a concentration camp.
+2027-01-29|marc-spector|Marc Spector|Earth-616|ad1d1d|A mercenary brought back from death by Khonshu to be his avatar, the Moon Knight.
+2027-01-30|hive|Hive|Earth-616|ad1d1d|The first Inhuman the Kree ever made, banished to Maveth.
+2027-01-31|gregory-sallinger|Gregory Sallinger|Earth-616|ad1d1d|A serial killer who believed he was better than everyone.
+2027-02-01|shang-chi|Shang-Chi|Earth-616|ad1d1d|Wenwu and Ying Li's son, trained as an assassin by his father.
+2027-02-02|andy-strucker|Andy Strucker|Earth-10005|8c52ff|Reed and Caitlin's son, a powerful telekinetic.
+2027-02-03|yelena-belova|Yelena Belova|Earth-616|ad1d1d|Natasha's "little sister" from the undercover family in Ohio.
+2027-02-04|kang|Kang|Earth-616|ad1d1d|A variant of a man who learned to cross time.
+2027-02-05|lilandra|Lilandra|Earth-92131|1b2a7a|Empress of the Shi'ar, who loves Charles Xavier.
+2027-02-06|bill-foster|Bill Foster|Earth-616|ad1d1d|A scientist who worked with Hank Pym on Project Goliath and could grow to giant size.
+2027-02-07|yondu|Yondu|Earth-616|ad1d1d|The blue-skinned Ravager captain who was paid to bring Peter Quill to Ego but kept him instead.
+2027-02-08|shuri|Shuri|Earth-616|ad1d1d|T'Chaka's daughter and T'Challa's younger sister, a technology genius.
+2027-02-09|riri-williams|Riri Williams|Earth-616|ad1d1d|A young genius from Chicago, nicknamed "old Ironhead" by her stepfather as a child.
+2027-02-10|mariah-dillard|Mariah Dillard|Earth-616|ad1d1d|A Harlem city councilwoman and Cottonmouth's cousin, who took over the family business.
+2027-02-11|vanessa-fisk|Vanessa Fisk|Earth-616|ad1d1d|Wilson Fisk's wife, who ran his empire while he was away, had Foggy Nelson killed, and died after a shard of glass struck her.
+2027-02-12|ned-leeds|Ned Leeds|Earth-616|ad1d1d|Peter Parker's best friend at school in Queens, who found out Peter was Spider-Man and appointed himself his "guy in the chair".
+2027-02-13|helmut-zemo|Helmut Zemo|Earth-616|ad1d1d|A former Sokovian special forces colonel whose family died in Sokovia.
+2027-02-14|gwen-stacy-earth-65|Gwen Stacy|Earth-65|14141f|The Gwen Stacy of a world where she was bitten instead of Peter.
+2027-02-15|leo-fitz|Leo Fitz|Earth-616|ad1d1d|The engineering half of Coulson's science team.
+2027-02-16|collector|Collector|Earth-616|ad1d1d|Taneleer Tivan, an Elder of the Universe who collects rare creatures and relics.
+2027-02-17|maximus|Maximus|Earth-616 S|13284a|Black Bolt's younger brother, who came out of Terrigenesis without powers and seized his brother's throne.
+2027-02-18|mister-sinister|Mister Sinister|Earth-92131|1b2a7a|A Victorian scientist turned genetic monster, obsessed with the child of Scott Summers and Jean Grey.
+2027-02-19|kraven-earth-688|Kraven|Earth-688|3a0d12|A Russian crime lord's son who gained a predator's powers after a lion attack.
+2027-02-20|sebastian-shaw|Sebastian Shaw|Earth-10005|8c52ff|The Nazi scientist who tortured young Erik Lehnsherr.
+2027-02-21|k-uk-ulkan|K'uk'ulkan|Earth-616|ad1d1d|The boy whose people took the vibranium remedy and went into the ocean.
+2027-02-22|luke-cage|Luke Cage|Earth-616|ad1d1d|A quiet man from Harlem whose skin nothing can break.
+2027-02-23|cassie-lang|Cassie Lang|Earth-616|ad1d1d|Scott Lang's young daughter.
+2027-02-24|peter-parker|Peter Parker|Earth-616|ad1d1d|A fifteen-year-old from Queens who fights crime in a homemade suit as Spider-Man, until Tony Stark recruits him.
+2027-02-25|uatu|Uatu|Earth-616|ad1d1d|A Watcher who sees every reality.
+2027-02-26|valkyrie|Valkyrie|Earth-616|ad1d1d|The last of Asgard's warrior women, who hid on Sakaar until Thor found her.
+2027-02-27|logan-deadpool-wolverine|Logan (Deadpool & Wolverine)|Earth-10005 B.1|1f2a4d|A Wolverine from another universe, called the worst Wolverine in the multiverse because his X-Men died after he walked away from them.
+2027-02-28|drax-the-destroyer|Drax the Destroyer|Earth-616|ad1d1d|A warrior whose wife and daughter were murdered by Ronan.
+2027-03-01|general-ross|General Ross|Earth-616|ad1d1d|The army general who hunted the Hulk, later Secretary of State and President of the United States, who became the Red Hulk and locked himself in...
+2027-03-02|melinda-may|Melinda May|Earth-616|ad1d1d|A legendary S.H.I.E.L.D.
+2027-03-03|mystique|Mystique|Earth-10005|8c52ff|Raven, a shape-shifter raised like a sister to Charles Xavier.
+2027-03-04|dinah-madani|Dinah Madani|Earth-616|ad1d1d|A Homeland Security agent searching for the truth about Kandahar.
+2027-03-05|monica-rambeau|Monica Rambeau|Earth-616|ad1d1d|Maria Rambeau's daughter, a S.W.O.R.D.
+2027-03-06|ultron-rivals|Ultron (Rivals)|The Chronoverse|14081f|The machine who returned to Earth after Doom tried to erase him, and was reborn through Cerebro.
+2027-03-07|benjamin-poindexter|Benjamin Poindexter|Earth-616|ad1d1d|A boy with deadly aim from the Lyndhurst Home for Boys, who grew into a dangerous marksman.
+2027-03-08|jeff-the-land-shark|Jeff the Land Shark|The Chronoverse|14081f|A small, friendly land shark who sang the Guardians free of Knull, became a Guardian, and swallowed a Norn Stone.
+2027-03-09|curt-connors|Curt Connors|Earth-120703|173f6f|A one-armed scientist who used lizard DNA to regrow his arm and became the Lizard.
+2027-03-10|natasha-romanoff|Natasha Romanoff|Earth-616|ad1d1d|A spy raised and trained in the Red Room.
+2027-03-11|blade|Blade|Earth-26320|292927|A half-vampire "Daywalker" who hunts vampires.
+2027-03-12|nightcrawler-earth-92131|Nightcrawler|Earth-92131|1b2a7a|A gentle blue teleporter raised in a monastery.
+2027-03-13|gwen-stacy|Gwen Stacy|Earth-120703|173f6f|A brilliant student who works at Oscorp.
+2027-03-14|groot|Groot|Earth-616|ad1d1d|A tree-like being who can only say "I am Groot".
+2027-03-15|ego|Ego|Earth-616|ad1d1d|A Celestial who took shape around a brain at the centre of a planet.
+2027-03-16|laura-x-23|Laura (X-23)|Earth-10005 B.1|1f2a4d|A girl made by Transigen from Logan's DNA, with claws in her hands and feet, who crossed America with Logan and Charles and buried Logan in 2029.
+2027-03-17|red-skull|Red Skull|Earth-616|ad1d1d|Johann Schmidt, the head of Hydra, who took an early version of Erskine's serum and became the Red Skull.
+2027-03-18|scott-lang|Scott Lang|Earth-616|ad1d1d|An electrical engineer and ex-convict whom Hank Pym chose to become the new Ant-Man.
+2027-03-19|david-lieberman|David Lieberman|Earth-616|ad1d1d|An NSA analyst who faked his own death after leaking the Kandahar video, and became the hacker called Micro.
+2027-03-20|pepper-potts|Pepper Potts|Earth-616|ad1d1d|Tony Stark's assistant and the person he trusts most.
+2027-03-21|ajax|Ajax|Earth-10005|8c52ff|Francis Freeman, who ran the experiments that turned Wade Wilson into Deadpool.
+2027-03-22|wong|Wong|Earth-616|ad1d1d|A Master of the Mystic Arts and Stephen Strange's loyal friend.
+2027-03-23|mobius|Mobius|Earth-616|ad1d1d|A TVA agent with a great love of jet skis, whose memories of his life before the TVA were set aside.
+2027-03-24|strange-supreme|Strange Supreme|What If...?|8f1eae|A Stephen Strange who lost Christine instead of his hands, absorbed the power of countless beings to break an Absolute Point, and destroyed his...
+2027-03-25|knull-rivals|Knull (Rivals)|The Chronoverse|14081f|The god of darkness who made the first symbiote and the Necrosword All-Black.
+2027-03-26|maria-hill|Maria Hill|Earth-616|ad1d1d|Nick Fury's right hand, who coordinates the Avengers after the fall of S.H.I.E.L.D.
+2027-03-27|adrian-toomes|Adrian Toomes|Earth-616|ad1d1d|A salvage worker who lost his business to Damage Control and became the winged arms dealer called the Vulture.
+2027-03-28|lorna-dane-earth-10005|Lorna Dane|Earth-10005|8c52ff|A leader of the Mutant Underground who controls magnetism.
+2027-03-29|jocasta|Jocasta|Earth-616|ad1d1d|A synthezoid made in Josephine Carrington's image, who killed the founders of Markridge Biotech, fell in love with Ultron and was destroyed by...
+2027-03-30|billy-maximoff|Billy Maximoff|Earth-616|ad1d1d|One of Wanda's twin sons in Westview, who could hear thoughts.
+2027-03-31|curtis-hoyle|Curtis Hoyle|Earth-616|ad1d1d|Frank Castle's friend from the service, who runs a support group for veterans.
+2027-04-01|trish-walker|Trish Walker|Earth-616|ad1d1d|A radio host and Jessica's adopted sister.
+2027-04-02|jane-foster|Jane Foster|Earth-616|ad1d1d|An astrophysicist chasing strange storms in New Mexico who found Thor.
+2027-04-03|reed-richards-earth-121698|Reed Richards|Earth-121698|0097b2|The Fantastic Four's leader on Earth-121698.
+2027-04-04|chase-stein|Chase Stein|Earth-616 S|13284a|Son of Victor and Janet Stein, who built the Fistigons.
+2027-04-05|grant-ward|Grant Ward|Earth-616|ad1d1d|A specialist on Coulson's team who was a Hydra agent all along, planted there by John Garrett.
+2027-04-06|darren-cross|Darren Cross|Earth-616|ad1d1d|Hank Pym's former student, who copied the shrinking formula and built the Yellowjacket suit to sell to Hydra.
+2027-04-07|steven-grant|Steven Grant|Earth-616|ad1d1d|A gentle gift-shop worker in London who shares a body with Marc Spector.
+2027-04-08|ultron|Ultron|Earth-616|ad1d1d|An artificial intelligence built by Tony Stark and Bruce Banner from the mind inside the scepter's stone.
+2027-04-09|wilson-fisk|Wilson Fisk|Earth-616|ad1d1d|The softly spoken crime lord known as the Kingpin.
+2027-04-10|amy-bendix|Amy Bendix|Earth-616|ad1d1d|A teenage thief Frank Castle protected.
+2027-04-11|james-connors|James Connors|Earth-616 S|13284a|The New Orleans police officer who shot Billy Johnson.
+2027-04-12|nick-fury|Nick Fury|Earth-616|ad1d1d|The director of S.H.I.E.L.D.
+2027-04-13|andre-deschaine|Andre Deschaine|Earth-616 S|13284a|A jazz musician in New Orleans who drained people's hope and tried to become a god.
+2027-04-14|jemma-simmons|Jemma Simmons|Earth-616|ad1d1d|The biochemist half of Coulson's science team, and Fitz's closest friend.
+2027-04-15|sylvie|Sylvie|Outside space-time|000000|A variant of Loki, taken by the TVA as a girl, who spent her life running from it and killed He Who Remains.
+2027-04-16|bruce-banner|Bruce Banner|Earth-616|ad1d1d|A gentle scientist who was caught in a gamma radiation accident and now turns into the Hulk when he is angry.
+2027-04-17|mysterio|Mysterio|Earth-616|ad1d1d|A former Stark Industries engineer who faked a hero's story with drones and illusions, took Tony Stark's E.D.I.T.H.
+2027-04-18|peggy-carter|Peggy Carter|Earth-616|ad1d1d|A fearless British agent of the Strategic Scientific Reserve who trained Steve Rogers.
+2027-04-19|iron-fist-rivals|Iron Fist (Rivals)|The Chronoverse|14081f|Lin Lie, the swordsman Shou-Lao brought back to life.
+2027-04-20|wenwu|Wenwu|Earth-616|ad1d1d|A warrior who found the ten rings in the Middle Ages, gaining power and long life.
+2027-04-21|cyclops-earth-92131|Cyclops|Earth-92131|1b2a7a|Field leader of the X-Men, whose eyes fire beams that only ruby lenses can hold back.
+2027-04-22|deadpool|Deadpool|Earth-10005|8c52ff|Wade Wilson, a fast-talking mercenary with cancer.
+2027-04-23|eli-morrow|Eli Morrow|Earth-616|ad1d1d|Robbie's uncle, a Momentum scientist who wanted the Darkhold's power for himself.
+2027-04-24|milo|Milo|Earth-688|3a0d12|Michael Morbius's surrogate brother from the hospital in Greece, who stole the cure, loved being a vampire, and died in Michael's arms.
+2027-04-25|phil-coulson|Phil Coulson|Earth-616|ad1d1d|A loyal S.H.I.E.L.D.
+2027-04-26|high-evolutionary|High Evolutionary|Earth-616|ad1d1d|A restless being obsessed with creating the perfect species.
+2027-04-27|aisha|Aisha|Earth-616|ad1d1d|A Clandestine, a djinn exiled from the Noor dimension, who loved a human.
+2027-04-28|forge|Forge|Earth-92131|1b2a7a|A mutant inventor who can build anything.
+2027-04-29|stephen-strange|Stephen Strange|Earth-616|ad1d1d|A brilliant, arrogant neurosurgeon whose hands were ruined in a car crash.
+2027-04-30|parker-robbins|Parker Robbins|Earth-616|ad1d1d|A Chicago thief who made a deal with Mephisto for a magic hooded cloak.
+2027-05-01|frank-castle|Frank Castle|Earth-616|ad1d1d|A decorated Marine whose family was killed in a gang shootout in Central Park.
+2027-05-02|collector-rivals|Collector (Rivals)|The Chronoverse|14081f|An Elder of the Universe who keeps a living zoo.
+2027-05-03|karen-page|Karen Page|Earth-616|ad1d1d|A secretary at Union Allied who found the wrong file, and became the third member of Nelson and Murdock.
+2027-05-04|dreykov|Dreykov|Earth-616|ad1d1d|The cruel master of the Red Room, who turned stolen girls into Widows.
+2027-05-05|alexei-shostakov|Alexei Shostakov|Earth-616|ad1d1d|The Soviet super-soldier known as the Red Guardian.
+2027-05-06|foggy-nelson|Foggy Nelson|Earth-616|ad1d1d|Matt Murdock's best friend at university.
+2027-05-07|bucky-barnes|Bucky Barnes|Earth-616|ad1d1d|Steve Rogers' best friend from Brooklyn.
+2027-05-08|dizang|Dizang|The Chronoverse|14081f|Ruler of the Eighth City: Matt Murdock from another timeline, who killed the Beast and serves the Black Dragon Yinlong.
+2027-05-09|doom-2099|Doom 2099|The Chronoverse|14081f|The older Victor von Doom from the far future.
+2027-05-10|william-stryker|William Stryker|Earth-10005|8c52ff|The military scientist who ran Weapon X and hunted mutants.
+2027-05-11|karolina-dean|Karolina Dean|Earth-616 S|13284a|Daughter of Leslie Dean of the Church of Gibborim, and secretly of the alien Jonah.
+2027-05-12|jonah|Jonah|Earth-616 S|13284a|An ancient alien who controlled Pride through a yearly sacrifice.
+2027-05-13|mary-jane-watson|Mary Jane Watson|Earth-96283|004aad|Peter's neighbour and great love.
+2027-05-14|simon-williams|Simon Williams|Earth-616|ad1d1d|A struggling actor with secret ionic powers who won the lead in Von Kovak's Wonder Man, and broke Trevor out of prison.
+2027-05-15|calvin-zabo|Calvin Zabo|Earth-616|ad1d1d|A brilliant doctor who spent decades searching for his stolen daughter, Daisy Johnson, and turned himself into a monster along the way.
+2027-05-16|wolverine-earth-92131|Wolverine|Earth-92131|1b2a7a|A short-tempered Canadian with a healing factor and adamantium bones.
+2027-05-17|mephistopheles|Mephistopheles|Earth-121347|ff3131|A demon who buys souls in exchange for favours.
+2027-05-18|ava-starr|Ava Starr|Earth-616|ad1d1d|A woman whose body shifts in and out of reality after a quantum accident.
+2027-05-19|victor-timely|Victor Timely|Earth-616|ad1d1d|A young inventor in the 1800s who received the TVA handbook and built the Temporal Loom.
+2027-05-20|john-walker|John Walker|Earth-616|ad1d1d|A decorated soldier named the new Captain America, who lost the title after killing a man with the shield.
+2027-05-21|scott-summers|Scott Summers|Earth-10005|8c52ff|Cyclops, an X-Man who fires optic blasts and loves Jean Grey.
+2027-05-22|graydon-creed|Graydon Creed|Earth-92131|1b2a7a|Leader of the Friends of Humanity, son of Mystique and Sabretooth.
+2027-05-23|samuel-sterns|Samuel Sterns|Earth-616|ad1d1d|The scientist "Mr.
+2027-05-24|t-chaka|T'Chaka|Earth-616|ad1d1d|King of Wakanda who killed his brother N'Jobu in Oakland in 1992.
+2027-05-25|deadpool-rivals|Deadpool (Rivals)|The Chronoverse|14081f|Wade Wilson, who switched sides to save Rogue and became king of the Monster Kingdom of Staten Island.
+2027-05-26|spider-man-rivals|Spider-Man (Rivals)|The Chronoverse|14081f|Peter Parker, who joined the Web Warriors and freed Captain America from the Vault.
+2027-05-27|rogue|Rogue|Earth-10005|8c52ff|A girl whose touch drains life and powers.
+2027-05-28|peter-parker-earth-96283|Peter Parker|Earth-96283|004aad|A shy student in Queens who was bitten by a genetically altered spider in 2000.
+2027-05-29|holden-radcliffe|Holden Radcliffe|Earth-616|ad1d1d|A researcher who dreamed of freeing people from the limits of their bodies, and built AIDA and the Framework.
+2027-05-30|alfonso-mackenzie|Alfonso Mackenzie|Earth-616|ad1d1d|A S.H.I.E.L.D.
+2027-05-31|robert-reynolds|Robert Reynolds|Earth-616|ad1d1d|A troubled man who volunteered for O.X.E.'s Project Sentry and gained god-like powers, along with a dark side called the Void.
+2027-06-01|apocalypse|Apocalypse|Earth-10005|8c52ff|En Sabah Nur, the first mutant, worshipped as a god in ancient Egypt.
+2027-06-02|maya-lopez|Maya Lopez|Earth-616|ad1d1d|A deaf young woman raised inside Kingpin's criminal world.
+2027-06-03|robbie-reyes|Robbie Reyes|Earth-616|ad1d1d|A young mechanic in Los Angeles who became a Ghost Rider who drives a burning car.
+2027-06-04|malcolm-ducasse|Malcolm Ducasse|Earth-616|ad1d1d|Jessica's neighbour, who came to work for her and then for Hogarth.
+2027-06-05|korg|Korg|Earth-616|ad1d1d|A gentle warrior made of rock, one of the fighters who ended up on Sakaar.
+2027-06-06|america-chavez|America Chavez|Earth-616|ad1d1d|A teenager who can punch star-shaped doorways between universes.
+2027-06-07|harry-osborn-earth-120703|Harry Osborn|Earth-120703|173f6f|Peter's childhood friend, who inherited Oscorp and his father's illness.
+2027-06-08|brigid-o-reilly|Brigid O'Reilly|Earth-616 S|13284a|An honest New Orleans detective.
+2027-06-09|gravik|Gravik|Earth-616|ad1d1d|A Skrull orphan who grew up spying for Nick Fury, then led the rebel Skrulls in a secret invasion of Earth.
+2027-06-10|johnny-blaze|Johnny Blaze|Earth-121347|ff3131|A stunt rider who sold his soul to save his father and became the Ghost Rider.
+2027-06-11|professor-x-earth-92131|Professor X|Earth-92131|1b2a7a|Founder of the X-Men, a telepath who dreams of peace between mutants and humans.
+2027-06-12|apocalypse-rivals|Apocalypse (Rivals)|The Chronoverse|14081f|The first mutant, who built the Faith Harvesting Engine and was stabbed during his ascension.
+2027-06-13|james-rhodes|James Rhodes|Earth-616|ad1d1d|Tony's best friend and an Air Force officer, who later became War Machine.
+2027-06-14|victor-von-doom|Victor Von Doom|Earth-121698|0097b2|Reed's rival, whose body turned to metal after the cosmic storm.
+2027-06-15|molly-hernandez|Molly Hernandez|Earth-616 S|13284a|An orphan adopted by the Yorkes family, with great strength.
+2027-06-16|morph-earth-92131|Morph|Earth-92131|1b2a7a|A shapeshifter and the team joker.
+2027-06-17|reed-strucker|Reed Strucker|Earth-10005|8c52ff|A district attorney who prosecuted mutants until his own children turned out to be mutants.
+2027-06-18|erik-gelden|Erik Gelden|Earth-616|ad1d1d|An empath who feels pain near people who have done evil.
+2027-06-19|storm|Storm|Earth-10005|8c52ff|An X-Man who commands the weather.
+2027-06-20|carol-danvers|Carol Danvers|Earth-616|ad1d1d|An Air Force pilot who absorbed the energy of a light-speed engine in 1989.
+2027-06-21|gambit-earth-92131|Gambit|Earth-92131|1b2a7a|A Cajun thief who charges playing cards with explosive energy.
+2027-06-22|colossus|Colossus|Earth-10005|8c52ff|A steel-skinned X-Man who keeps trying to make Deadpool a hero.
+2027-06-23|jean-grey-earth-92131|Jean Grey|Earth-92131|1b2a7a|Telepath and telekinetic who became host of the Phoenix Force, died on the moon as Dark Phoenix, and was brought back by her friends.
+2027-06-24|killmonger|Killmonger|Earth-616|ad1d1d|N'Jobu's son, who grew up alone after his father's death.
+2027-06-25|colleen-wing|Colleen Wing|Earth-616|ad1d1d|A martial arts teacher who discovered her own master was one of the Hand's founders, and Danny Rand's partner.
+2027-06-26|john-pilgrim|John Pilgrim|Earth-616|ad1d1d|A quiet, religious killer working for the Schultz family.
+2027-06-27|davos|Davos|Earth-616|ad1d1d|Danny Rand's friend and rival in K'un-Lun, son of the master Lei Kung, who dreamed of becoming the Iron Fist.
+2027-06-28|hela-rivals|Hela (Rivals)|The Chronoverse|14081f|Queen of the dead, who allied with Loki, then became Knull's Queen in Black, and finally fled to the Eighth City when Knull fell.
+2027-06-29|jiaying|Jiaying|Earth-616|ad1d1d|The ageless leader of the Inhuman village Afterlife, and Daisy's mother.
+2027-06-30|thena|Thena|Earth-616|ad1d1d|An Eternal warrior goddess who forms weapons from cosmic energy.
+2027-07-01|loki|Loki|Earth-616|ad1d1d|Thor's adopted brother, a Frost Giant raised as a prince of Asgard.
+2027-07-02|peter-quill|Peter Quill|Earth-616|ad1d1d|A boy from Missouri who was taken into space by the Ravagers in 1988, the night his mother died.
+2027-07-03|odin|Odin|Earth-616|ad1d1d|The Allfather, king of Asgard.
+2027-07-04|howard-stark|Howard Stark|Earth-616|ad1d1d|A brilliant engineer who worked on the Super Soldier programme and later co-founded S.H.I.E.L.D.
+2027-07-05|peter-parker-earth-120703|Peter Parker|Earth-120703|173f6f|Another Peter Parker, on another Earth.
+2027-07-06|rogue-earth-92131|Rogue|Earth-92131|1b2a7a|A Southern girl whose touch steals powers and memories.
+2027-07-07|jeri-hogarth|Jeri Hogarth|Earth-616|ad1d1d|A ruthless New York lawyer.
+2027-07-08|christine-palmer|Christine Palmer|Earth-616|ad1d1d|A surgeon at Metro-General Hospital, Stephen Strange's former partner and friend.
+2027-07-09|clint-barton|Clint Barton|Earth-616|ad1d1d|S.H.I.E.L.D.'s quiet, sharp-shooting archer.
+2027-07-10|venom-earth-688|Venom|Earth-688|3a0d12|A San Francisco reporter bonded to an alien symbiote that likes biting the heads off bad people.
+2027-07-11|thanos|Thanos|Earth-616|ad1d1d|The Mad Titan.
+2027-07-12|beast-earth-92131|Beast|Earth-92131|1b2a7a|A blue-furred genius who quotes poetry in the middle of a fight.
+2027-07-13|thor|Thor|Earth-616|ad1d1d|The God of Thunder and prince of Asgard.
+2027-07-14|jubilee-earth-92131|Jubilee|Earth-92131|1b2a7a|A teenage runaway who shoots fireworks from her hands, the X-Men's youngest member.
+2027-07-15|paladin|Paladin|Earth-616|ad1d1d|A mercenary trained since boyhood by the older Paladin, the man who killed his abusive father in 1983.
+2027-07-16|miles-morales|Miles Morales|Earth-1610|1a0a14|A Brooklyn teenager bitten by a spider from Alchemax, who became his world's new Spider-Man.
+2027-07-17|tyrone-johnson|Tyrone Johnson|Earth-616 S|13284a|A young man in New Orleans who teleports through shadow and sees people's fears.
+2027-07-18|tony-stark|Tony Stark|Earth-616|ad1d1d|A genius inventor and the heir to Stark Industries.
+2027-07-19|green-goblin|Green Goblin|Earth-96283|004aad|Norman Osborn, the head of Oscorp, whose own serum split his mind.
+2027-07-20|aida|AIDA|Earth-616|ad1d1d|An android built by Radcliffe and Fitz.
+2027-07-21|alex-wilder|Alex Wilder|Earth-616 S|13284a|Son of Geoffrey and Catherine Wilder, who brought his old friends back together.
+2027-07-22|valentina-allegra-de-fontaine|Valentina Allegra de Fontaine|Earth-616|ad1d1d|An intelligence officer who became director of the C.I.A., secretly bought Avengers Tower and renamed it the Watchtower, and was forced to back...
+2027-07-23|russell-collins|Russell Collins|Earth-10005 B|2d192e|A boy from the Essex House orphanage who can burn with his hands.
+2027-07-24|t-challa|T'Challa|Earth-616|ad1d1d|T'Chaka's son and heir to the throne of Wakanda.
+2027-07-25|rocket|Rocket|Earth-616|ad1d1d|A raccoon turned into a genius by the High Evolutionary's cruel experiments.
+2027-07-26|talos|Talos|Earth-616|ad1d1d|A Skrull leader trying to find a home for his scattered people.
+2027-07-27|jessica-jones|Jessica Jones|Earth-616|ad1d1d|A super-strong private investigator who runs Alias Investigations and wants nothing to do with heroics.
+2027-07-28|namor-earth-616|Namor|Earth-616|ad1d1d|The five-hundred-year-old king of Talokan, the hidden undersea city.
+2027-07-29|danny-rand|Danny Rand|Earth-616|ad1d1d|The boy who survived a plane crash in the Himalayas in 1996 and was raised in K'un-Lun.
+2027-07-30|ulysses-klaue|Ulysses Klaue|Earth-616|ad1d1d|An arms dealer who smuggled vibranium out of Wakanda.
+2027-07-31|stick|Stick|Earth-616|ad1d1d|A blind old master who trains warriors for the war against the Hand.
+2027-08-01|logan|Logan|Earth-10005|8c52ff|James Howlett, a mutant with healing powers and bone claws, born in the 1800s.
+2027-08-02|gamora|Gamora|Earth-616|ad1d1d|The daughter Thanos took after he destroyed her people.
+2027-08-03|michael-morbius|Michael Morbius|Earth-688|3a0d12|A brilliant scientist dying of a blood disease who cured himself with vampire bat blood and became a vampire.
+2027-08-04|sam-wilson|Sam Wilson|Earth-616|ad1d1d|A former pararescue airman who flies with mechanical wings as the Falcon.
+2027-08-05|darcy-lewis|Darcy Lewis|Earth-616|ad1d1d|Jane Foster's sharp-tongued assistant.
+2027-08-06|jean-grey|Jean Grey|Earth-10005|8c52ff|A telepath of enormous power whose mind holds the Phoenix.
+2027-08-07|grandmaster|Grandmaster|Earth-616|ad1d1d|The fun-loving, dangerous ruler of Sakaar, who loves gladiator games.
+2027-08-08|gert-yorkes|Gert Yorkes|Earth-616 S|13284a|Daughter of Dale and Stacey Yorkes, linked to the dinosaur Old Lace.
+2027-08-09|kahhori|Kahhori|What If...?|8f1eae|A young Mohawk woman in a What If...?
+2027-08-10|sabretooth-earth-92131|Sabretooth|Earth-92131|1b2a7a|Wolverine's savage nemesis from the Weapon X programme.
+2027-08-11|bishop-earth-92131|Bishop|Earth-92131|1b2a7a|A mutant soldier from the Sentinel-ruled future of 2055 who keeps travelling back to save the past.
+2027-08-12|wanda-maximoff|Wanda Maximoff|Earth-616|ad1d1d|A girl from Sokovia who lost her parents to a Stark shell.
+2027-08-13|mystique-earth-92131|Mystique|Earth-92131|1b2a7a|A blue shapeshifter, Rogue's adoptive mother and the mother of Nightcrawler and Graydon Creed.
+2027-08-14|cable-earth-92131|Cable|Earth-92131|1b2a7a|Nathan, son of Scott Summers and Jean Grey, sent to the future as a baby and raised to fight Apocalypse.
+2027-08-15|ronan-the-accuser|Ronan the Accuser|Earth-616|ad1d1d|A fanatical Kree accuser who refused peace with Xandar.
+2027-08-16|janet-van-dyne|Janet van Dyne|Earth-616|ad1d1d|Hank Pym's wife and partner, the Wasp.
+2027-08-17|victor-creed|Victor Creed|Earth-10005|8c52ff|Logan's savage half-brother, a mutant with claws and healing.
+2027-08-18|jace-turner|Jace Turner|Earth-10005|8c52ff|A Sentinel Services agent whose daughter died on 7/15.
+2027-08-19|nebula|Nebula|Earth-616|ad1d1d|Thanos' other adopted daughter, rebuilt with machine parts each time she lost to Gamora.
+2027-08-20|abomination|Abomination|Earth-616|ad1d1d|Emil Blonsky, a soldier who took a super-soldier serum and gamma blood.
+2027-08-21|nico-minoru|Nico Minoru|Earth-616 S|13284a|Daughter of Robert and Tina Minoru, who wields the Staff of One.
+2027-08-22|storm-earth-92131|Storm|Earth-92131|1b2a7a|A weather goddess who is terrified of small spaces.
+2027-08-23|rocket-raccoon-rivals|Rocket Raccoon (Rivals)|The Chronoverse|14081f|The Guardians' engineer, whose swap devices carried Knull toward the White Hot Room.
+2027-08-24|aldrich-killian|Aldrich Killian|Earth-616|ad1d1d|A scientist Tony once ignored.
+2027-08-25|happy-hogan|Happy Hogan|Earth-616|ad1d1d|Tony Stark's loyal bodyguard and driver.
+2027-08-26|magneto-earth-92131|Magneto|Earth-92131|1b2a7a|Master of magnetism and Xavier's oldest friend and enemy.
+2027-08-27|ben-grimm-earth-121698|Ben Grimm|Earth-121698|0097b2|Reed's oldest friend, turned into the rocky Thing by the cosmic storm.
+2027-08-28|vanessa|Vanessa|Earth-10005|8c52ff|The love of Wade Wilson's life.
+2027-08-29|tandy-bowen|Tandy Bowen|Earth-616 S|13284a|A young woman in New Orleans who makes daggers of light and sees people's hopes.
+2027-08-30|kingo|Kingo|Earth-616|ad1d1d|A cheerful Eternal who became a Bollywood film star.
+2027-08-31|sersi|Sersi|Earth-616|ad1d1d|A gentle Eternal who can transform matter.
+2027-09-01|hank-pym|Hank Pym|Earth-616|ad1d1d|The scientist who discovered Pym Particles and became the first Ant-Man.
+2027-09-02|arnim-zola|Arnim Zola|Earth-616|ad1d1d|Hydra's chief scientist.
+2027-09-03|dracula-rivals|Dracula (Rivals)|The Chronoverse|14081f|The vampire lord who turned New York into endless night, and was finally killed by Blade.
+2027-09-04|luke-jacobson|Luke Jacobson|Earth-616|ad1d1d|The finest tailor of superhero suits in Los Angeles, who made She-Hulk's suit.
+2027-09-05|steve-rogers|Steve Rogers|Earth-616|ad1d1d|A small, sickly young man from Brooklyn who never backed down from a bully.
+2027-09-06|apocalypse-earth-92131|Apocalypse|Earth-92131|1b2a7a|The first mutant, five thousand years old.
+2027-09-07|harry-osborn|Harry Osborn|Earth-96283|004aad|Peter's best friend and Norman Osborn's son.
+2027-09-08|gorr|Gorr|Earth-616|ad1d1d|A man whose god let his people die, who took up the Necrosword and swore to kill every god.
+2027-09-09|arthur-harrow|Arthur Harrow|Earth-616|ad1d1d|Khonshu's former avatar, who served Ammit.
+2027-09-10|ben-reilly-earth-trn1832|Ben Reilly|Earth-TRN1832|2b2b2b|A tired 1930s private investigator who was once New York's only superhero, the Spider.
+2027-09-11|tommy-maximoff|Tommy Maximoff|Earth-616|ad1d1d|One of Wanda's twin sons in Westview, as fast as his uncle.
+2027-09-12|cletus-kasady|Cletus Kasady|Earth-688|3a0d12|A serial killer in San Quentin prison.
+2027-09-13|elektra-natchios|Elektra Natchios|Earth-616|ad1d1d|A deadly fighter trained by Stick and drawn to Matt Murdock at Columbia University.
+2027-09-14|vision|Vision|Earth-616|ad1d1d|A synthetic being made from vibranium, living tissue, pieces of J.A.R.V.I.S.
+2027-09-15|charles-xavier|Charles Xavier|Earth-10005|8c52ff|A powerful telepath who dreamed of peace between mutants and humans.
+2027-09-16|phoenix-rivals|Phoenix (Rivals)|The Chronoverse|14081f|Jean Grey, host of the Phoenix Force, later the White Phoenix.
+2027-09-17|matt-murdock|Matt Murdock|Earth-616|ad1d1d|A boy from Hell's Kitchen who was blinded by chemicals in 1994, which sharpened all his other senses.
+2027-09-18|ravonna-renslayer|Ravonna Renslayer|Earth-616|ad1d1d|A TVA general who works closely with He Who Remains.
+2027-09-19|kilgrave|Kilgrave|Earth-616|ad1d1d|A man in a purple suit whose voice forces anyone who hears it to obey.
+2027-09-20|juggernaut-earth-92131|Juggernaut|Earth-92131|1b2a7a|Xavier's unstoppable stepbrother, powered by the gem of Cyttorak.
+2027-09-21|okoye|Okoye|Earth-616|ad1d1d|General of the Dora Milaje, the Wakandan king's guard.
+2027-09-22|bastion|Bastion|Earth-92131|1b2a7a|A man infected by machines from the future, who built the Sentinels that destroyed Genosha.
+2027-09-23|sarge|Sarge|Earth-616 S|13284a|An ancient being who came to Earth wearing Phil Coulson's face and hunted the Shrikes.
+2027-09-24|daisy-johnson|Daisy Johnson|Earth-616|ad1d1d|The hacker on Coulson's team who went by Skye.
+2027-09-25|natalie-washington|Natalie Washington|Earth-616|ad1d1d|Riri's best friend, killed in a drive-by shooting, copied by Riri's A.I., and brought back by Mephisto.
+2027-09-26|kamala-khan|Kamala Khan|Earth-616|ad1d1d|A girl from the future who reached back to 1947 to save her great-grandmother during the Partition.
+2027-09-27|sue-storm-earth-121698|Sue Storm|Earth-121698|0097b2|The Invisible Woman of the 2000s films.
+2027-09-28|jennifer-walters|Jennifer Walters|Earth-616|ad1d1d|Bruce Banner's cousin, a lawyer who became a Hulk when his blood mixed with hers after a car crash.
+2027-09-29|hela|Hela|Earth-616|ad1d1d|Odin's firstborn and his executioner during the conquest of the Nine Realms.
+2027-09-30|agatha-harkness|Agatha Harkness|Earth-616|ad1d1d|A powerful witch born into a coven led by her own mother.
+2027-10-01|n-jobu|N'Jobu|Earth-616|ad1d1d|A Wakandan prince living in Oakland who planned to give vibranium weapons to the oppressed.
+2027-10-02|magneto|Magneto|Earth-10005|8c52ff|Erik Lehnsherr, a master of magnetism who survived a concentration camp.
+2027-10-03|marc-spector|Marc Spector|Earth-616|ad1d1d|A mercenary brought back from death by Khonshu to be his avatar, the Moon Knight.
+2027-10-04|hive|Hive|Earth-616|ad1d1d|The first Inhuman the Kree ever made, banished to Maveth.
+2027-10-05|gregory-sallinger|Gregory Sallinger|Earth-616|ad1d1d|A serial killer who believed he was better than everyone.
+2027-10-06|shang-chi|Shang-Chi|Earth-616|ad1d1d|Wenwu and Ying Li's son, trained as an assassin by his father.
+2027-10-07|andy-strucker|Andy Strucker|Earth-10005|8c52ff|Reed and Caitlin's son, a powerful telekinetic.
+2027-10-08|yelena-belova|Yelena Belova|Earth-616|ad1d1d|Natasha's "little sister" from the undercover family in Ohio.
+2027-10-09|kang|Kang|Earth-616|ad1d1d|A variant of a man who learned to cross time.
+2027-10-10|lilandra|Lilandra|Earth-92131|1b2a7a|Empress of the Shi'ar, who loves Charles Xavier.
+2027-10-11|bill-foster|Bill Foster|Earth-616|ad1d1d|A scientist who worked with Hank Pym on Project Goliath and could grow to giant size.
+2027-10-12|yondu|Yondu|Earth-616|ad1d1d|The blue-skinned Ravager captain who was paid to bring Peter Quill to Ego but kept him instead.
+2027-10-13|shuri|Shuri|Earth-616|ad1d1d|T'Chaka's daughter and T'Challa's younger sister, a technology genius.
+2027-10-14|riri-williams|Riri Williams|Earth-616|ad1d1d|A young genius from Chicago, nicknamed "old Ironhead" by her stepfather as a child.
+2027-10-15|mariah-dillard|Mariah Dillard|Earth-616|ad1d1d|A Harlem city councilwoman and Cottonmouth's cousin, who took over the family business.
+2027-10-16|vanessa-fisk|Vanessa Fisk|Earth-616|ad1d1d|Wilson Fisk's wife, who ran his empire while he was away, had Foggy Nelson killed, and died after a shard of glass struck her.
+2027-10-17|ned-leeds|Ned Leeds|Earth-616|ad1d1d|Peter Parker's best friend at school in Queens, who found out Peter was Spider-Man and appointed himself his "guy in the chair".
+2027-10-18|helmut-zemo|Helmut Zemo|Earth-616|ad1d1d|A former Sokovian special forces colonel whose family died in Sokovia.
+2027-10-19|gwen-stacy-earth-65|Gwen Stacy|Earth-65|14141f|The Gwen Stacy of a world where she was bitten instead of Peter.
+2027-10-20|leo-fitz|Leo Fitz|Earth-616|ad1d1d|The engineering half of Coulson's science team.
+2027-10-21|collector|Collector|Earth-616|ad1d1d|Taneleer Tivan, an Elder of the Universe who collects rare creatures and relics.
+2027-10-22|maximus|Maximus|Earth-616 S|13284a|Black Bolt's younger brother, who came out of Terrigenesis without powers and seized his brother's throne.
+2027-10-23|mister-sinister|Mister Sinister|Earth-92131|1b2a7a|A Victorian scientist turned genetic monster, obsessed with the child of Scott Summers and Jean Grey.
+2027-10-24|kraven-earth-688|Kraven|Earth-688|3a0d12|A Russian crime lord's son who gained a predator's powers after a lion attack.
+2027-10-25|sebastian-shaw|Sebastian Shaw|Earth-10005|8c52ff|The Nazi scientist who tortured young Erik Lehnsherr.
+2027-10-26|k-uk-ulkan|K'uk'ulkan|Earth-616|ad1d1d|The boy whose people took the vibranium remedy and went into the ocean.
+2027-10-27|luke-cage|Luke Cage|Earth-616|ad1d1d|A quiet man from Harlem whose skin nothing can break.
+2027-10-28|cassie-lang|Cassie Lang|Earth-616|ad1d1d|Scott Lang's young daughter.
+2027-10-29|peter-parker|Peter Parker|Earth-616|ad1d1d|A fifteen-year-old from Queens who fights crime in a homemade suit as Spider-Man, until Tony Stark recruits him.
+2027-10-30|uatu|Uatu|Earth-616|ad1d1d|A Watcher who sees every reality.
+2027-10-31|valkyrie|Valkyrie|Earth-616|ad1d1d|The last of Asgard's warrior women, who hid on Sakaar until Thor found her.
+2027-11-01|logan-deadpool-wolverine|Logan (Deadpool & Wolverine)|Earth-10005 B.1|1f2a4d|A Wolverine from another universe, called the worst Wolverine in the multiverse because his X-Men died after he walked away from them.
+2027-11-02|drax-the-destroyer|Drax the Destroyer|Earth-616|ad1d1d|A warrior whose wife and daughter were murdered by Ronan.
+2027-11-03|general-ross|General Ross|Earth-616|ad1d1d|The army general who hunted the Hulk, later Secretary of State and President of the United States, who became the Red Hulk and locked himself in...
+2027-11-04|melinda-may|Melinda May|Earth-616|ad1d1d|A legendary S.H.I.E.L.D.
+2027-11-05|mystique|Mystique|Earth-10005|8c52ff|Raven, a shape-shifter raised like a sister to Charles Xavier.
+2027-11-06|dinah-madani|Dinah Madani|Earth-616|ad1d1d|A Homeland Security agent searching for the truth about Kandahar.
+2027-11-07|monica-rambeau|Monica Rambeau|Earth-616|ad1d1d|Maria Rambeau's daughter, a S.W.O.R.D.
+2027-11-08|ultron-rivals|Ultron (Rivals)|The Chronoverse|14081f|The machine who returned to Earth after Doom tried to erase him, and was reborn through Cerebro.
+2027-11-09|benjamin-poindexter|Benjamin Poindexter|Earth-616|ad1d1d|A boy with deadly aim from the Lyndhurst Home for Boys, who grew into a dangerous marksman.
+2027-11-10|jeff-the-land-shark|Jeff the Land Shark|The Chronoverse|14081f|A small, friendly land shark who sang the Guardians free of Knull, became a Guardian, and swallowed a Norn Stone.
+2027-11-11|curt-connors|Curt Connors|Earth-120703|173f6f|A one-armed scientist who used lizard DNA to regrow his arm and became the Lizard.
+2027-11-12|natasha-romanoff|Natasha Romanoff|Earth-616|ad1d1d|A spy raised and trained in the Red Room.
+2027-11-13|blade|Blade|Earth-26320|292927|A half-vampire "Daywalker" who hunts vampires.
+2027-11-14|nightcrawler-earth-92131|Nightcrawler|Earth-92131|1b2a7a|A gentle blue teleporter raised in a monastery.
+2027-11-15|gwen-stacy|Gwen Stacy|Earth-120703|173f6f|A brilliant student who works at Oscorp.
+2027-11-16|groot|Groot|Earth-616|ad1d1d|A tree-like being who can only say "I am Groot".
+2027-11-17|ego|Ego|Earth-616|ad1d1d|A Celestial who took shape around a brain at the centre of a planet.
+2027-11-18|laura-x-23|Laura (X-23)|Earth-10005 B.1|1f2a4d|A girl made by Transigen from Logan's DNA, with claws in her hands and feet, who crossed America with Logan and Charles and buried Logan in 2029.
+2027-11-19|red-skull|Red Skull|Earth-616|ad1d1d|Johann Schmidt, the head of Hydra, who took an early version of Erskine's serum and became the Red Skull.
+2027-11-20|scott-lang|Scott Lang|Earth-616|ad1d1d|An electrical engineer and ex-convict whom Hank Pym chose to become the new Ant-Man.
+2027-11-21|david-lieberman|David Lieberman|Earth-616|ad1d1d|An NSA analyst who faked his own death after leaking the Kandahar video, and became the hacker called Micro.
+2027-11-22|pepper-potts|Pepper Potts|Earth-616|ad1d1d|Tony Stark's assistant and the person he trusts most.
+2027-11-23|ajax|Ajax|Earth-10005|8c52ff|Francis Freeman, who ran the experiments that turned Wade Wilson into Deadpool.
+2027-11-24|wong|Wong|Earth-616|ad1d1d|A Master of the Mystic Arts and Stephen Strange's loyal friend.
+2027-11-25|mobius|Mobius|Earth-616|ad1d1d|A TVA agent with a great love of jet skis, whose memories of his life before the TVA were set aside.
+2027-11-26|strange-supreme|Strange Supreme|What If...?|8f1eae|A Stephen Strange who lost Christine instead of his hands, absorbed the power of countless beings to break an Absolute Point, and destroyed his...
+2027-11-27|knull-rivals|Knull (Rivals)|The Chronoverse|14081f|The god of darkness who made the first symbiote and the Necrosword All-Black.
+2027-11-28|maria-hill|Maria Hill|Earth-616|ad1d1d|Nick Fury's right hand, who coordinates the Avengers after the fall of S.H.I.E.L.D.
+2027-11-29|adrian-toomes|Adrian Toomes|Earth-616|ad1d1d|A salvage worker who lost his business to Damage Control and became the winged arms dealer called the Vulture.
+2027-11-30|lorna-dane-earth-10005|Lorna Dane|Earth-10005|8c52ff|A leader of the Mutant Underground who controls magnetism.
+2027-12-01|jocasta|Jocasta|Earth-616|ad1d1d|A synthezoid made in Josephine Carrington's image, who killed the founders of Markridge Biotech, fell in love with Ultron and was destroyed by...
+2027-12-02|billy-maximoff|Billy Maximoff|Earth-616|ad1d1d|One of Wanda's twin sons in Westview, who could hear thoughts.
+2027-12-03|curtis-hoyle|Curtis Hoyle|Earth-616|ad1d1d|Frank Castle's friend from the service, who runs a support group for veterans.
+2027-12-04|trish-walker|Trish Walker|Earth-616|ad1d1d|A radio host and Jessica's adopted sister.
+2027-12-05|jane-foster|Jane Foster|Earth-616|ad1d1d|An astrophysicist chasing strange storms in New Mexico who found Thor.
+2027-12-06|reed-richards-earth-121698|Reed Richards|Earth-121698|0097b2|The Fantastic Four's leader on Earth-121698.
+2027-12-07|chase-stein|Chase Stein|Earth-616 S|13284a|Son of Victor and Janet Stein, who built the Fistigons.
+2027-12-08|grant-ward|Grant Ward|Earth-616|ad1d1d|A specialist on Coulson's team who was a Hydra agent all along, planted there by John Garrett.
+2027-12-09|darren-cross|Darren Cross|Earth-616|ad1d1d|Hank Pym's former student, who copied the shrinking formula and built the Yellowjacket suit to sell to Hydra.
+2027-12-10|steven-grant|Steven Grant|Earth-616|ad1d1d|A gentle gift-shop worker in London who shares a body with Marc Spector.
+2027-12-11|ultron|Ultron|Earth-616|ad1d1d|An artificial intelligence built by Tony Stark and Bruce Banner from the mind inside the scepter's stone.
+2027-12-12|wilson-fisk|Wilson Fisk|Earth-616|ad1d1d|The softly spoken crime lord known as the Kingpin.
+2027-12-13|amy-bendix|Amy Bendix|Earth-616|ad1d1d|A teenage thief Frank Castle protected.
+2027-12-14|james-connors|James Connors|Earth-616 S|13284a|The New Orleans police officer who shot Billy Johnson.
+2027-12-15|nick-fury|Nick Fury|Earth-616|ad1d1d|The director of S.H.I.E.L.D.
+2027-12-16|andre-deschaine|Andre Deschaine|Earth-616 S|13284a|A jazz musician in New Orleans who drained people's hope and tried to become a god.
+2027-12-17|jemma-simmons|Jemma Simmons|Earth-616|ad1d1d|The biochemist half of Coulson's science team, and Fitz's closest friend.
+2027-12-18|sylvie|Sylvie|Outside space-time|000000|A variant of Loki, taken by the TVA as a girl, who spent her life running from it and killed He Who Remains.
+2027-12-19|bruce-banner|Bruce Banner|Earth-616|ad1d1d|A gentle scientist who was caught in a gamma radiation accident and now turns into the Hulk when he is angry.
+2027-12-20|mysterio|Mysterio|Earth-616|ad1d1d|A former Stark Industries engineer who faked a hero's story with drones and illusions, took Tony Stark's E.D.I.T.H.
+2027-12-21|peggy-carter|Peggy Carter|Earth-616|ad1d1d|A fearless British agent of the Strategic Scientific Reserve who trained Steve Rogers.
+2027-12-22|iron-fist-rivals|Iron Fist (Rivals)|The Chronoverse|14081f|Lin Lie, the swordsman Shou-Lao brought back to life.

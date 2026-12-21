@@ -1,40 +1,11 @@
-import data from '../data/book-timeline.json';
-import book from '../data/book.json';
+import data from './sceneTimeline.js';
 import { entries } from './glossary.js';
 
 // A character's (or object's) journey through the book timeline.
-// Every event on the timeline points at a paragraph of a chapter. The event "covers" the passage from that
-// paragraph up to the next event of the same chapter, and it is a stop when the name turns up in that passage.
+// Every row of the timeline is a scene of the book; a scene is a stop when the name turns up in its text.
 
 const esc = (t) => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-const stories = Object.fromEntries(book.stories.map((s) => [s.slug, s]));
-const key = (p) => p.split('-').map(Number);
-
-// the text each event covers
-const passages = (() => {
-  const out = {};
-  const bySlug = {};
-  for (const e of data.events) if (e.link?.p && stories[e.link.slug]) (bySlug[e.link.slug] ||= []).push(e);
-  for (const [slug, evs] of Object.entries(bySlug)) {
-    const st = stories[slug];
-    const flat = []; // every block in reading order
-    st.sections.forEach((sec, si) => sec.blocks.forEach((b, bi) => flat.push({ si, bi, text: b.text || '' })));
-    const idx = (p) => {
-      const [si, bi] = key(p);
-      return flat.findIndex((x) => x.si === si && x.bi === bi);
-    };
-    const sorted = evs.map((e) => ({ e, i: idx(e.link.p) })).filter((x) => x.i >= 0).sort((a, b) => a.i - b.i);
-    sorted.forEach((x, k) => {
-      const next = k + 1 < sorted.length && sorted[k + 1].i > x.i ? sorted[k + 1].i : flat.length;
-      const end = Math.min(next, x.i + 6);
-      out[x.e.id] = flat
-        .slice(x.i, Math.max(end, x.i + 1))
-        .map((b) => b.text)
-        .join(' ');
-    });
-  }
-  return out;
-})();
+const passages = Object.fromEntries(data.events.map((e) => [e.id, e.scene?.text || '']));
 
 const cache = {};
 export function journeyStops(entry) {

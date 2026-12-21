@@ -5,8 +5,10 @@ import meta from '../data/meta.json';
 import Filters from '../components/Filters.jsx';
 import Timeline from '../components/Timeline.jsx';
 import DetailPanel from '../components/DetailPanel.jsx';
+import GlowTree from '../components/GlowTree.jsx';
 import YggdrasilTree from '../components/YggdrasilTree.jsx';
-import HorizontalTimeline from '../components/HorizontalTimeline.jsx';
+import TimeWeb from '../components/TimeWeb.jsx';
+import Storyboard from '../components/Storyboard.jsx';
 import RiftTimeline from '../components/RiftTimeline.jsx';
 import { slug } from '../components/Filters.jsx';
 import SiteHeader, { StoneTabs } from '../components/SiteHeader.jsx';
@@ -28,7 +30,8 @@ export default function Explorer({ view, focus = null }) {
   const [listMode, setListModeState] = useState(() => {
     try {
       if (focus) return 'book';
-      return localStorage.getItem('timeline-mode') || 'book';
+      const m = localStorage.getItem('timeline-mode');
+      return ['book', 'web', 'story', 'cards'].includes(m) ? m : 'book';
     } catch {
       return 'book';
     }
@@ -122,17 +125,31 @@ export default function Explorer({ view, focus = null }) {
 
   const selected = selectedId ? byId[selectedId] : null;
 
+  // Yggdrasil: the glowing World Tree of every scene
+  if (view === 'tree')
+    return (
+      <div className="app explorer view-tree glow-page">
+        <SiteHeader active="yggdrasil" noTabs>
+          <StoneTabs page="yggdrasil" inline />
+          <input className="search" type="search" placeholder="Find a scene, chapter or event…" value={query} onChange={(e) => setQuery(e.target.value)} />
+        </SiteHeader>
+        <main className="main">
+          <GlowTree query={query} />
+        </main>
+      </div>
+    );
+
   return (
-    <div className={`app explorer view-${view} ${view === 'list' && listMode !== 'cards' ? 'view-wide' : ''} ${view === 'list' && listMode === 'book' ? 'view-book' : ''} ${selected ? 'has-detail' : ''}`}>
+    <div className={`app explorer view-${view} ${view === 'list' && listMode !== 'cards' ? 'view-wide' : ''} ${view === 'list' && listMode === 'book' ? 'view-book' : ''} ${view === 'list' ? 'tl-' + listMode : ''} ${selected ? 'has-detail' : ''}`}>
       <SiteHeader active={view === 'tree' ? 'yggdrasil' : 'timeline'} noTabs>
         <StoneTabs page={view === 'tree' ? 'yggdrasil' : 'timeline'} inline />
 
         {view === 'list' && (
           <select className="colour-mode show" value={listMode} onChange={(e) => setListMode(e.target.value)} aria-label="Timeline view">
             <option value="book">View: Book timeline</option>
+            <option value="web">View: Web of time</option>
+            <option value="story">View: Storyboard</option>
             <option value="cards">View: Cards</option>
-            <option value="lanes">View: Universe lanes</option>
-            <option value="axis">View: Zoomable axis</option>
           </select>
         )}
         {view === 'list' && listMode === 'cards' && (
@@ -163,16 +180,16 @@ export default function Explorer({ view, focus = null }) {
           </select>
         )}
         <input
-          className="search"
+          className={`search ${listMode === 'web' ? 'hide' : ''}`}
           type="search"
-          placeholder={view === 'list' && listMode === 'book' ? 'Search the book timeline…' : 'Search titles, notes, Earth-…'}
+          placeholder={view === 'list' && listMode === 'book' ? 'Search the book timeline…' : listMode === 'story' ? 'Find a scene or chapter…' : 'Search titles, notes, Earth-…'}
           value={query}
           onChange={(e) => setQuery(e.target.value)}
           onKeyDown={(e) => {
             if (e.key === 'Enter' && view === 'tree' && visible[0]) setSelectedId(visible[0].id);
           }}
         />
-        {!(view === 'list' && listMode === 'book') && <button className="filters-btn" onClick={() => setFiltersOpen((o) => !o)}>
+        {listMode === 'cards' && <button className="filters-btn" onClick={() => setFiltersOpen((o) => !o)}>
           Filters
         </button>}
       </SiteHeader>
@@ -221,18 +238,12 @@ export default function Explorer({ view, focus = null }) {
         ) : (
           listMode === 'book' ? (
             <RiftTimeline query={query} focusId={focus} />
-          ) : listMode === 'cards' ? (
-            <Timeline sections={sections} order={order} selectedId={selectedId} onSelect={setSelectedId} links={links} book={bookData} />
+          ) : listMode === 'web' ? (
+            <TimeWeb />
+          ) : listMode === 'story' ? (
+            <Storyboard query={query} />
           ) : (
-            <HorizontalTimeline
-              events={events}
-              mode={listMode}
-              selectedId={selectedId}
-              onSelect={setSelectedId}
-              matchSet={matchSet}
-              links={links}
-              colourMode={colourMode}
-            />
+            <Timeline sections={sections} order={order} selectedId={selectedId} onSelect={setSelectedId} links={links} book={bookData} />
           )
         )}
       </main>

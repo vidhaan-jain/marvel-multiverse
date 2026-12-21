@@ -14,7 +14,7 @@ export const STONES = [
       ['rivals', 'Marvel Rivals', href('rivals')],
     ],
   },
-  { id: 'glossary', name: 'Glossary', colour: '#f6e8c0', tabs: [['glossary', 'Glossary', href('glossary')]] },
+  { id: 'glossary', name: 'Glossary', colour: '#f6e8c0', tabs: [['glossary', 'Glossary', href('glossary')], ['today', 'Character of the day', href('today')]] },
   {
     id: 'time',
     name: 'Time',

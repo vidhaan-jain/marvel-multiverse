@@ -1,26 +1,16 @@
-ILLUMINATED CODEX LOOK - how to add it
-======================================
-This update only changes how the site looks and how you read a chapter: 18 code files and nothing else.
-No chapters (content/stories), no pictures, no uploads, no .backups.
+Time stone update (11 files). It only replaces code files in marvel-multiverse\src.
+Your chapters (content\stories), uploaded pictures (public\images\book\uploads) and content\.backups are not touched.
 
-What's in it
-- The Illuminated Codex look, with a light/dark switch (moon / sun button, top right).
-- A small live Yggdrasil on the home page.
-- Each universe's colour behind the text while you read.
-- The Web way of reading: a chapter opens as a map of its scenes, one strand per universe.
-  Read one scene at a time, then pick where to go next. The Web · Scenes · Book switch changes it.
+1. Open GitHub Desktop. Click "Current branch", then "New branch", name it time-stone, and click "Create branch".
+2. Open File Explorer and go to your marvel-multiverse folder (the one with package.json in it).
+3. Open this zip. Open the time-stone-update folder inside it.
+4. Drag the "src" folder from the zip onto your marvel-multiverse folder.
+5. Windows asks about files with the same name. Click "Replace the files in the destination".
+6. Open the terminal. Type cmd and press Enter.
+7. Type: cd "path to your marvel-multiverse folder" and press Enter.
+8. Type: npm run dev and press Enter. Open the link it shows, then go to Time.
+9. If you like it, go back to GitHub Desktop, write "time stone" in the Summary box, click "Commit to time-stone",
+   then "Publish branch". Merge it into main when you are happy and the live site updates.
 
-1. Open GitHub Desktop. Click "Current Branch", then "New Branch", name it  codex  and click Create Branch.
-   (Your main branch stays exactly as it is, so you can always go back.)
-   If you already made the codex branch, just switch to it.
-2. Unzip codex-update.zip.
-3. Open the unzipped "codex-update" folder. Select index.html and the src folder.
-4. Copy them into:  Downloads\marvel-multiverse final\marvel-multiverse
-   When Windows asks, choose "Replace the files in the destination".
-5. Open the terminal, type  cmd  and press Enter. Then type:
-      cd "%USERPROFILE%\Downloads\marvel-multiverse final\marvel-multiverse"
-   and press Enter. Then type:
-      npm run dev
-   and press Enter. Open http://localhost:5173 in your browser.
-6. Like it? In GitHub Desktop, write "Codex look" in the Summary box, click Commit to codex.
-   Don't like it? In GitHub Desktop, click "Current Branch" and switch back to main.
+New files: src\lib\sceneIndex.js, sceneTimeline.js, glowLayout.js, src\components\GlowTree.jsx, TimeWeb.jsx, Storyboard.jsx
+Changed:   src\lib\journey.js, src\components\RiftTimeline.jsx, MiniYggdrasil.jsx, src\pages\Explorer.jsx, src\codex.css

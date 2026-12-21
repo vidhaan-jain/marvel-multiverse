@@ -4,6 +4,7 @@ import UniversePill from '../components/UniversePill.jsx';
 import { useEffect, useState } from 'react';
 import glossary, { byId } from '../lib/glossary.js';
 import FamilyTree from '../components/FamilyTree.jsx';
+import Looks from '../components/Looks.jsx';
 import { bySlug, label } from '../lib/book.js';
 import { themeVars } from '../lib/themes.js';
 import { href } from '../lib/router.js';
@@ -217,6 +218,8 @@ export default function Entry({ id }) {
             </p>
           )}
         </article>
+
+        {e.cat === 'characters' && <Looks entry={e} onZoom={setZoom} hint={false} />}
 
         {e.members?.length > 0 && <Members e={e} u={u} />}
 

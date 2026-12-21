@@ -2,6 +2,8 @@
 // (vite.config.js plugs it in), so the published website can never change your files.
 //
 //   POST /__editor/save    { slug, sections }      → rewrites content/stories/<number>-<slug>.md
+//   GET  /__editor/looks?id=<entry>                 → the pictures in public/images/looks/<entry>/
+//   POST /__editor/look?id=<entry>&name=<file>      → saves one picture into that folder
 
 import fs from 'node:fs';
 import path from 'node:path';
@@ -91,6 +93,26 @@ export function createEditorMiddleware(root, { rebuild = true } = {}) {
         fs.writeFileSync(full, storyToMarkdown(m[0], sections));
         await runBook();
         return send(res, 200, { ok: true, file });
+      }
+      if (url.pathname === '/__editor/looks' || url.pathname === '/__editor/look') {
+        const id = url.searchParams.get('id') || '';
+        if (!/^[a-z0-9-]+$/.test(id)) return send(res, 400, { error: 'Bad character id' });
+        const dir = path.join(root, 'public', 'images', 'looks', id);
+        const isPic = (f) => /\.(webp|jpe?g|png|gif)$/i.test(f);
+        if (req.method === 'GET') {
+          const files = fs.existsSync(dir) ? fs.readdirSync(dir).filter(isPic).sort() : [];
+          return send(res, 200, { files });
+        }
+        if (req.method === 'POST') {
+          let name = safeName(url.searchParams.get('name'));
+          if (!isPic(name)) name += '.jpg';
+          fs.mkdirSync(dir, { recursive: true });
+          // never overwrite: add -2, -3… if the name is taken
+          const [, base, ext] = name.match(/^(.*?)(\.[a-z0-9]+)$/i);
+          for (let n = 2; fs.existsSync(path.join(dir, name)); n++) name = `${base}-${n}${ext}`;
+          fs.writeFileSync(path.join(dir, name), await readBody(req));
+          return send(res, 200, { ok: true, file: name });
+        }
       }
       return send(res, 404, { error: 'Unknown editor action' });
     } catch (err) {

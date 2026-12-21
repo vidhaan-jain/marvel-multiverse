@@ -1,5 +1,5 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
-import bookTimeline from '../data/book-timeline.json';
+import bookTimeline, { sceneIdOf } from '../lib/sceneTimeline.js';
 import bookData from '../data/book.json';
 import { layoutRift, styleOf } from '../lib/riftLayout.js';
 import { journeyStops, journeyPool } from '../lib/journey.js';
@@ -138,6 +138,7 @@ export default function RiftTimeline({ query = '', focusId = null, data = bookTi
     return () => clearTimeout(t);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [!!L.doom]);
+  if (focusId && !side) focusId = sceneIdOf(focusId); // links from a chapter's mini timeline still use the old entry ids
   const [active, setActive] = useState(focusId);
   const [scrollY, setScrollY] = useState(0);
   // a lane's name shows in the pinned row once its lane has started on screen
@@ -560,12 +561,26 @@ export default function RiftTimeline({ query = '', focusId = null, data = bookTi
             )}
             {L.events.map((e) => (
               <g key={e.id} className={`rift-tick ${match(e) && inJourney(e) ? "" : "dim"} ${L.doom && !SURVIVE_RIFT.has(e.lane) && e.lane !== "beginning" ? "ghost" : ""}`}>
-                <line x1={e.x + e.side * 26} x2={e.x + e.side * 9} y1={e.y} y2={e.y} markerEnd="url(#ah-1c2445)" />
-                <circle cx={e.x} cy={e.y} r={active === e.id ? 7 : 3.4} className={active === e.id ? 'on' : ''} />
+                <line x1={e.x + e.side * (e.src ? 30 : 26)} x2={e.x + e.side * (e.src ? 20 : 9)} y1={e.y} y2={e.y} markerEnd="url(#ah-1c2445)" />
+                {!e.src && <circle cx={e.x} cy={e.y} r={active === e.id ? 7 : 3.4} className={active === e.id ? 'on' : ''} />}
               </g>
             ))}
           </svg>
 
+          {L.events.map((e) =>
+            e.src ? (
+              <a
+                key={'b' + e.id}
+                href={`#/read/${e.link.slug}?scene=${e.link.scene}`}
+                className={`rl-bead ${match(e) && inJourney(e) ? '' : 'dim'} ${active === e.id ? 'on' : ''} ${L.doom && !SURVIVE_RIFT.has(e.lane) && e.lane !== 'beginning' ? 'ghost' : ''}`}
+                style={{ left: e.x, top: e.y }}
+                onMouseEnter={() => setActive(e.id)}
+                aria-label={e.title}
+              >
+                <img src={e.src} alt="" loading="lazy" />
+              </a>
+            ) : null
+          )}
           {jStops.map((e, i) => (
             <button key={'j' + e.id} className={`rj-stop ${i === stop ? 'on' : ''}`} style={{ left: e.x - 12, top: e.y - 12 }} onClick={() => goStop(i)} title={e.title}>
               {i + 1}
@@ -573,14 +588,14 @@ export default function RiftTimeline({ query = '', focusId = null, data = bookTi
           ))}
           {L.events.map((e) => {
             const Tag = e.link ? 'a' : 'div';
-            const props = e.link ? { href: `#/read/${e.link.slug}${e.link.p ? '?p=' + e.link.p : ''}` } : {};
+            const props = e.link ? { href: `#/read/${e.link.slug}${e.link.scene != null ? '?scene=' + e.link.scene : e.link.p ? '?p=' + e.link.p : ''}` } : {};
             return (
               <Tag
                 key={e.id}
                 {...props}
                 className={`rift-label ${L.doom && !SURVIVE_RIFT.has(e.lane) && e.lane !== 'beginning' ? 'ghost' : ''} ${e.side > 0 ? 'right' : 'left'} ${e.link ? 'linked' : ''} ${match(e) && inJourney(e) ? '' : 'dim'} ${journey && journey.ids.has(e.id) ? 'rj-hit' : ''} ${active === e.id ? 'on' : ''}`}
                 style={{ top: e.y - e.h / 2, left: e.side > 0 ? e.x + 30 : e.x - 30 - 210 }}
-                title={e.link ? 'Read this in the book' : undefined}
+                title={e.link ? (e.scene ? `${e.scene.story} · read this scene` : 'Read this in the book') : undefined}
                 onMouseEnter={() => setActive(e.id)}
               >
                 <span className="rl-title">{e.title}</span>

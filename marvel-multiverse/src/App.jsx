@@ -29,6 +29,7 @@ import Reality from './pages/Reality.jsx';
 import Power from './pages/Power.jsx';
 import Mind from './pages/Mind.jsx';
 import Soul from './pages/Soul.jsx';
+import Today from './pages/Today.jsx';
 import { useAnalytics } from './lib/analytics.js';
 
 // Pages of the site:
@@ -94,6 +95,7 @@ function Page() {
   if (page === 'rivals') return <Rivals />;
   if (page === 'xmen97') return <XMen97 />;
   if (page === 'follow' && arg) return <Follow id={arg} query={query} key={arg + (query.src || '')} />;
+  if (page === 'today') return <Today query={query} key={query.d || 'today'} />;
   if (page === 'glossary' && arg) return <Entry id={arg} />;
   if (page === 'glossary') return <Glossary query={query} />;
   if (page === 'universes') return <Universes query={query} />;
