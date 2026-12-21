@@ -6,21 +6,17 @@ import Filters from '../components/Filters.jsx';
 import Timeline from '../components/Timeline.jsx';
 import DetailPanel from '../components/DetailPanel.jsx';
 import GlowTree from '../components/GlowTree.jsx';
-import YggdrasilTree from '../components/YggdrasilTree.jsx';
 import TimeWeb from '../components/TimeWeb.jsx';
 import Storyboard from '../components/Storyboard.jsx';
 import RiftTimeline from '../components/RiftTimeline.jsx';
 import { slug } from '../components/Filters.jsx';
 import SiteHeader, { StoneTabs } from '../components/SiteHeader.jsx';
 import { href } from '../lib/router.js';
-import { buildTree } from '../lib/treeLayout.js';
-import yggConfig from '../../content/yggdrasil.json';
 import bookData from '../data/book.json';
 import links from '../data/links.json';
 import { colorFor } from '../lib/universes.js';
 
 const byId = Object.fromEntries(events.map((e) => [e.id, e]));
-const tree = buildTree(events, yggConfig, bookData, links); // the tree's shape never changes, so work it out once
 
 export default function Explorer({ view, focus = null }) {
   const [order, setOrder] = useState('timeline'); // 'timeline' | 'release'
@@ -87,28 +83,7 @@ export default function Explorer({ view, focus = null }) {
 
   const jumpItems =
     view === 'tree'
-      ? [
-          { key: 'all', label: 'Whole tree', count: '', onClick: () => focusTree({ type: 'all' }) },
-          ...tree.ticks
-            .filter((t) => !/^\d{4}$/.test(t.label) || +t.label % 5 === 0)
-            .map((t) => ({
-              key: 'tick-' + t.label,
-              label: `Time ring · ${t.label}`,
-              count: '',
-              className: 'sub',
-              onClick: () => focusTree({ type: 'y', y: t.y }),
-            })),
-          ...[...tree.branches]
-            .filter((b) => !matchSet || visible.some((e) => e.designation === b.id))
-            .sort((a, b) => b.count - a.count)
-            .map((b) => ({
-              key: b.id,
-              label: b.label,
-              count: b.count,
-              dot: colorFor(b.universe),
-              onClick: () => focusTree({ type: 'branch', id: b.id }),
-            })),
-        ]
+      ? []
       : sections.map((s) => ({
           key: s.label,
           label: s.label,
@@ -226,17 +201,7 @@ export default function Explorer({ view, focus = null }) {
             ))}
           </div>
         )}
-        {view === 'tree' ? (
-          <YggdrasilTree
-            layout={tree}
-            matchSet={matchSet}
-            selectedId={selectedId}
-            onSelect={setSelectedId}
-            focus={treeFocus}
-            colourMode={colourMode}
-          />
-        ) : (
-          listMode === 'book' ? (
+        {listMode === 'book' ? (
             <RiftTimeline query={query} focusId={focus} />
           ) : listMode === 'web' ? (
             <TimeWeb />
@@ -244,8 +209,7 @@ export default function Explorer({ view, focus = null }) {
             <Storyboard query={query} />
           ) : (
             <Timeline sections={sections} order={order} selectedId={selectedId} onSelect={setSelectedId} links={links} book={bookData} />
-          )
-        )}
+          )}
       </main>
 
       {selected && (

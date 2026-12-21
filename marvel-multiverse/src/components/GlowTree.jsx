@@ -5,16 +5,15 @@ import { THEMES } from '../lib/themes.js';
 
 // Yggdrasil, the World Tree, drawn as a glowing tree in a misty sky.
 // Every blossom is a scene from the website. Zoom in and the blossoms turn into the scenes' pictures.
-// The drawing is painted once into a few layers (mist, glow, branches); moving and zooming only
-// moves those layers, and the blossoms are drawn on top, so it stays smooth with 1,100 scenes.
+// The whole tree (mist, glow, branches and blossoms) is painted ONCE into a single picture.
+// Moving and zooming only redraw that one picture, so it stays light on slower laptops.
 
 const R = 6.5; // a blossom's size in tree units
-const PIC_AT = 13; // once a blossom is this many screen pixels across, show its picture
 
 let LAYERS = null;
 function paintLayers() {
   if (LAYERS) return LAYERS;
-  const small = window.innerWidth < 700;
+  const small = window.innerWidth < 700 || (navigator.hardwareConcurrency || 4) <= 4;
   const make = (s) => {
     const c = document.createElement('canvas');
     c.width = Math.round(T.W * s);
@@ -37,20 +36,20 @@ function paintLayers() {
   const { FORK, BASE } = T;
 
   // ---- mist: the sky, the glow behind the tree, drifting smoke
-  const [mist, m] = make(0.25);
+  const [mist, m] = make(0.1);
   blob(m, FORK.x, FORK.y - 80, 980, 'rgba(46,92,150,A)', 0.55);
   blob(m, FORK.x - 60, FORK.y - 330, 520, 'rgba(120,150,230,A)', 0.4);
   blob(m, FORK.x - 40, FORK.y - 380, 170, 'rgba(225,245,215,A)', 0.55);
   blob(m, BASE.x, (BASE.y + FORK.y) / 2 + 40, 430, 'rgba(70,210,140,A)', 0.55);
   blob(m, BASE.x, BASE.y + 40, 300, 'rgba(160,240,150,A)', 0.4);
-  for (let i = 0; i < 70; i++) {
+  for (let i = 0; i < 30; i++) {
     const x = rnd() * T.W;
     const y = rnd() * T.H;
     const r = 90 + rnd() * 260;
     blob(m, x, y, r, rnd() < 0.5 ? 'rgba(40,140,130,A)' : 'rgba(60,90,170,A)', 0.12 + rnd() * 0.16);
   }
   // dark smoke banks, mostly at the sides and the bottom
-  for (let i = 0; i < 46; i++) {
+  for (let i = 0; i < 24; i++) {
     const side = rnd() < 0.5 ? rnd() * 0.3 : 0.7 + rnd() * 0.3;
     const x = (i % 3 === 0 ? rnd() : side) * T.W;
     const y = (0.15 + rnd() * 0.85) * T.H;
@@ -76,10 +75,9 @@ function paintLayers() {
   m.fillStyle = fade;
   m.fillRect(0, 0, T.W, T.H);
   m.globalCompositeOperation = 'source-over';
-  const mistB = blurred(mist, 6);
 
   // ---- glow: the branches and blossoms, thick and very blurred
-  const [glow, g] = make(0.25);
+  const [glow, g] = make(0.1);
   g.globalCompositeOperation = 'lighter';
   g.lineCap = 'round';
   g.lineJoin = 'round';
@@ -97,13 +95,19 @@ function paintLayers() {
   trunkShape(g, 1.25);
   // soft clouds of light around the blossoms, like leaves in a mist
   T.blossoms.forEach((b, i) => {
-    if (i % 3 === 0) blob(g, b.x, b.y, 70, hexA(b.c, 'A'), 0.16);
-    blob(g, b.x, b.y, 26, hexA(b.c, 'A'), 0.5);
+    if (i % 4 === 0) blob(g, b.x, b.y, 80, hexA(b.c, 'A'), 0.2);
   });
-  const glowB = blurred(glow, 10);
 
   // ---- branches: crisp bark with a bright core
-  const [bark, k] = make(small ? 0.7 : 1.25);
+  const S = small ? 0.38 : 0.55;
+  const [bark, k] = make(S);
+  k.save();
+  k.setTransform(1, 0, 0, 1, 0, 0);
+  k.imageSmoothingEnabled = true;
+  k.drawImage(mist, 0, 0, bark.width, bark.height);
+  k.globalCompositeOperation = 'lighter';
+  k.drawImage(glow, 0, 0, bark.width, bark.height);
+  k.restore();
   k.lineCap = 'round';
   k.lineJoin = 'round';
   // trunk body
@@ -147,6 +151,7 @@ function paintLayers() {
 
   // a glowing dot for each colour of blossom
   const sprites = {};
+  const dots = [];
   for (const b of T.blossoms) {
     if (sprites[b.c]) continue;
     const c = document.createElement('canvas');
@@ -156,22 +161,14 @@ function paintLayers() {
     blob(x, 32, 32, 9, 'rgba(255,255,255,A)', 0.95);
     sprites[b.c] = c;
   }
-  LAYERS = { mist: mistB, glow: glowB, bark, sprites };
+  // the blossoms go into the same picture
+  k.globalCompositeOperation = 'lighter';
+  for (const b of T.blossoms) k.drawImage(sprites[b.c], b.x - 11, b.y - 11, 22, 22);
+  k.globalCompositeOperation = 'source-over';
+  LAYERS = { bark, sprites, dots };
   return LAYERS;
 }
 
-function blurred(src, px) {
-  const c = document.createElement('canvas');
-  c.width = src.width;
-  c.height = src.height;
-  const g = c.getContext('2d');
-  if ('filter' in g) {
-    g.filter = `blur(${px}px)`;
-    g.drawImage(src, 0, 0);
-    g.filter = 'none';
-  } else g.drawImage(src, 0, 0);
-  return c;
-}
 function poly(g, pts) {
   g.beginPath();
   g.moveTo(pts[0][0], pts[0][1]);
@@ -218,18 +215,6 @@ const mixA = (a, b, t, al) => {
   return `rgba(${A.map((v, i) => Math.round(v + (B[i] - v) * t)).join(',')},${al})`;
 };
 
-const imgCache = new Map();
-function picture(src, onLoad) {
-  let im = imgCache.get(src);
-  if (!im) {
-    im = new Image();
-    im.onload = onLoad;
-    im.src = src;
-    imgCache.set(src, im);
-  }
-  return im.complete && im.naturalWidth ? im : null;
-}
-
 const uName = (s) => (s.universe === 'what-if' ? 'What If…?' : THEMES[s.lane]?.name || THEMES[s.universe]?.name || s.lane);
 
 export default function GlowTree({ query = '', mini = false }) {
@@ -237,7 +222,15 @@ export default function GlowTree({ query = '', mini = false }) {
   const cv = useRef(null);
   const view = useRef(null); // { s, x, y }: screen = world * s + (x, y)
   const [tick, setTick] = useState(0);
-  const redraw = () => setTick((t) => t + 1);
+  const pending = useRef(false);
+  const redraw = () => {
+    if (pending.current) return;
+    pending.current = true;
+    requestAnimationFrame(() => {
+      pending.current = false;
+      setTick((t) => t + 1);
+    });
+  };
   const [hover, setHover] = useState(null);
   const [sel, setSel] = useState(null);
   const [limb, setLimb] = useState(null);
@@ -301,7 +294,7 @@ export default function GlowTree({ query = '', mini = false }) {
   useEffect(() => {
     const el = cv.current;
     const resize = () => {
-      const dpr = Math.min(2, window.devicePixelRatio || 1);
+      const dpr = Math.min(1.25, window.devicePixelRatio || 1);
       el.width = Math.round(el.clientWidth * dpr);
       el.height = Math.round(el.clientHeight * dpr);
       if (!view.current || mini) view.current = fit(WHOLE, mini ? 4 : 30);
@@ -327,53 +320,23 @@ export default function GlowTree({ query = '', mini = false }) {
     g.setTransform(dpr, 0, 0, dpr, 0, 0);
     const bg = g.createLinearGradient(0, 0, 0, h);
     bg.addColorStop(0, '#06141c');
-    bg.addColorStop(0.55, '#0a2426');
-    bg.addColorStop(1, '#040d10');
+    bg.addColorStop(1, '#06141c');
     g.fillStyle = bg;
     g.fillRect(0, 0, w, h);
     g.setTransform(dpr * v.s, 0, 0, dpr * v.s, dpr * v.x, dpr * v.y);
     g.imageSmoothingEnabled = true;
-    g.drawImage(Ls.mist, 0, 0, T.W, T.H);
-    g.globalCompositeOperation = 'lighter';
-    g.drawImage(Ls.glow, 0, 0, T.W, T.H);
-    g.globalCompositeOperation = 'source-over';
-    g.globalAlpha = lit ? 0.75 : 1;
     g.drawImage(Ls.bark, 0, 0, T.W, T.H);
-    g.globalAlpha = 1;
-
-    // blossoms
-    const px = R * 2 * v.s;
-    const pics = px >= PIC_AT;
-    const vx0 = -v.x / v.s - 40;
-    const vy0 = -v.y / v.s - 40;
-    const vx1 = vx0 + w / v.s + 80;
-    const vy1 = vy0 + h / v.s + 80;
-    const r = pics ? Math.min(R * 1.5, 40 / v.s, R + (px - PIC_AT) / v.s / 3) : R;
-    T.blossoms.forEach((b, i) => {
-      if (b.x < vx0 || b.x > vx1 || b.y < vy0 || b.y > vy1) return;
-      const on = !lit || lit.has(i);
-      const im = pics && on ? picture(b.scene.src, redraw) : null;
-      if (im) {
-        g.save();
-        g.beginPath();
-        g.arc(b.x, b.y, r, 0, Math.PI * 2);
-        g.clip();
-        g.drawImage(im, b.x - r, b.y - r, r * 2, r * 2);
-        g.restore();
-        g.strokeStyle = b.c;
-        g.lineWidth = Math.max(0.6, 1.4 / v.s);
-        g.beginPath();
-        g.arc(b.x, b.y, r, 0, Math.PI * 2);
-        g.stroke();
-      } else {
-        g.globalAlpha = on ? 1 : 0.12;
-        g.globalCompositeOperation = 'lighter';
-        const z = (on && lit ? 30 : 22) * (mini ? 1.3 : 1);
-        g.drawImage(Ls.sprites[b.c], b.x - z / 2, b.y - z / 2, z, z);
-        g.globalCompositeOperation = 'source-over';
-        g.globalAlpha = 1;
-      }
-    });
+    // searching or picking a world: dim the tree and light up only what matches
+    if (lit) {
+      g.fillStyle = 'rgba(4, 14, 18, 0.62)';
+      g.fillRect(0, 0, T.W, T.H);
+      g.globalCompositeOperation = 'lighter';
+      lit.forEach((i) => {
+        const b = T.blossoms[i];
+        g.drawImage(Ls.sprites[b.c], b.x - 15, b.y - 15, 30, 30);
+      });
+      g.globalCompositeOperation = 'source-over';
+    }
     // the chosen and the hovered blossom
     for (const [b, col] of [
       [sel, '#ffe9a8'],
@@ -383,7 +346,7 @@ export default function GlowTree({ query = '', mini = false }) {
       g.strokeStyle = col;
       g.lineWidth = 2.2 / v.s;
       g.beginPath();
-      g.arc(b.x, b.y, (pics ? r : R) + 5 / v.s, 0, Math.PI * 2);
+      g.arc(b.x, b.y, R + 5 / v.s, 0, Math.PI * 2);
       g.stroke();
     }
 
@@ -444,7 +407,7 @@ export default function GlowTree({ query = '', mini = false }) {
     };
     const zoomAt = (cx, cy, f) => {
       const v = view.current;
-      const s = Math.max(0.15, Math.min(6, v.s * f));
+      const s = Math.max(0.15, Math.min(4, v.s * f));
       const k = s / v.s;
       view.current = { s, x: cx - (cx - v.x) * k, y: cy - (cy - v.y) * k };
       redraw();
@@ -575,7 +538,7 @@ export default function GlowTree({ query = '', mini = false }) {
     const el = cv.current;
     const cx = el.clientWidth / 2;
     const cy = el.clientHeight / 2;
-    fly({ s: Math.max(0.15, Math.min(6, v.s * f)), x: cx - (cx - v.x) * f, y: cy - (cy - v.y) * f }, 300);
+    fly({ s: Math.max(0.15, Math.min(4, v.s * f)), x: cx - (cx - v.x) * f, y: cy - (cy - v.y) * f }, 300);
   };
   const closeKey = () => {
     setKeyOpen(false);
@@ -625,7 +588,7 @@ export default function GlowTree({ query = '', mini = false }) {
           <p>
             <i className="k-bloom" /> <b>Blossoms</b> the scenes. Further out along a branch is later in time
           </p>
-          <p className="dim">Drag to move, scroll or pinch to zoom. Zoom in to see each scene's picture. Click one to read it.</p>
+          <p className="dim">Drag to move, scroll or pinch to zoom. Point at a blossom to see its scene; click it to read.</p>
         </div>
       ) : (
         <button className="gt-key-btn" onClick={() => setKeyOpen(true)}>

@@ -315,7 +315,7 @@ export function buildGlowTree() {
   limbs.push({ id: 'outside', name: 'Outside space and time', c: '#cfe6ff', n: rootScenes.length, label: { x: BASE.x + 220, y: BASE.y + 200 }, box: [BASE.x - 520, BASE.y - 20, BASE.x + 520, BASE.y + 480], root: true });
 
   // ---------- floating petals in the crown
-  for (let k = 0; k < 420; k++) {
+  for (let k = 0; k < 160; k++) {
     const th = -Math.PI * (0.05 + rand() * 0.9);
     const r = 200 + Math.pow(rand(), 0.7) * 760;
     sparks.push({ x: FORK.x + Math.cos(th) * r * 1.15, y: FORK.y - 40 + Math.sin(th) * r * 0.82, r: 0.8 + rand() * 2.2, c: rand() < 0.5 ? '#ff9ad8' : rand() < 0.5 ? '#b8a8ff' : '#9fffd0', a: 0.25 + rand() * 0.5 });
